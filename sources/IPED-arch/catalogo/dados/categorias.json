@@ -1,0 +1,2808 @@
+[
+  {
+    "name": "Categories",
+    "hierarchy": [
+      "Categories"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 2,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L2"
+  },
+  {
+    "name": "Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 4,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L4"
+  },
+  {
+    "name": "RTF Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents",
+      "RTF Documents"
+    ],
+    "mimes": [
+      "application/rtf"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 5,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L5"
+  },
+  {
+    "name": "PDF Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents",
+      "PDF Documents"
+    ],
+    "mimes": [
+      "application/pdf"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 6,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L6"
+  },
+  {
+    "name": "HTML Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents",
+      "HTML Documents"
+    ],
+    "mimes": [
+      "text/html",
+      "application/xhtml+xml",
+      "application/vnd.wap.xhtml+xml",
+      "application/x-asp",
+      "text/asp",
+      "text/aspdotnet"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 7,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L7"
+  },
+  {
+    "name": "Text Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents",
+      "Text Documents"
+    ],
+    "mimes": [
+      "application/vnd.ms-wordml",
+      "application/x-tika-ooxml-protected-docx",
+      "application/vnd.apple.pages",
+      "application/vnd.apple.pages.13",
+      "application/vnd.apple.pages.18",
+      "application/msword",
+      "application/msword2",
+      "application/msword5",
+      "application/vnd.ms-word.document.macroenabled.12",
+      "application/vnd.ms-word.template.macroenabled.12",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+      "application/vnd.oasis.opendocument.text",
+      "application/vnd.oasis.opendocument.text-master",
+      "application/vnd.oasis.opendocument.text-template",
+      "application/vnd.oasis.opendocument.text-web",
+      "application/vnd.sun.xml.writer",
+      "application/vnd.sun.xml.writer.global",
+      "application/vnd.sun.xml.writer.template",
+      "application/vnd.stardivision.writer",
+      "application/vnd.oasis.opendocument.flat.text"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 8,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L8"
+  },
+  {
+    "name": "Other Documents",
+    "hierarchy": [
+      "Categories",
+      "Documents",
+      "Other Documents"
+    ],
+    "mimes": [
+      "application/vnd.ms-xpsdocument",
+      "application/vnd.visio",
+      "application/vnd.ms-visio.drawing",
+      "application/vnd.ms-project",
+      "application/x-project",
+      "application/vnd.ms-works",
+      "application/x-quattro-pro",
+      "application/sldworks",
+      "application/x-tika-ooxml-protected",
+      "application/onenote",
+      "application/x-msmoney",
+      "application/x-mspublisher",
+      "application/x-ms-owner",
+      "model/vnd.dwfx+xps",
+      "application/vnd.ms-graph",
+      "application/postscript",
+      "application/vnd.apple.iwork"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 9,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L9"
+  },
+  {
+    "name": "XML Files",
+    "hierarchy": [
+      "Categories",
+      "XML Files"
+    ],
+    "mimes": [
+      "application/xml",
+      "application/rdf+xml",
+      "application/rss+xml"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 11,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L11"
+  },
+  {
+    "name": "Georeferenced Files",
+    "hierarchy": [
+      "Categories",
+      "Georeferenced Files"
+    ],
+    "mimes": [
+      "application/vnd.google-earth.kml+xml",
+      "application/gpx"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 12,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L12"
+  },
+  {
+    "name": "Spreadsheets",
+    "hierarchy": [
+      "Categories",
+      "Spreadsheets"
+    ],
+    "mimes": [
+      "application/vnd.ms-spreadsheetml",
+      "application/x-tika-ooxml-protected-xlsx",
+      "text/csv",
+      "application/vnd.apple.numbers",
+      "application/vnd.apple.numbers.13",
+      "application/vnd.apple.numbers.18",
+      "application/vnd.ms-excel",
+      "application/vnd.ms-excel.addin.macroenabled.12",
+      "application/vnd.ms-excel.sheet.macroenabled.12",
+      "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+      "application/vnd.ms-excel.template.macroenabled.12",
+      "application/x-tika-msworks-spreadsheet",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+      "application/vnd.oasis.opendocument.spreadsheet",
+      "application/vnd.oasis.opendocument.spreadsheet-template",
+      "application/vnd.sun.xml.calc",
+      "application/vnd.sun.xml.calc.template",
+      "application/vnd.stardivision.calc",
+      "application/x-tika-old-excel",
+      "application/vnd.oasis.opendocument.flat.spreadsheet"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 13,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L13"
+  },
+  {
+    "name": "Presentations",
+    "hierarchy": [
+      "Categories",
+      "Presentations"
+    ],
+    "mimes": [
+      "application/x-tika-ooxml-protected-pptx",
+      "application/vnd.apple.keynote",
+      "application/vnd.apple.keynote.13",
+      "application/vnd.apple.keynote.18",
+      "application/x-corelpresentations",
+      "application/vnd.ms-powerpoint",
+      "application/vnd.ms-powerpoint.addin.macroenabled.12",
+      "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+      "application/vnd.ms-powerpoint.slide.macroenabled.12",
+      "application/vnd.ms-powerpoint.slideshow.macroenabled.12",
+      "application/vnd.ms-powerpoint.template.macroenabled.12",
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "application/vnd.openxmlformats-officedocument.presentationml.slide",
+      "application/vnd.openxmlformats-officedocument.presentationml.template",
+      "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+      "application/vnd.oasis.opendocument.presentation",
+      "application/vnd.oasis.opendocument.presentation-template",
+      "application/vnd.sun.xml.impress",
+      "application/vnd.sun.xml.impress.template",
+      "application/vnd.stardivision.impress",
+      "application/vnd.oasis.opendocument.flat.presentation"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 14,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L14"
+  },
+  {
+    "name": "OLE files",
+    "hierarchy": [
+      "Categories",
+      "OLE files"
+    ],
+    "mimes": [
+      "application/x-tika-msoffice"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 15,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L15"
+  },
+  {
+    "name": "Links",
+    "hierarchy": [
+      "Categories",
+      "Links"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 16,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L16"
+  },
+  {
+    "name": "Link files",
+    "hierarchy": [
+      "Categories",
+      "Links",
+      "Link files"
+    ],
+    "mimes": [
+      "application/x-lnk"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 17,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L17"
+  },
+  {
+    "name": "URL links",
+    "hierarchy": [
+      "Categories",
+      "Links",
+      "URL links"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 18,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L18"
+  },
+  {
+    "name": "Emails and Mailboxes",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 20,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L20"
+  },
+  {
+    "name": "Mailboxes",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes",
+      "Mailboxes"
+    ],
+    "mimes": [
+      "application/vnd.ms-outlook-pst",
+      "application/outlook-dbx",
+      "application/mbox",
+      "application/x-incredimail",
+      "application/vnd.lotus-notes",
+      "application/x-win10-mail-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 21,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L21"
+  },
+  {
+    "name": "Emails",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes",
+      "Emails"
+    ],
+    "mimes": [
+      "message/rfc822",
+      "message/x-emlx",
+      "application/vnd.ms-outlook",
+      "message/outlook-pst",
+      "application/x-ufed-html-mails",
+      "application/x-ufed-email",
+      "message/x-win10-mail-msg"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 22,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L22"
+  },
+  {
+    "name": "Appointments",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes",
+      "Appointments"
+    ],
+    "mimes": [
+      "application/x-win10-mail-appointment"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 23,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L23"
+  },
+  {
+    "name": "Win10 Mail Info",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes",
+      "Win10 Mail Info"
+    ],
+    "mimes": [
+      "application/x-win10-mail-store"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 24,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L24"
+  },
+  {
+    "name": "Email Attachments",
+    "hierarchy": [
+      "Categories",
+      "Emails and Mailboxes",
+      "Email Attachments"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 25,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L25"
+  },
+  {
+    "name": "Multimedia",
+    "hierarchy": [
+      "Categories",
+      "Multimedia"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 27,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L27"
+  },
+  {
+    "name": "Audios",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Audios"
+    ],
+    "mimes": [
+      "audio"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 28,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L28"
+  },
+  {
+    "name": "Videos",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Videos"
+    ],
+    "mimes": [
+      "video",
+      "application/vnd.rn-realmedia",
+      "application/x-shockwave-flash"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 29,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L29"
+  },
+  {
+    "name": "Video Thumbnails",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Video Thumbnails"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 30,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L30"
+  },
+  {
+    "name": "Images",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Images"
+    ],
+    "mimes": [
+      "image",
+      "application/coreldraw",
+      "application/x-vnd.corel.zcf.draw.document+zip",
+      "application/vnd.oasis.opendocument.graphics",
+      "application/vnd.oasis.opendocument.graphics-template",
+      "application/vnd.oasis.opendocument.image",
+      "application/vnd.oasis.opendocument.image-template",
+      "application/vnd.sun.xml.draw",
+      "application/vnd.sun.xml.draw.template",
+      "application/vnd.stardivision.draw"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 31,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L31"
+  },
+  {
+    "name": "Temporary Internet Images",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Images",
+      "Temporary Internet Images"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 32,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L32"
+  },
+  {
+    "name": "Images in System Folders",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Images",
+      "Images in System Folders"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 33,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L33"
+  },
+  {
+    "name": "Other Images",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Images",
+      "Other Images"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 34,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L34"
+  },
+  {
+    "name": "Scanned Documents",
+    "hierarchy": [
+      "Categories",
+      "Multimedia",
+      "Images",
+      "Scanned Documents"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 35,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L35"
+  },
+  {
+    "name": "Windows Artifacts",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 38,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L38"
+  },
+  {
+    "name": "Automatic Destinations",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Automatic Destinations"
+    ],
+    "mimes": [
+      "application/x-automaticdestinations",
+      "application/x-automaticdestinations-entry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 39,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L39"
+  },
+  {
+    "name": "Custom Destinations",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Custom Destinations"
+    ],
+    "mimes": [
+      "application/x-customdestinations",
+      "application/x-customdestinations-entry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 40,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L40"
+  },
+  {
+    "name": "Event Files",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Event Files"
+    ],
+    "mimes": [
+      "application/x-elf-file",
+      "application/x-elf-log"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 41,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L41"
+  },
+  {
+    "name": "Event Records",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Event Records"
+    ],
+    "mimes": [
+      "application/x-elf-record"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 42,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L42"
+  },
+  {
+    "name": "Event Transcript",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Event Transcript"
+    ],
+    "mimes": [
+      "application/x-event-transcript",
+      "application/x-event-transcript-history",
+      "application/x-event-transcript-inventory-app",
+      "application/x-event-transcript-app-interactivity",
+      "application/x-event-transcript-devices",
+      "application/x-event-transcript-census",
+      "application/x-event-transcript-networking"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 43,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L43"
+  },
+  {
+    "name": "Event Transcript Records",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Event Transcript Records"
+    ],
+    "mimes": [
+      "application/x-event-transcript-history-registry",
+      "application/x-event-transcript-inventory-app-registry",
+      "application/x-event-transcript-app-interactivity-registry",
+      "application/x-event-transcript-devices-registry",
+      "application/x-event-transcript-census-registry",
+      "application/x-event-transcript-networking-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 44,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L44"
+  },
+  {
+    "name": "Prefetch and Superfetch",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Prefetch and Superfetch"
+    ],
+    "mimes": [
+      "application/x-superfetch",
+      "application/x-prefetch"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 45,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L45"
+  },
+  {
+    "name": "User Activities",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "User Activities"
+    ],
+    "mimes": [
+      "application/x-win10-timeline"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 46,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L46"
+  },
+  {
+    "name": "User Activities Entries",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "User Activities Entries"
+    ],
+    "mimes": [
+      "application/x-win10-timeline-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 47,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L47"
+  },
+  {
+    "name": "Windows Registry",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 48,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L48"
+  },
+  {
+    "name": "Main Registry Files",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Main Registry Files"
+    ],
+    "mimes": [
+      "application/x-windows-registry-main"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 49,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L49"
+  },
+  {
+    "name": "Other Registry Files",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Other Registry Files"
+    ],
+    "mimes": [
+      "application/x-windows-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 50,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L50"
+  },
+  {
+    "name": "Registry Full Reports",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Full Reports"
+    ],
+    "mimes": [
+      "application/x-windows-registry-report"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 51,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L51"
+  },
+  {
+    "name": "Registry Custom Reports",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 52,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L52"
+  },
+  {
+    "name": "Registry OS Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry OS Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 53,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L53"
+  },
+  {
+    "name": "Registry Installed Apps",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Installed Apps"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 54,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L54"
+  },
+  {
+    "name": "Registry Network Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Network Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 55,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L55"
+  },
+  {
+    "name": "Registry Storage Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Storage Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 56,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L56"
+  },
+  {
+    "name": "Registry Device Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Device Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 57,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L57"
+  },
+  {
+    "name": "Registry Program Run",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Program Run"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 58,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L58"
+  },
+  {
+    "name": "Registry Auto Run",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Auto Run"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 59,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L59"
+  },
+  {
+    "name": "Registry Log Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Log Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 60,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L60"
+  },
+  {
+    "name": "Registry Malware Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Malware Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 61,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L61"
+  },
+  {
+    "name": "Registry Web Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry Web Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 62,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L62"
+  },
+  {
+    "name": "Registry User Info",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 63,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L63"
+  },
+  {
+    "name": "Registry User Accounts",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Accounts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 64,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L64"
+  },
+  {
+    "name": "Registry User Activity",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Activity"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 65,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L65"
+  },
+  {
+    "name": "Registry User Files",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 66,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L66"
+  },
+  {
+    "name": "Registry User Network Activity",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Network Activity"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 67,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L67"
+  },
+  {
+    "name": "Registry User Config",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Config"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 68,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L68"
+  },
+  {
+    "name": "Registry User Virtualization",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Virtualization"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 69,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L69"
+  },
+  {
+    "name": "Registry User Communication",
+    "hierarchy": [
+      "Categories",
+      "Windows Artifacts",
+      "Windows Registry",
+      "Registry Custom Reports",
+      "Registry User Info",
+      "Registry User Communication"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 70,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L70"
+  },
+  {
+    "name": "Apple Artifacts",
+    "hierarchy": [
+      "Categories",
+      "Apple Artifacts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 75,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L75"
+  },
+  {
+    "name": "Apple Configuration Files",
+    "hierarchy": [
+      "Categories",
+      "Apple Artifacts",
+      "Apple Configuration Files"
+    ],
+    "mimes": [
+      "application/x-plist-itunes",
+      "application/x-bplist-itunes",
+      "application/x-bplist-memgraph",
+      "application/x-bplist",
+      "application/x-apple-nskeyedarchiver",
+      "application/x-plist",
+      "application/x-bplist-webarchive",
+      "application/x-plist-webarchive",
+      "application/x-plist-memgraph"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 76,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L76"
+  },
+  {
+    "name": "Google Drive",
+    "hierarchy": [
+      "Categories",
+      "Google Drive"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 78,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L78"
+  },
+  {
+    "name": "GDrive Synced Files",
+    "hierarchy": [
+      "Categories",
+      "Google Drive",
+      "GDrive Synced Files"
+    ],
+    "mimes": [
+      "application/x-gdrive-cloud-graph",
+      "application/x-gdrive-snapshot"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 79,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L79"
+  },
+  {
+    "name": "GDrive File Entries",
+    "hierarchy": [
+      "Categories",
+      "Google Drive",
+      "GDrive File Entries"
+    ],
+    "mimes": [
+      "application/x-gdrive-cloud-graph-registry",
+      "application/x-gdrive-snapshot-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 80,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L80"
+  },
+  {
+    "name": "Databases",
+    "hierarchy": [
+      "Categories",
+      "Databases"
+    ],
+    "mimes": [
+      "application/x-edb",
+      "application/x-edb-table",
+      "application/irpf",
+      "application/x-msaccess",
+      "application/x-dbf",
+      "application/vnd.oasis.opendocument.database",
+      "application/x-sqlite3",
+      "application/x-mysql-db",
+      "application/x-berkeley-db",
+      "application/x-mssql-data",
+      "application/x-database-table"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 82,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L82"
+  },
+  {
+    "name": "Compressed Archives",
+    "hierarchy": [
+      "Categories",
+      "Compressed Archives"
+    ],
+    "mimes": [
+      "application/x-tika-ooxml",
+      "application/zlib",
+      "application/applefile",
+      "application/vnd.ms-tnef",
+      "application/zip",
+      "application/x-rar-compressed",
+      "application/x-tar",
+      "application/gzip",
+      "application/x-gzip",
+      "application/x-xz",
+      "application/x-bzip",
+      "application/x-bzip2",
+      "application/x-7z-compressed",
+      "application/x-arj",
+      "application/x-gtar",
+      "application/x-archive",
+      "application/x-cpio",
+      "application/x-tika-unix-dump",
+      "application/x-snappy-framed",
+      "application/x-snappy",
+      "application/x-snappy-raw",
+      "application/x-compress",
+      "application/x-java-pack200",
+      "application/x-lzma",
+      "application/x-lz4",
+      "application/x-lz4-block",
+      "application/x-brotli",
+      "application/zstd",
+      "application/deflate64",
+      "image/x-emf-compressed",
+      "application/x-lzfse"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 83,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L83"
+  },
+  {
+    "name": "Contacts",
+    "hierarchy": [
+      "Categories",
+      "Contacts"
+    ],
+    "mimes": [
+      "text/x-vcard",
+      "application/x-vcard-html",
+      "application/windows-adress-book",
+      "application/outlook-contact",
+      "application/x-livecontacts",
+      "application/x-livecontacts-table",
+      "contact/x-skype-contact",
+      "application/x-whatsapp-wadb",
+      "application/x-whatsapp-contactsv2",
+      "contact/x-whatsapp-contact",
+      "application/x-ufed-html-contacts",
+      "application/x-ufed-contact",
+      "contact/x-telegram-contact",
+      "application/x-ios-addressbook-db",
+      "application/x-win10-mail-contact"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 84,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L84"
+  },
+  {
+    "name": "Chats",
+    "hierarchy": [
+      "Categories",
+      "Chats"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 85,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L85"
+  },
+  {
+    "name": "WhatsApp",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "WhatsApp"
+    ],
+    "mimes": [
+      "application/x-whatsapp-db",
+      "application/x-whatsapp-chatstorage",
+      "application/x-whatsapp-chat",
+      "application/x-ufed-chat-preview-whatsapp"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 86,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L86"
+  },
+  {
+    "name": "Threema",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Threema"
+    ],
+    "mimes": [
+      "application/x-threema-chat",
+      "application/x-threema-chatstorage",
+      "application/x-ufed-chat-preview-threema"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 87,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L87"
+  },
+  {
+    "name": "Messenger",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Messenger"
+    ],
+    "mimes": [
+      "application/messenger-plus",
+      "application/messenger-chat"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 88,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L88"
+  },
+  {
+    "name": "Skype",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Skype"
+    ],
+    "mimes": [
+      "application/sqlite-skype",
+      "application/skype",
+      "application/x-skype-conversation",
+      "application/x-ufed-chat-preview-skype"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 89,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L89"
+  },
+  {
+    "name": "Telegram",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Telegram"
+    ],
+    "mimes": [
+      "application/x-telegram-chat",
+      "application/x-ufed-chat-preview-telegram"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 90,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L90"
+  },
+  {
+    "name": "Jabber",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Jabber"
+    ],
+    "mimes": [
+      "application/x-jabber-chat"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 91,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L91"
+  },
+  {
+    "name": "Facebook",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Facebook"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-facebook"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 92,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L92"
+  },
+  {
+    "name": "Instagram",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Instagram"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-instagram"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 93,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L93"
+  },
+  {
+    "name": "Signal",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Signal"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-signal"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 94,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L94"
+  },
+  {
+    "name": "Snapchat",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Snapchat"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-snapchat"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 95,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L95"
+  },
+  {
+    "name": "TikTok",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "TikTok"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-tiktok"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 96,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L96"
+  },
+  {
+    "name": "Viber",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Viber"
+    ],
+    "mimes": [
+      "application/x-ufed-chat-preview-viber"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 97,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L97"
+  },
+  {
+    "name": "Discord",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Discord"
+    ],
+    "mimes": [
+      "application/x-discord-chat",
+      "application/x-ufed-chat-preview-discord"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 98,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L98"
+  },
+  {
+    "name": "Others Chats",
+    "hierarchy": [
+      "Categories",
+      "Chats",
+      "Others Chats"
+    ],
+    "mimes": [
+      "application/x-ufed-html-chats",
+      "application/x-ufed-chats-txt",
+      "application/x-ufed-chat",
+      "application/x-ufed-chat-preview"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 99,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L99"
+  },
+  {
+    "name": "Open Financial Exchange",
+    "hierarchy": [
+      "Categories",
+      "Open Financial Exchange"
+    ],
+    "mimes": [
+      "application/x-ofx-v1",
+      "application/x-ofx-v2",
+      "application/x-ofc"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 101,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L101"
+  },
+  {
+    "name": "USN Journal",
+    "hierarchy": [
+      "Categories",
+      "USN Journal"
+    ],
+    "mimes": [
+      "application/x-usnjournal-$J",
+      "application/x-usnjournal-report-html",
+      "application/x-usnjournal-report-csv",
+      "application/x-usnjournal-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 102,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L102"
+  },
+  {
+    "name": "Programs and Libraries",
+    "hierarchy": [
+      "Categories",
+      "Programs and Libraries"
+    ],
+    "mimes": [
+      "application/java-archive",
+      "application/x-dosexec",
+      "application/x-msdownload",
+      "application/x-bat",
+      "application/vnd.ms-cab-compressed",
+      "application/x-font-ttf",
+      "application/pkcs7-signature",
+      "application/vnd.ms-htmlhelp",
+      "application/java-vm",
+      "application/vnd.ms-pki.seccat",
+      "application/x-ms-installer",
+      "application/x-ufed-html-apps",
+      "application/x-ufed-installedapplication"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 103,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L103"
+  },
+  {
+    "name": "Android Applications",
+    "hierarchy": [
+      "Categories",
+      "Programs and Libraries",
+      "Android Applications"
+    ],
+    "mimes": [
+      "application/vnd.android.package-archive"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 105,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L105"
+  },
+  {
+    "name": "Unallocated",
+    "hierarchy": [
+      "Categories",
+      "Unallocated"
+    ],
+    "mimes": [
+      "application/x-unallocated"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 108,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L108"
+  },
+  {
+    "name": "File Slacks",
+    "hierarchy": [
+      "Categories",
+      "File Slacks"
+    ],
+    "mimes": [
+      "application/x-fileslack"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 109,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L109"
+  },
+  {
+    "name": "Plain Texts",
+    "hierarchy": [
+      "Categories",
+      "Plain Texts"
+    ],
+    "mimes": [
+      "text"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 110,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L110"
+  },
+  {
+    "name": "Temporary Internet Texts",
+    "hierarchy": [
+      "Categories",
+      "Plain Texts",
+      "Temporary Internet Texts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 111,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L111"
+  },
+  {
+    "name": "Texts in System Folders",
+    "hierarchy": [
+      "Categories",
+      "Plain Texts",
+      "Texts in System Folders"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 112,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L112"
+  },
+  {
+    "name": "Other Texts",
+    "hierarchy": [
+      "Categories",
+      "Plain Texts",
+      "Other Texts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 113,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L113"
+  },
+  {
+    "name": "Other files",
+    "hierarchy": [
+      "Categories",
+      "Other files"
+    ],
+    "mimes": [
+      "application/octet-stream",
+      "application/x-nls"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 115,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L115"
+  },
+  {
+    "name": "Peer-to-peer",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 116,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L116"
+  },
+  {
+    "name": "Ares Galaxy",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer",
+      "Ares Galaxy"
+    ],
+    "mimes": [
+      "application/x-ares-galaxy",
+      "application/x-ares-galaxy-entry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 117,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L117"
+  },
+  {
+    "name": "E-Mule",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer",
+      "E-Mule"
+    ],
+    "mimes": [
+      "application/x-emule",
+      "application/x-emule-collection",
+      "application/x-emule-part-met",
+      "application/x-emule-searches",
+      "application/x-emule-preferences-ini",
+      "application/x-emule-preferences-dat",
+      "application/x-emule-known-met-entry",
+      "application/x-emule-part-met-entry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 118,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L118"
+  },
+  {
+    "name": "Shareaza",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer",
+      "Shareaza"
+    ],
+    "mimes": [
+      "application/x-shareaza-searches-dat",
+      "application/x-shareaza-library-dat",
+      "application/x-shareaza-library-dat-entry",
+      "application/x-shareaza-download"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 119,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L119"
+  },
+  {
+    "name": "Torrent",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer",
+      "Torrent"
+    ],
+    "mimes": [
+      "application/x-bittorrent-resume-dat",
+      "application/x-bittorrent-resume-dat-entry",
+      "application/x-bittorrent-settings-dat",
+      "application/x-bittorrent",
+      "application/x-transmission-resume"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 120,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L120"
+  },
+  {
+    "name": "Other Peer-to-peer",
+    "hierarchy": [
+      "Categories",
+      "Peer-to-peer",
+      "Other Peer-to-peer"
+    ],
+    "mimes": [
+      "application/x-p2p"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 121,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L121"
+  },
+  {
+    "name": "Browser Artifacts",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 123,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L123"
+  },
+  {
+    "name": "Internet History",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "Internet History"
+    ],
+    "mimes": [
+      "application/x-msie-cache",
+      "application/x-webcache",
+      "application/x-webcache-table",
+      "application/x-ufed-html-webhistory",
+      "application/x-firefox-places",
+      "application/x-firefox-history",
+      "application/x-firefox-downloads",
+      "application/x-chrome-sqlite",
+      "application/x-chrome-history",
+      "application/x-chrome-downloads",
+      "application/x-chrome-searches",
+      "application/x-edge-web-cache",
+      "application/x-edge-history",
+      "application/x-safari-sqlite",
+      "application/x-safari-history",
+      "application/x-safari-plist",
+      "application/x-safari-downloads"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 124,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L124"
+  },
+  {
+    "name": "Internet History Entries",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "Internet History Entries"
+    ],
+    "mimes": [
+      "application/x-ufed-visitedpage",
+      "application/x-firefox-history-registry",
+      "application/x-firefox-downloads-registry",
+      "application/x-chrome-history-registry",
+      "application/x-chrome-downloads-registry",
+      "application/x-edge-history-registry",
+      "application/x-safari-downloads-registry",
+      "application/x-safari-history-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 125,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L125"
+  },
+  {
+    "name": "Web Bookmarks",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "Web Bookmarks"
+    ],
+    "mimes": [
+      "application/x-ufed-html-bookmarks",
+      "application/x-ufed-webbookmark",
+      "application/x-firefox-bookmarks",
+      "application/x-firefox-bookmarks-registry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 126,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L126"
+  },
+  {
+    "name": "Mozilla Firefox Saved Session",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "Mozilla Firefox Saved Session"
+    ],
+    "mimes": [
+      "application/x-firefox-savedsession"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 127,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L127"
+  },
+  {
+    "name": "TorTCFragment",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "TorTCFragment"
+    ],
+    "mimes": [
+      "application/x-tor-tc-fragment"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 128,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L128"
+  },
+  {
+    "name": "Chrome Cache",
+    "hierarchy": [
+      "Categories",
+      "Browser Artifacts",
+      "Chrome Cache"
+    ],
+    "mimes": [
+      "application/x-chrome-cache-index",
+      "application/x-discord-index",
+      "application/x-discord-chat+json"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 129,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L129"
+  },
+  {
+    "name": "Image Disks",
+    "hierarchy": [
+      "Categories",
+      "Image Disks"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 132,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L132"
+  },
+  {
+    "name": "ISO disks",
+    "hierarchy": [
+      "Categories",
+      "Image Disks",
+      "ISO disks"
+    ],
+    "mimes": [
+      "application/x-iso9660-image",
+      "application/x-udf-image"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 133,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L133"
+  },
+  {
+    "name": "Virtual disks",
+    "hierarchy": [
+      "Categories",
+      "Image Disks",
+      "Virtual disks"
+    ],
+    "mimes": [
+      "application/x-wim-image",
+      "application/x-vmdk",
+      "application/x-vhd",
+      "application/x-vdi",
+      "application/x-vhdx"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 134,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L134"
+  },
+  {
+    "name": "Other disks",
+    "hierarchy": [
+      "Categories",
+      "Image Disks",
+      "Other disks"
+    ],
+    "mimes": [
+      "application/x-disk-image"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 135,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L135"
+  },
+  {
+    "name": "Brazilian Software",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 137,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L137"
+  },
+  {
+    "name": "Internal Revenue of Brazil",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 138,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L138"
+  },
+  {
+    "name": "Tax Returns and Receipts IRPF",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts IRPF"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 139,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L139"
+  },
+  {
+    "name": "Tax Returns and Receipts DIRF",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts DIRF"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 140,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L140"
+  },
+  {
+    "name": "Tax Returns and Receipts DIPJ",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts DIPJ"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 141,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L141"
+  },
+  {
+    "name": "Tax Returns and Receipts CNPJ",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts CNPJ"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 142,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L142"
+  },
+  {
+    "name": "Tax Returns and Receipts DSIMPLES",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts DSIMPLES"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 143,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L143"
+  },
+  {
+    "name": "Tax Returns and Receipts DCTF",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts DCTF"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 144,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L144"
+  },
+  {
+    "name": "Tax Returns and Receipts PER DCOMP",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Tax Returns and Receipts PER DCOMP"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 145,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L145"
+  },
+  {
+    "name": "Other Tax Returns and Receipts",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Other Tax Returns and Receipts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 146,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L146"
+  },
+  {
+    "name": "PDF Bills of Exchange",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "PDF Bills of Exchange"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 147,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L147"
+  },
+  {
+    "name": "SPED Program Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "SPED Program Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 148,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L148"
+  },
+  {
+    "name": "Receitanet Program Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "Receitanet Program Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 149,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L149"
+  },
+  {
+    "name": "RFB Program Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Internal Revenue of Brazil",
+      "RFB Program Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 150,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L150"
+  },
+  {
+    "name": "Social Security and CAIXA Bank",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 152,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L152"
+  },
+  {
+    "name": "SEFIP_GEFIP Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "SEFIP_GEFIP Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 153,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L153"
+  },
+  {
+    "name": "SEFIP Databases",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "SEFIP Databases"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 154,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L154"
+  },
+  {
+    "name": "SEFIP Executables",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "SEFIP Executables"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 155,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L155"
+  },
+  {
+    "name": "SEFIP Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "SEFIP Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 156,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L156"
+  },
+  {
+    "name": "Social Connectivity Program Executables",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "Social Connectivity Program Executables"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 157,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L157"
+  },
+  {
+    "name": "Social Connectivity Program Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "Social Connectivity Program Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 158,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L158"
+  },
+  {
+    "name": "GRRF Files",
+    "hierarchy": [
+      "Categories",
+      "Brazilian Software",
+      "Social Security and CAIXA Bank",
+      "GRRF Files"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 159,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L159"
+  },
+  {
+    "name": "Extraction Summary",
+    "hierarchy": [
+      "Categories",
+      "Extraction Summary"
+    ],
+    "mimes": [
+      "application/x-ufed-html-summary"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 162,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L162"
+  },
+  {
+    "name": "Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 163,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L163"
+  },
+  {
+    "name": "Discord Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Discord Calls"
+    ],
+    "mimes": [
+      "call/x-discord-call"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 164,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L164"
+  },
+  {
+    "name": "Facebook Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Facebook Calls"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 165,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L165"
+  },
+  {
+    "name": "Phone Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Phone Calls"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 166,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L166"
+  },
+  {
+    "name": "Signal Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Signal Calls"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 167,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L167"
+  },
+  {
+    "name": "Telegram Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Telegram Calls"
+    ],
+    "mimes": [
+      "call/x-telegram-call"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 168,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L168"
+  },
+  {
+    "name": "Threema Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Threema Calls"
+    ],
+    "mimes": [
+      "call/x-threema-call"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 169,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L169"
+  },
+  {
+    "name": "WhatsApp Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "WhatsApp Calls"
+    ],
+    "mimes": [
+      "call/x-whatsapp-call"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 170,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L170"
+  },
+  {
+    "name": "Other Calls",
+    "hierarchy": [
+      "Categories",
+      "Calls",
+      "Other Calls"
+    ],
+    "mimes": [
+      "application/x-ufed-html-calls",
+      "application/x-ufed-call",
+      "application/x-ios-calllog-db",
+      "application/x-ios8-calllog-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 171,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L171"
+  },
+  {
+    "name": "SMS Messages",
+    "hierarchy": [
+      "Categories",
+      "SMS Messages"
+    ],
+    "mimes": [
+      "application/x-ufed-html-sms",
+      "application/x-ufed-sms",
+      "application/x-ios-sms-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 173,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L173"
+  },
+  {
+    "name": "MMS Messages",
+    "hierarchy": [
+      "Categories",
+      "MMS Messages"
+    ],
+    "mimes": [
+      "application/x-ufed-html-mms",
+      "application/x-ufed-mms"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 174,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L174"
+  },
+  {
+    "name": "Instant Messages Artifacts",
+    "hierarchy": [
+      "Categories",
+      "Instant Messages Artifacts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 175,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L175"
+  },
+  {
+    "name": "Instant Messages",
+    "hierarchy": [
+      "Categories",
+      "Instant Messages Artifacts",
+      "Instant Messages"
+    ],
+    "mimes": [
+      "message/x-chat-message",
+      "message/x-threema-message",
+      "application/x-ufed-instantmessage",
+      "message/x-whatsapp-message",
+      "message/x-skype-message",
+      "message/x-skype-filetransfer",
+      "message/x-telegram-message",
+      "message/x-discord-message"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 176,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L176"
+  },
+  {
+    "name": "Chat Activities",
+    "hierarchy": [
+      "Categories",
+      "Instant Messages Artifacts",
+      "Chat Activities"
+    ],
+    "mimes": [
+      "application/x-ufed-chatactivity"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 177,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L177"
+  },
+  {
+    "name": "Message Attachments",
+    "hierarchy": [
+      "Categories",
+      "Instant Messages Artifacts",
+      "Message Attachments"
+    ],
+    "mimes": [
+      "application/x-ufed-attachment"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 178,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L178"
+  },
+  {
+    "name": "Shared Contacts",
+    "hierarchy": [
+      "Categories",
+      "Instant Messages Artifacts",
+      "Shared Contacts"
+    ],
+    "mimes": [],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 179,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L179"
+  },
+  {
+    "name": "Bluetooth Devices",
+    "hierarchy": [
+      "Categories",
+      "Bluetooth Devices"
+    ],
+    "mimes": [
+      "application/x-ufed-html-bluetooth",
+      "application/x-ufed-bluetoothdevice"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 181,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L181"
+  },
+  {
+    "name": "SIM Data",
+    "hierarchy": [
+      "Categories",
+      "SIM Data"
+    ],
+    "mimes": [
+      "application/x-ufed-html-simdata",
+      "application/x-ufed-simdata"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 182,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L182"
+  },
+  {
+    "name": "Calendar",
+    "hierarchy": [
+      "Categories",
+      "Calendar"
+    ],
+    "mimes": [
+      "application/x-ufed-html-calendar",
+      "application/x-ufed-calendarentry",
+      "application/x-ios-calendar-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 183,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L183"
+  },
+  {
+    "name": "Logs",
+    "hierarchy": [
+      "Categories",
+      "Logs"
+    ],
+    "mimes": [
+      "application/x-ufed-html-logs",
+      "application/x-ufed-logentry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 184,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L184"
+  },
+  {
+    "name": "User Accounts",
+    "hierarchy": [
+      "Categories",
+      "User Accounts"
+    ],
+    "mimes": [
+      "application/x-ufed-html-users",
+      "application/x-ufed-useraccount",
+      "application/x-ufed-user",
+      "contact/x-skype-account",
+      "application/x-whatsapp-account",
+      "application/x-telegram-account",
+      "application/x-gdrive-account-info",
+      "application/x-whatsapp-user-xml"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 185,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L185"
+  },
+  {
+    "name": "Searches",
+    "hierarchy": [
+      "Categories",
+      "Searches"
+    ],
+    "mimes": [
+      "application/x-ufed-html-searches",
+      "application/x-ufed-searcheditem"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 186,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L186"
+  },
+  {
+    "name": "Notes",
+    "hierarchy": [
+      "Categories",
+      "Notes"
+    ],
+    "mimes": [
+      "application/x-ufed-html-notes",
+      "application/x-ufed-note",
+      "application/x-ios-oldnotes-db",
+      "application/x-ios-notes-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 187,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L187"
+  },
+  {
+    "name": "Wireless Networks",
+    "hierarchy": [
+      "Categories",
+      "Wireless Networks"
+    ],
+    "mimes": [
+      "application/x-ufed-html-wifi",
+      "application/x-ufed-wirelessnetwork"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 188,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L188"
+  },
+  {
+    "name": "Notifications",
+    "hierarchy": [
+      "Categories",
+      "Notifications"
+    ],
+    "mimes": [
+      "application/x-ufed-html-notifications",
+      "application/x-ufed-notification"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 189,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L189"
+  },
+  {
+    "name": "Locations",
+    "hierarchy": [
+      "Categories",
+      "Locations"
+    ],
+    "mimes": [
+      "application/x-ufed-html-locations",
+      "application/x-ufed-location",
+      "application/x-ios-locations-db",
+      "application/x-apple-location"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 190,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L190"
+  },
+  {
+    "name": "Cookies",
+    "hierarchy": [
+      "Categories",
+      "Cookies"
+    ],
+    "mimes": [
+      "application/x-ufed-html-cookies",
+      "application/x-ufed-cookie"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 191,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L191"
+  },
+  {
+    "name": "Configuration",
+    "hierarchy": [
+      "Categories",
+      "Configuration"
+    ],
+    "mimes": [
+      "application/x-ufed-html-configurations"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 192,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L192"
+  },
+  {
+    "name": "Passwords",
+    "hierarchy": [
+      "Categories",
+      "Passwords"
+    ],
+    "mimes": [
+      "application/x-ufed-html-passwords",
+      "application/x-ufed-password"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 193,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L193"
+  },
+  {
+    "name": "Autofill",
+    "hierarchy": [
+      "Categories",
+      "Autofill"
+    ],
+    "mimes": [
+      "application/x-ufed-html-autofill",
+      "application/x-ufed-autofill"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 194,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L194"
+  },
+  {
+    "name": "Cell Towers",
+    "hierarchy": [
+      "Categories",
+      "Cell Towers"
+    ],
+    "mimes": [
+      "application/x-ufed-html-celltowers",
+      "application/x-ufed-celltower"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 195,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L195"
+  },
+  {
+    "name": "Power Events",
+    "hierarchy": [
+      "Categories",
+      "Power Events"
+    ],
+    "mimes": [
+      "application/x-ufed-html-energyevents",
+      "application/x-ufed-poweringevent"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 196,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L196"
+  },
+  {
+    "name": "User Dictionaries",
+    "hierarchy": [
+      "Categories",
+      "User Dictionaries"
+    ],
+    "mimes": [
+      "application/x-ufed-html-userdict",
+      "application/x-ufed-dictionaryword"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 197,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L197"
+  },
+  {
+    "name": "IP Connections",
+    "hierarchy": [
+      "Categories",
+      "IP Connections"
+    ],
+    "mimes": [
+      "application/x-ufed-html-ips",
+      "application/x-ufed-ipconnection"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 198,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L198"
+  },
+  {
+    "name": "Recordings",
+    "hierarchy": [
+      "Categories",
+      "Recordings"
+    ],
+    "mimes": [
+      "application/x-ufed-html-recordings",
+      "application/x-ufed-recording",
+      "application/x-ios-voicemail-db"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 199,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L199"
+  },
+  {
+    "name": "Mobile Cards",
+    "hierarchy": [
+      "Categories",
+      "Mobile Cards"
+    ],
+    "mimes": [
+      "application/x-ufed-mobilecard"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 200,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L200"
+  },
+  {
+    "name": "Applications Usage",
+    "hierarchy": [
+      "Categories",
+      "Applications Usage"
+    ],
+    "mimes": [
+      "application/x-ufed-appsusagelog",
+      "application/x-ufed-applicationusage"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 201,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L201"
+  },
+  {
+    "name": "Device Information",
+    "hierarchy": [
+      "Categories",
+      "Device Information"
+    ],
+    "mimes": [
+      "application/x-ufed-deviceinfo",
+      "application/x-ufed-deviceinfoentry"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 202,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L202"
+  },
+  {
+    "name": "Activities Sensor",
+    "hierarchy": [
+      "Categories",
+      "Activities Sensor"
+    ],
+    "mimes": [
+      "application/x-ufed-activitysensordata",
+      "application/x-ufed-activitysensordatameasurement",
+      "application/x-ufed-activitysensordatasample"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 203,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L203"
+  },
+  {
+    "name": "Credit Cards",
+    "hierarchy": [
+      "Categories",
+      "Credit Cards"
+    ],
+    "mimes": [
+      "application/x-ufed-creditcard"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 204,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L204"
+  },
+  {
+    "name": "Device Connectivity",
+    "hierarchy": [
+      "Categories",
+      "Device Connectivity"
+    ],
+    "mimes": [
+      "application/x-ufed-deviceconnectivity"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 205,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L205"
+  },
+  {
+    "name": "Device Events",
+    "hierarchy": [
+      "Categories",
+      "Device Events"
+    ],
+    "mimes": [
+      "application/x-ufed-deviceevent"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 206,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L206"
+  },
+  {
+    "name": "File Downloads",
+    "hierarchy": [
+      "Categories",
+      "File Downloads"
+    ],
+    "mimes": [
+      "application/x-ufed-filedownload"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 207,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L207"
+  },
+  {
+    "name": "File Uploads",
+    "hierarchy": [
+      "Categories",
+      "File Uploads"
+    ],
+    "mimes": [
+      "application/x-ufed-fileupload"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 208,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L208"
+  },
+  {
+    "name": "Financial Accounts",
+    "hierarchy": [
+      "Categories",
+      "Financial Accounts"
+    ],
+    "mimes": [
+      "application/x-ufed-financialaccount"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 209,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L209"
+  },
+  {
+    "name": "Transfers of Funds",
+    "hierarchy": [
+      "Categories",
+      "Transfers of Funds"
+    ],
+    "mimes": [
+      "application/x-ufed-transferoffunds"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 210,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L210"
+  },
+  {
+    "name": "Fuzzy Data",
+    "hierarchy": [
+      "Categories",
+      "Fuzzy Data"
+    ],
+    "mimes": [
+      "application/x-ufed-fuzzyentitymodel",
+      "application/x-ufed-fuzzytimelinemodel"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 211,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L211"
+  },
+  {
+    "name": "Journeys",
+    "hierarchy": [
+      "Categories",
+      "Journeys"
+    ],
+    "mimes": [
+      "application/x-ufed-journey"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 212,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L212"
+  },
+  {
+    "name": "Networks Usage",
+    "hierarchy": [
+      "Categories",
+      "Networks Usage"
+    ],
+    "mimes": [
+      "application/x-ufed-networkusage"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 213,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L213"
+  },
+  {
+    "name": "Recognized Devices",
+    "hierarchy": [
+      "Categories",
+      "Recognized Devices"
+    ],
+    "mimes": [
+      "application/x-ufed-recognizeddevice"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 214,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L214"
+  },
+  {
+    "name": "Social Media Activities",
+    "hierarchy": [
+      "Categories",
+      "Social Media Activities"
+    ],
+    "mimes": [
+      "application/x-ufed-socialmediaactivity"
+    ],
+    "path": "iped-app/resources/config/conf/CategoriesConfig.json",
+    "line": 215,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/config/conf/CategoriesConfig.json#L215"
+  }
+]

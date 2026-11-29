@@ -1,0 +1,31 @@
+PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Consulte os dados de casos junto com o vocabulário. O aplicativo é
+# obtido do tipo de mensagem, e o papel vem do vínculo efetivo.
+SELECT DISTINCT ?aplicativo ?mensagem ?papel ?conta WHERE {
+  ?mensagem a ?tipo .
+  ?tipo rdfs:subClassOf* iped:InstantMessage ;
+        iped:applicationName ?aplicativo .
+  ?conta a/rdfs:subClassOf* iped:Account .
+  {
+    ?mensagem ?propriedade ?conta .
+    ?propriedade rdfs:subPropertyOf* iped:observedInAccountContext .
+    BIND("contexto da mensagem" AS ?papel)
+  } UNION {
+    ?conta iped:hasObservedWhatsAppMessage ?mensagem .
+    BIND("contexto da mensagem" AS ?papel)
+  } UNION {
+    ?mensagem (iped:sentByAccount|iped:sentBy/iped:referencesAccount) ?conta .
+    BIND("remetente" AS ?papel)
+  } UNION {
+    ?mensagem (iped:addressedToAccount|iped:addressedTo/iped:referencesAccount) ?conta .
+    BIND("destinatário endereçado" AS ?papel)
+  } UNION {
+    ?mensagem (iped:inConversation|^iped:containsMessage) ?conversa .
+    ?conversa ?propriedade ?conta .
+    ?propriedade rdfs:subPropertyOf* iped:conversationObservedInAccountContext .
+    BIND("contexto da conversa" AS ?papel)
+  }
+}
+ORDER BY ?aplicativo ?mensagem ?papel ?conta

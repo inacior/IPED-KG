@@ -1,0 +1,45 @@
+@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix qa: <urn:iped:qa:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+qa:DocumentedTerm a sh:NodeShape ;
+    sh:targetClass owl:Class, owl:ObjectProperty, owl:DatatypeProperty ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 2 ;
+        sh:uniqueLang true ;
+        sh:languageIn ( "pt" "en" ) ;
+    ] ;
+    sh:property [
+        sh:path rdfs:comment ;
+        sh:qualifiedValueShape [ sh:languageIn ( "pt" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:minLength 10 ;
+    ] ;
+    sh:property [
+        sh:path iped:sourceSymbol ;
+        sh:minCount 1 ;
+        sh:minLength 1 ;
+    ] ;
+    sh:property [
+        sh:path iped:sourceCode ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:pattern "^https://github[.]com/sepinf-inc/IPED/blob/[0-9a-f]{40}/.+#L[0-9]+(-L[0-9]+)?$" ;
+    ] .
+
+qa:DeclaredProperty a sh:NodeShape ;
+    sh:targetClass owl:ObjectProperty, owl:DatatypeProperty ;
+    sh:property [
+        sh:path rdfs:domain ; sh:minCount 1 ; sh:maxCount 1 ; sh:class owl:Class ;
+    ] ;
+    sh:property [
+        sh:path rdfs:range ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+    ] .
+
+qa:ObjectPropertyRange a sh:NodeShape ;
+    sh:targetClass owl:ObjectProperty ;
+    sh:property [ sh:path rdfs:range ; sh:class owl:Class ] .

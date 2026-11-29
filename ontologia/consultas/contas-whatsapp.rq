@@ -1,0 +1,20 @@
+PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Consulte o grafo de casos junto com o vocabulário. Os caminhos também
+# funcionam quando as cadeias OWL ainda não foram materializadas.
+SELECT DISTINCT ?mensagem ?papel ?conta WHERE {
+  ?mensagem a/rdfs:subClassOf* iped:WhatsAppMessage .
+  ?conta a/rdfs:subClassOf* iped:WhatsAppAccount .
+  {
+    ?mensagem (iped:observedInWhatsAppAccountContext|^iped:hasObservedWhatsAppMessage) ?conta .
+    BIND("contexto da extração" AS ?papel)
+  } UNION {
+    ?mensagem (iped:sentByAccount|iped:sentBy/iped:referencesAccount) ?conta .
+    BIND("remetente" AS ?papel)
+  } UNION {
+    ?mensagem (iped:addressedToAccount|iped:addressedTo/iped:referencesAccount) ?conta .
+    BIND("destinatário endereçado" AS ?papel)
+  }
+}
+ORDER BY ?mensagem ?papel ?conta

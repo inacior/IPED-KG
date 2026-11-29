@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1078" viewBox="0 0 760 1078" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Subgrafo de comunicações do IPED-KG</title>
+  <desc id="descricao">Cada classe de conversa ou mensagem tem um nó próprio para cada um dos onze aplicativos. As arestas mostram subclasses, relações entre conversas, mensagens, participantes, contas e anexos, e propriedades de dados.</desc>
+  <defs>
+    <marker id="objeto" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#294d68"/>
+    </marker>
+    <marker id="subclasse" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="white" stroke="#4a5d6b" stroke-width="1.3"/>
+    </marker>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; fill: #162e3e; }
+      .classe-app { fill: #edf5fb; stroke: #7394ad; stroke-width: 1.4; }
+      .classe { fill: #cfe4f5; stroke: #547997; stroke-width: 1.7; }
+      .atributos { fill: #f6f9fc; stroke: #91a8b8; stroke-width: 1.15; }
+      .titulo { font-weight: bold; font-size: 19px; }
+      .rotulo { font-weight: bold; font-size: 20px; }
+      .app { font-size: 17px; }
+      .campo { font-size: 15px; }
+      .propriedade { font-size: 15px; fill: #233e52; }
+      .ligacao { stroke: #294d68; stroke-width: 2; fill: none; marker-end: url(#objeto); }
+      .hierarquia { stroke: #4a5d6b; stroke-width: 1.45; stroke-dasharray: 5 4; fill: none; marker-end: url(#subclasse); }
+      .dados { stroke: #5e7f94; stroke-width: 1.55; stroke-dasharray: 1.4 3.4; fill: none; }
+    </style>
+  </defs>
+  <text x="127" y="28" text-anchor="middle" class="titulo">Conversas por aplicativo</text>
+  <text x="633" y="28" text-anchor="middle" class="titulo">Mensagens por aplicativo</text>
+  <g data-class="WhatsAppConversation">
+    <rect x="13" y="48" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="69" text-anchor="middle" class="app">WhatsAppConversation</text>
+  </g>
+  <path d="M 241 63 C 341 63 341 507.5 235.3 572.5" class="hierarquia" data-from="WhatsAppConversation" data-to="Conversation"/>
+  <g data-class="TelegramConversation">
+    <rect x="13" y="87" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="108" text-anchor="middle" class="app">TelegramConversation</text>
+  </g>
+  <path d="M 241 102 C 334 102 334 505.5 231.3 570.5" class="hierarquia" data-from="TelegramConversation" data-to="Conversation"/>
+  <g data-class="DiscordConversation">
+    <rect x="13" y="126" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="147" text-anchor="middle" class="app">DiscordConversation</text>
+  </g>
+  <path d="M 241 141 C 327 141 327 503.5 226.9 568.5" class="hierarquia" data-from="DiscordConversation" data-to="Conversation"/>
+  <g data-class="SkypeConversation">
+    <rect x="13" y="165" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="186" text-anchor="middle" class="app">SkypeConversation</text>
+  </g>
+  <path d="M 241 180 C 320 180 320 501.7 222.1 566.7" class="hierarquia" data-from="SkypeConversation" data-to="Conversation"/>
+  <g data-class="ThreemaConversation">
+    <rect x="13" y="204" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="225" text-anchor="middle" class="app">ThreemaConversation</text>
+  </g>
+  <path d="M 241 219 C 313 219 313 500.0 216.9 565.0" class="hierarquia" data-from="ThreemaConversation" data-to="Conversation"/>
+  <g data-class="FacebookConversation">
+    <rect x="13" y="243" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="264" text-anchor="middle" class="app">FacebookConversation</text>
+  </g>
+  <path d="M 241 258 C 306 258 306 498.5 211.5 563.5" class="hierarquia" data-from="FacebookConversation" data-to="Conversation"/>
+  <g data-class="InstagramConversation">
+    <rect x="13" y="282" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="303" text-anchor="middle" class="app">InstagramConversation</text>
+  </g>
+  <path d="M 241 297 C 299 297 299 497.1 205.7 562.1" class="hierarquia" data-from="InstagramConversation" data-to="Conversation"/>
+  <g data-class="SignalConversation">
+    <rect x="13" y="321" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="342" text-anchor="middle" class="app">SignalConversation</text>
+  </g>
+  <path d="M 241 336 C 292 336 292 496.0 199.7 561.0" class="hierarquia" data-from="SignalConversation" data-to="Conversation"/>
+  <g data-class="SnapchatConversation">
+    <rect x="13" y="360" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="381" text-anchor="middle" class="app">SnapchatConversation</text>
+  </g>
+  <path d="M 241 375 C 285 375 285 495.0 193.4 560.0" class="hierarquia" data-from="SnapchatConversation" data-to="Conversation"/>
+  <g data-class="TikTokConversation">
+    <rect x="13" y="399" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="420" text-anchor="middle" class="app">TikTokConversation</text>
+  </g>
+  <path d="M 241 414 C 278 414 278 494.2 187.0 559.2" class="hierarquia" data-from="TikTokConversation" data-to="Conversation"/>
+  <g data-class="ViberConversation">
+    <rect x="13" y="438" width="228" height="30" rx="15" class="classe-app"/>
+    <text x="127" y="459" text-anchor="middle" class="app">ViberConversation</text>
+  </g>
+  <path d="M 241 453 C 271 453 271 493.6 180.4 558.6" class="hierarquia" data-from="ViberConversation" data-to="Conversation"/>
+  <g data-class="WhatsAppMessage">
+    <rect x="526" y="48" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="69" text-anchor="middle" class="app">WhatsAppMessage</text>
+  </g>
+  <path d="M 526 63 C 426 63 426 435.9 474.1 500.9" class="hierarquia" data-from="WhatsAppMessage" data-to="InstantMessage"/>
+  <g data-class="TelegramMessage">
+    <rect x="526" y="87" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="108" text-anchor="middle" class="app">TelegramMessage</text>
+  </g>
+  <path d="M 526 102 C 433 102 433 434.2 478.7 499.2" class="hierarquia" data-from="TelegramMessage" data-to="InstantMessage"/>
+  <g data-class="DiscordMessage">
+    <rect x="526" y="126" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="147" text-anchor="middle" class="app">DiscordMessage</text>
+  </g>
+  <path d="M 526 141 C 440 141 440 432.6 483.9 497.6" class="hierarquia" data-from="DiscordMessage" data-to="InstantMessage"/>
+  <g data-class="SkypeMessage">
+    <rect x="526" y="165" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="186" text-anchor="middle" class="app">SkypeMessage</text>
+  </g>
+  <path d="M 526 180 C 447 180 447 431.1 489.4 496.1" class="hierarquia" data-from="SkypeMessage" data-to="InstantMessage"/>
+  <g data-class="ThreemaMessage">
+    <rect x="526" y="204" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="225" text-anchor="middle" class="app">ThreemaMessage</text>
+  </g>
+  <path d="M 526 219 C 454 219 454 429.7 495.4 494.7" class="hierarquia" data-from="ThreemaMessage" data-to="InstantMessage"/>
+  <g data-class="FacebookMessage">
+    <rect x="526" y="243" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="264" text-anchor="middle" class="app">FacebookMessage</text>
+  </g>
+  <path d="M 526 258 C 461 258 461 428.5 501.8 493.5" class="hierarquia" data-from="FacebookMessage" data-to="InstantMessage"/>
+  <g data-class="InstagramMessage">
+    <rect x="526" y="282" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="303" text-anchor="middle" class="app">InstagramMessage</text>
+  </g>
+  <path d="M 526 297 C 468 297 468 427.4 508.5 492.4" class="hierarquia" data-from="InstagramMessage" data-to="InstantMessage"/>
+  <g data-class="SignalMessage">
+    <rect x="526" y="321" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="342" text-anchor="middle" class="app">SignalMessage</text>
+  </g>
+  <path d="M 526 336 C 475 336 475 426.4 515.5 491.4" class="hierarquia" data-from="SignalMessage" data-to="InstantMessage"/>
+  <g data-class="SnapchatMessage">
+    <rect x="526" y="360" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="381" text-anchor="middle" class="app">SnapchatMessage</text>
+  </g>
+  <path d="M 526 375 C 482 375 482 425.6 522.8 490.6" class="hierarquia" data-from="SnapchatMessage" data-to="InstantMessage"/>
+  <g data-class="TikTokMessage">
+    <rect x="526" y="399" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="420" text-anchor="middle" class="app">TikTokMessage</text>
+  </g>
+  <path d="M 526 414 C 489 414 489 425.0 530.3 490.0" class="hierarquia" data-from="TikTokMessage" data-to="InstantMessage"/>
+  <g data-class="ViberMessage">
+    <rect x="526" y="438" width="214" height="30" rx="15" class="classe-app"/>
+    <text x="633" y="459" text-anchor="middle" class="app">ViberMessage</text>
+  </g>
+  <path d="M 526 453 C 496 453 496 424.5 537.9 489.5" class="hierarquia" data-from="ViberMessage" data-to="InstantMessage"/>
+
+  <ellipse cx="557" cy="516" rx="100" ry="27" class="classe"/>
+  <text x="557" y="523" text-anchor="middle" class="rotulo">InstantMessage</text>
+  <path d="M 557 543 V 557" class="hierarquia" data-from="InstantMessage" data-to="Message"/>
+
+  <ellipse cx="164" cy="591" rx="86" ry="33" class="classe"/>
+  <text x="164" y="598" text-anchor="middle" class="rotulo">Conversation</text>
+  <ellipse cx="557" cy="591" rx="78" ry="33" class="classe"/>
+  <text x="557" y="598" text-anchor="middle" class="rotulo">Message</text>
+
+  <path d="M 245 580 H 483" class="ligacao" data-property="containsMessage" data-from="Conversation" data-to="Message"/>
+  <text x="364" y="573" text-anchor="middle" class="propriedade">containsMessage</text>
+  <path d="M 483 603 H 244" class="ligacao" data-property="inConversation" data-from="Message" data-to="Conversation"/>
+  <text x="364" y="621" text-anchor="middle" class="propriedade">inConversation</text>
+
+  <path d="M 128 621 Q 119 634 118 654" class="dados"/>
+  <g data-domain="Conversation">
+    <rect x="14" y="654" width="238" height="65" rx="9" class="atributos"/>
+    <text x="25" y="676" class="titulo">Dados da conversa</text>
+    <text x="25" y="696" class="campo" style="font-size:14px" data-property="ufedConversationReportedAccount" data-type="string">ufedConversationReportedAccount</text>
+    <text x="25" y="712" class="campo">(string)</text>
+  </g>
+
+  <ellipse cx="335" cy="793" rx="80" ry="30" class="classe"/>
+  <text x="335" y="800" text-anchor="middle" class="rotulo">Participant</text>
+  <path d="M 209 619 C 298 662 248 739 291 768" class="ligacao" data-property="hasParticipant" data-from="Conversation" data-to="Participant"/>
+  <text x="269" y="700" class="propriedade">hasParticipant</text>
+  <path d="M 514 619 C 481 670 397 743 366 765" class="ligacao" data-property="sentBy" data-from="Message" data-to="Participant"/>
+  <text x="387" y="682" class="propriedade">sentBy</text>
+  <path d="M 551 624 C 536 711 482 759 409 783" class="ligacao" data-property="addressedTo" data-from="Message" data-to="Participant"/>
+  <text x="426" y="800" class="propriedade">addressedTo</text>
+
+  <ellipse cx="335" cy="909" rx="62" ry="29" class="classe"/>
+  <text x="335" y="916" text-anchor="middle" class="rotulo">Account</text>
+  <path d="M 335 823 V 880" class="ligacao" data-property="referencesAccount" data-from="Participant" data-to="Account"/>
+  <text x="345" y="854" class="propriedade">referencesAccount</text>
+
+  <path d="M 259 805 Q 216 816 198 846" class="dados"/>
+  <g data-domain="Participant">
+    <rect x="14" y="846" width="248" height="144" rx="9" class="atributos"/>
+    <text x="25" y="871" class="titulo">Dados do participante</text>
+    <text x="25" y="896" class="campo" data-property="participantIdentifier" data-type="string">participantIdentifier (string)</text>
+    <text x="25" y="915" class="campo" data-property="participantDisplayName" data-type="string">participantDisplayName (string)</text>
+    <text x="25" y="934" class="campo" data-property="reportedGroupAdmin" data-type="boolean">reportedGroupAdmin (boolean)</text>
+    <text x="25" y="953" class="campo" data-property="deliveryTimestamp" data-type="dateTime">deliveryTimestamp (dateTime)</text>
+    <text x="25" y="972" class="campo" data-property="readTimestamp" data-type="dateTime">readTimestamp (dateTime)</text>
+  </g>
+
+  <path d="M 587 622 C 599 648 616 673 625 699" class="ligacao" data-property="referencesAttachment" data-from="Message" data-to="AttachmentReference"/>
+  <text x="608" y="658" class="propriedade" style="font-size:14px">referencesAttachment</text>
+  <ellipse cx="625" cy="726" rx="106" ry="27" class="classe"/>
+  <text x="625" y="733" text-anchor="middle" class="rotulo">AttachmentReference</text>
+  <path d="M 625 753 V 788" class="ligacao" data-property="hasResolutionAttempt" data-from="AttachmentReference" data-to="AttachmentResolutionAttempt"/>
+  <text x="614" y="777" text-anchor="end" class="propriedade">hasResolutionAttempt</text>
+  <ellipse cx="625" cy="815" rx="124" ry="27" class="classe"/>
+  <text x="625" y="822" text-anchor="middle" class="rotulo" style="font-size:16px">AttachmentResolutionAttempt</text>
+  <path d="M 625 842 V 875" class="ligacao" data-property="attemptLocatedItem" data-from="AttachmentResolutionAttempt" data-to="FileItem"/>
+  <text x="615" y="864" text-anchor="end" class="propriedade">attemptLocatedItem</text>
+  <ellipse cx="625" cy="900" rx="65" ry="25" class="classe"/>
+  <text x="625" y="907" text-anchor="middle" class="rotulo">FileItem</text>
+
+  <path d="M 631 601 Q 753 603 753 668 V 977 Q 753 987 737 987" class="dados"/>
+  <g data-domain="Message">
+    <rect x="480" y="941" width="257" height="102" rx="9" class="atributos"/>
+    <text x="492" y="965" class="titulo">Dados da mensagem</text>
+    <text x="492" y="988" class="campo" data-property="messageBody" data-type="string">messageBody (string)</text>
+    <text x="492" y="1007" class="campo" data-property="messageTimestamp" data-type="dateTime">messageTimestamp (dateTime)</text>
+    <text x="492" y="1026" class="campo" data-property="messageStatus" data-type="string">messageStatus (string)</text>
+  </g>
+</svg>

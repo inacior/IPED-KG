@@ -1,0 +1,12 @@
+PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?aplicativo ?classe ?superclasse ?modalidade WHERE {
+  ?classe a owl:Class ;
+          iped:applicationName ?aplicativo ;
+          iped:supportBasis ?modalidade ;
+          rdfs:subClassOf ?superclasse .
+  FILTER (isIRI(?superclasse))
+}
+ORDER BY ?aplicativo ?classe ?modalidade

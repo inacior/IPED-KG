@@ -1,0 +1,12 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?propriedade ?dominio ?alcance ?superpropriedade ?inversa ?transitiva ?temCadeia WHERE {
+  ?propriedade a owl:ObjectProperty ;
+    rdfs:domain ?dominio ;
+    rdfs:range ?alcance .
+  OPTIONAL { ?propriedade rdfs:subPropertyOf ?superpropriedade }
+  OPTIONAL { ?propriedade (owl:inverseOf|^owl:inverseOf) ?inversa }
+  BIND(EXISTS { ?propriedade a owl:TransitiveProperty } AS ?transitiva)
+  BIND(EXISTS { ?propriedade owl:propertyChainAxiom ?cadeia } AS ?temCadeia)
+}
+ORDER BY ?propriedade

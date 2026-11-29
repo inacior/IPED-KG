@@ -1,0 +1,1309 @@
+[
+  {
+    "path": "iped-app/resources/scripts/parsers/PythonParserExample.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserExample.py#L1",
+    "functions": [
+      {
+        "name": "getSupportedTypes",
+        "line": 16,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserExample.py#L16"
+      },
+      {
+        "name": "parse",
+        "line": 39,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserExample.py#L39"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "metadata.add(\"propertyName\", \"propertyValue\")",
+        "line": 86,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserExample.py#L86"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/parsers/PythonParserJabber.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L1",
+    "functions": [
+      {
+        "name": "getSupportedTypes",
+        "line": 39,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L39"
+      },
+      {
+        "name": "parse",
+        "line": 64,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L64"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "nicknames_set.add(message_sender)",
+        "line": 191,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L191"
+      },
+      {
+        "expression": "meta.set(BasicProps.LENGTH, \"\")",
+        "line": 235,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L235"
+      },
+      {
+        "expression": "meta.set(TikaCoreProperties.RESOURCE_NAME_KEY, msg_name_prefix + str(msg_num))",
+        "line": 236,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L236"
+      },
+      {
+        "expression": "meta.set(Message.MESSAGE_FROM, iped_sender)",
+        "line": 237,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L237"
+      },
+      {
+        "expression": "meta.set(Message.MESSAGE_TO, iped_receiver)",
+        "line": 238,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L238"
+      },
+      {
+        "expression": "meta.set(ExtraProperties.MESSAGE_DATE,iped_date)",
+        "line": 239,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L239"
+      },
+      {
+        "expression": "meta.set(ExtraProperties.MESSAGE_BODY,iped_text)",
+        "line": 240,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L240"
+      },
+      {
+        "expression": "meta.set(StandardParser.INDEXER_CONTENT_TYPE, self.instant_message_mime)",
+        "line": 241,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L241"
+      },
+      {
+        "expression": "extractor.parseEmbedded(EmptyInputStream(), handler, meta, False)",
+        "line": 242,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/PythonParserJabber.py#L242"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/ares_decoder.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/ares_decoder.js#L1",
+    "functions": [
+      {
+        "name": "hextostring",
+        "line": 1,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/ares_decoder.js#L1"
+      },
+      {
+        "name": "hexDatatostring",
+        "line": 21,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/ares_decoder.js#L21"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/windows_mru.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/windows_mru.js#L1",
+    "functions": [
+      {
+        "name": "decodeUserAssist",
+        "line": 1,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/parsers/iped.parsers.registry.RegistryParser/windows_mru.js#L1"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/regex_validators/ExampleCryptoSeedPhraseValidator.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleCryptoSeedPhraseValidator.js#L1",
+    "functions": [
+      {
+        "name": "getRegexNames",
+        "line": 13,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleCryptoSeedPhraseValidator.js#L13"
+      },
+      {
+        "name": "validate",
+        "line": 22,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleCryptoSeedPhraseValidator.js#L22"
+      },
+      {
+        "name": "format",
+        "line": 53,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleCryptoSeedPhraseValidator.js#L53"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/regex_validators/ExampleValidator.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleValidator.js#L1",
+    "functions": [
+      {
+        "name": "getRegexNames",
+        "line": 10,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleValidator.js#L10"
+      },
+      {
+        "name": "validate",
+        "line": 19,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleValidator.js#L19"
+      },
+      {
+        "name": "format",
+        "line": 28,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/regex_validators/ExampleValidator.js#L28"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/AgeEstimationTask.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L1",
+    "functions": [
+      {
+        "name": "__init__",
+        "line": 69,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L69"
+      },
+      {
+        "name": "isEnabled",
+        "line": 75,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L75"
+      },
+      {
+        "name": "processQueueEnd",
+        "line": 78,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L78"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 81,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L81"
+      },
+      {
+        "name": "init",
+        "line": 85,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L85"
+      },
+      {
+        "name": "finish",
+        "line": 212,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L212"
+      },
+      {
+        "name": "sendToNextTask",
+        "line": 249,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L249"
+      },
+      {
+        "name": "isToProcessBatch",
+        "line": 263,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L263"
+      },
+      {
+        "name": "process",
+        "line": 268,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L268"
+      },
+      {
+        "name": "supported",
+        "line": 413,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L413"
+      },
+      {
+        "name": "loadModelAndProcessor",
+        "line": 419,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L419"
+      },
+      {
+        "name": "createSemaphore",
+        "line": 463,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L463"
+      },
+      {
+        "name": "processImages",
+        "line": 474,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L474"
+      },
+      {
+        "name": "makePrediction",
+        "line": 557,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L557"
+      },
+      {
+        "name": "uncapitalize",
+        "line": 582,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L582"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "item.setExtraAttribute('faceAge:estimationStatus', 'skipped_hashdb')",
+        "line": 290,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L290"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:scores', age_estimation_data['faceAgeScores'])",
+        "line": 300,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L300"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:labels', age_estimation_data['faceAgeLabels'])",
+        "line": 301,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L301"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:count:' + uncapitalize(label), age_estimation_data['faceAgeLabelsCounts'][label])",
+        "line": 304,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L304"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:maxScore:' + uncapitalize(label), age_estimation_data['faceAgeLabelsScores'][label])",
+        "line": 307,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L307"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:estimationStatus', 'success')",
+        "line": 309,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L309"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:estimationStatus', 'failed_invalid_image')",
+        "line": 393,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L393"
+      },
+      {
+        "expression": "item.setExtraAttribute('faceAge:estimationStatus', 'failed_preprocessing')",
+        "line": 398,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L398"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:scores', scores)",
+        "line": 515,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L515"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:labels', label)",
+        "line": 516,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L516"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:scores', age_class_scores + scores)",
+        "line": 518,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L518"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:labels', age_class_labels + label)",
+        "line": 519,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L519"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:estimationStatus', 'success')",
+        "line": 524,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L524"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:count:' + uncapitalize(label), item_faces_labels_counts[label])",
+        "line": 530,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L530"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('faceAge:maxScore:' + uncapitalize(label), item_faces_labels_max_scores_dict[label])",
+        "line": 535,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/AgeEstimationTask.py#L535"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/CSAMDetectorTask.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1",
+    "functions": [
+      {
+        "name": "carregar_e_configurar_modelo",
+        "line": 117,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L117"
+      },
+      {
+        "name": "detect_best_config",
+        "line": 301,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L301"
+      },
+      {
+        "name": "get_dynamic_batch",
+        "line": 371,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L371"
+      },
+      {
+        "name": "processFrameTensors",
+        "line": 414,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L414"
+      },
+      {
+        "name": "processar_imagem",
+        "line": 425,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L425"
+      },
+      {
+        "name": "get_tensor_from_path_or_bytes",
+        "line": 451,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L451"
+      },
+      {
+        "name": "createSemaphore",
+        "line": 493,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L493"
+      },
+      {
+        "name": "extrair_e_formatar_dois_digitos",
+        "line": 502,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L502"
+      },
+      {
+        "name": "isItemImage",
+        "line": 508,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L508"
+      },
+      {
+        "name": "isItemVideo",
+        "line": 518,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L518"
+      },
+      {
+        "name": "isItemAnimatedImage",
+        "line": 528,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L528"
+      },
+      {
+        "name": "softmax",
+        "line": 538,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L538"
+      },
+      {
+        "name": "convertJavaByteArray",
+        "line": 543,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L543"
+      },
+      {
+        "name": "supported",
+        "line": 546,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L546"
+      },
+      {
+        "name": "get_scores_from_prediction",
+        "line": 556,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L556"
+      },
+      {
+        "name": "md5_bytes_para_hex_maiusculo",
+        "line": 580,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L580"
+      },
+      {
+        "name": "__init__",
+        "line": 595,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L595"
+      },
+      {
+        "name": "isEnabled",
+        "line": 601,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L601"
+      },
+      {
+        "name": "processQueueEnd",
+        "line": 604,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L604"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 607,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L607"
+      },
+      {
+        "name": "init",
+        "line": 611,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L611"
+      },
+      {
+        "name": "process",
+        "line": 801,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L801"
+      },
+      {
+        "name": "sendToNextTask",
+        "line": 979,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L979"
+      },
+      {
+        "name": "isToProcessBatch",
+        "line": 993,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L993"
+      },
+      {
+        "name": "finish",
+        "line": 998,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L998"
+      },
+      {
+        "name": "create_bookmark_from_query",
+        "line": 1056,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1056"
+      },
+      {
+        "name": "fazer_predicao",
+        "line": 1085,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1085"
+      },
+      {
+        "name": "processar_lote_de_imagens",
+        "line": 1174,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1174"
+      },
+      {
+        "name": "classify_video_with_full_scores",
+        "line": 1193,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1193"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SKIP_SIZE)",
+        "line": 830,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L830"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SKIP_DIMENSION)",
+        "line": 851,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L851"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SKIP_HASHDB)",
+        "line": 859,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L859"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAM_SCORE, csam_score)",
+        "line": 873,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L873"
+      },
+      {
+        "expression": "item.setExtraAttribute(PORN_SCORE, porn_score)",
+        "line": 874,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L874"
+      },
+      {
+        "expression": "item.setExtraAttribute(OTHER_SCORE, other_score)",
+        "line": 875,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L875"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAMDETECTOR_CATEGORY, csam_category)",
+        "line": 876,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L876"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:triggerFrame', trigger_frame_index)",
+        "line": 878,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L878"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:hitPercentage', hit_perc_formatted)",
+        "line": 879,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L879"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:avgConfidence', avg_conf_formatted)",
+        "line": 880,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L880"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SUCCESS)",
+        "line": 882,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L882"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_FAIL_NO_RESULTS)",
+        "line": 894,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L894"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAM_SCORE, results['csam_score_formatado'])",
+        "line": 939,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L939"
+      },
+      {
+        "expression": "item.setExtraAttribute(PORN_SCORE, results['porn_score_formatado'])",
+        "line": 940,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L940"
+      },
+      {
+        "expression": "item.setExtraAttribute(OTHER_SCORE, results['other_score_formatado'])",
+        "line": 941,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L941"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAMDETECTOR_CATEGORY, class_info['class'])",
+        "line": 944,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L944"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:triggerFrame', class_info['trigger_frame_index'])",
+        "line": 947,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L947"
+      },
+      {
+        "expression": "#item.setExtraAttribute('ai:csamDetector:totalFrames', risk_meta['total_frames'])",
+        "line": 950,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L950"
+      },
+      {
+        "expression": "#item.setExtraAttribute('ai:csamDetector:hitCount', risk_meta['hit_count'])",
+        "line": 951,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L951"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:hitPercentage', hit_perc_formatted)",
+        "line": 957,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L957"
+      },
+      {
+        "expression": "item.setExtraAttribute('ai:csamDetector:avgConfidence', avg_conf_formatted)",
+        "line": 958,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L958"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SUCCESS)",
+        "line": 961,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L961"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_FAIL_NO_RESULTS)",
+        "line": 968,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L968"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAM_SCORE, results['csam_score_formatado'])",
+        "line": 1186,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1186"
+      },
+      {
+        "expression": "item.setExtraAttribute(PORN_SCORE, results['porn_score_formatado'])",
+        "line": 1187,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1187"
+      },
+      {
+        "expression": "item.setExtraAttribute(OTHER_SCORE, results['other_score_formatado'])",
+        "line": 1188,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1188"
+      },
+      {
+        "expression": "item.setExtraAttribute(CSAMDETECTOR_CATEGORY, results['csam_category'])",
+        "line": 1189,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1189"
+      },
+      {
+        "expression": "item.setExtraAttribute(AI_CLASSIFICATION_STATUS_ATTR, AI_CLASSIFICATION_SUCCESS)",
+        "line": 1190,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/CSAMDetectorTask.py#L1190"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/ExampleScriptTask.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L1",
+    "functions": [
+      {
+        "name": "getName",
+        "line": 9,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L9"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 17,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L17"
+      },
+      {
+        "name": "init",
+        "line": 27,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L27"
+      },
+      {
+        "name": "finish",
+        "line": 36,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L36"
+      },
+      {
+        "name": "process",
+        "line": 83,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L83"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "* addCategory(String), removeCategory(String), setMediaTypeStr(String)",
+        "line": 79,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L79"
+      },
+      {
+        "expression": "* setExtraAttribute(key, value), setParsedTextCache(String)",
+        "line": 80,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L80"
+      },
+      {
+        "expression": "item.setExtraAttribute(\"containsMaria\", \"true\");",
+        "line": 93,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/ExampleScriptTask.js#L93"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/FaceRecognitionProcess.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionProcess.py#L1",
+    "functions": [
+      {
+        "name": "rotateImg",
+        "line": 25,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionProcess.py#L25"
+      },
+      {
+        "name": "convertToRGB",
+        "line": 39,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionProcess.py#L39"
+      },
+      {
+        "name": "main",
+        "line": 51,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionProcess.py#L51"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/FaceRecognitionTask.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L1",
+    "functions": [
+      {
+        "name": "createProcessQueue",
+        "line": 50,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L50"
+      },
+      {
+        "name": "log_stderr",
+        "line": 57,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L57"
+      },
+      {
+        "name": "createExternalProcess",
+        "line": 68,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L68"
+      },
+      {
+        "name": "pingExternalProcess",
+        "line": 86,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L86"
+      },
+      {
+        "name": "isEnabled",
+        "line": 101,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L101"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 104,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L104"
+      },
+      {
+        "name": "init",
+        "line": 110,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L110"
+      },
+      {
+        "name": "finish",
+        "line": 204,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L204"
+      },
+      {
+        "name": "convertTuplesToList",
+        "line": 227,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L227"
+      },
+      {
+        "name": "cacheResults",
+        "line": 232,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L232"
+      },
+      {
+        "name": "process",
+        "line": 239,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L239"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_COUNT, face_count)",
+        "line": 268,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L268"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_LOCATIONS, face_locations)",
+        "line": 271,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L271"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_ENCODINGS, face_encodings)",
+        "line": 272,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L272"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_COUNT, 0)",
+        "line": 352,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L352"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_LOCATIONS, face_locations)",
+        "line": 382,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L382"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_ENCODINGS, face_encodings)",
+        "line": 383,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L383"
+      },
+      {
+        "expression": "item.setExtraAttribute(ExtraProperties.FACE_COUNT, face_count)",
+        "line": 384,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/FaceRecognitionTask.py#L384"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L1",
+    "functions": [
+      {
+        "name": "getName",
+        "line": 8,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L8"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 12,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L12"
+      },
+      {
+        "name": "init",
+        "line": 14,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L14"
+      },
+      {
+        "name": "finish",
+        "line": 16,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L16"
+      },
+      {
+        "name": "process",
+        "line": 40,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L40"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "* addCategory(String), removeCategory(String), setMediaTypeStr(String)",
+        "line": 36,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L36"
+      },
+      {
+        "expression": "* setExtraAttribute(key, value), setParsedTextCache(String)",
+        "line": 37,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/IgnoreFilesByPathTask.js#L37"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L1",
+    "functions": [
+      {
+        "name": "loadModel",
+        "line": 30,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L30"
+      },
+      {
+        "name": "createSemaphore",
+        "line": 47,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L47"
+      },
+      {
+        "name": "isImage",
+        "line": 58,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L58"
+      },
+      {
+        "name": "isSupportedVideo",
+        "line": 61,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L61"
+      },
+      {
+        "name": "supported",
+        "line": 64,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L64"
+      },
+      {
+        "name": "convertJavaByteArray",
+        "line": 67,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L67"
+      },
+      {
+        "name": "loadRawImage",
+        "line": 74,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L74"
+      },
+      {
+        "name": "__init__",
+        "line": 88,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L88"
+      },
+      {
+        "name": "isEnabled",
+        "line": 93,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L93"
+      },
+      {
+        "name": "processQueueEnd",
+        "line": 96,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L96"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 99,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L99"
+      },
+      {
+        "name": "init",
+        "line": 103,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L103"
+      },
+      {
+        "name": "finish",
+        "line": 114,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L114"
+      },
+      {
+        "name": "sendToNextTask",
+        "line": 127,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L127"
+      },
+      {
+        "name": "isToProcessBatch",
+        "line": 141,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L141"
+      },
+      {
+        "name": "process",
+        "line": 145,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L145"
+      },
+      {
+        "name": "processVideoFrames",
+        "line": 195,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L195"
+      },
+      {
+        "name": "videoScore",
+        "line": 227,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L227"
+      },
+      {
+        "name": "processImages",
+        "line": 241,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L241"
+      },
+      {
+        "name": "makePrediction",
+        "line": 250,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L250"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "item.setExtraAttribute('nsfw_nudity_score', score)",
+        "line": 157,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L157"
+      },
+      {
+        "expression": "item.setExtraAttribute('nsfw_error', 1)",
+        "line": 179,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L179"
+      },
+      {
+        "expression": "item.setExtraAttribute('nsfw_error', 2)",
+        "line": 187,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L187"
+      },
+      {
+        "expression": "item.setExtraAttribute('nsfw_nudity_score', finalScore)",
+        "line": 224,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L224"
+      },
+      {
+        "expression": "itemList[i].setExtraAttribute('nsfw_nudity_score', score)",
+        "line": 248,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/NSFWNudityDetectTask.py#L248"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/PythonScriptTask.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L1",
+    "functions": [
+      {
+        "name": "isEnabled",
+        "line": 13,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L13"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 17,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L17"
+      },
+      {
+        "name": "init",
+        "line": 24,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L24"
+      },
+      {
+        "name": "finish",
+        "line": 33,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L33"
+      },
+      {
+        "name": "process",
+        "line": 76,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L76"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "# addCategory(String), removeCategory(String), setMediaTypeStr(String)",
+        "line": 73,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L73"
+      },
+      {
+        "expression": "# setExtraAttribute(key, value), setParsedTextCache(String)",
+        "line": 74,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L74"
+      },
+      {
+        "expression": "item.setExtraAttribute(\"containsDotCom\", True)",
+        "line": 84,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonScriptTask.py#L84"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/PythonTaskInstancesHolder.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonTaskInstancesHolder.py#L1",
+    "functions": [
+      {
+        "name": "__init__",
+        "line": 26,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonTaskInstancesHolder.py#L26"
+      },
+      {
+        "name": "callFunction",
+        "line": 29,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonTaskInstancesHolder.py#L29"
+      },
+      {
+        "name": "getInstance",
+        "line": 42,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/PythonTaskInstancesHolder.py#L42"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/RefineCategoryTask.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L1",
+    "functions": [
+      {
+        "name": "getName",
+        "line": 8,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L8"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 12,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L12"
+      },
+      {
+        "name": "init",
+        "line": 14,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L14"
+      },
+      {
+        "name": "finish",
+        "line": 16,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L16"
+      },
+      {
+        "name": "process",
+        "line": 22,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L22"
+      },
+      {
+        "name": "isFromInternet",
+        "line": 574,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L574"
+      },
+      {
+        "name": "inSystemFolder",
+        "line": 599,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L599"
+      },
+      {
+        "name": "inRecycle",
+        "line": 614,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L614"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "e.setMediaTypeStr(\"application/vnd.apple.pages.13\");",
+        "line": 36,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L36"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/vnd.apple.numbers.13\");",
+        "line": 40,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L40"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/vnd.apple.keynote.13\");",
+        "line": 44,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L44"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-discord-chat+json\")",
+        "line": 55,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L55"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-discord-account\")",
+        "line": 58,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L58"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-vmdk-data\");",
+        "line": 63,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L63"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-raw-image\");",
+        "line": 67,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L67"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"video/mp2t\");",
+        "line": 71,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L71"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-whatsapp-user-xml\");",
+        "line": 112,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L112"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-telegram-user-conf\");",
+        "line": 117,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L117"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-customdestinations-entry\");",
+        "line": 213,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L213"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-automaticdestinations-entry\");",
+        "line": 217,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L217"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-recyclebin\");",
+        "line": 225,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L225"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-info2\");",
+        "line": 227,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L227"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-emule-preferences-ini\");",
+        "line": 480,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L480"
+      },
+      {
+        "expression": "e.setMediaTypeStr(\"application/x-emule-preferences-dat\");",
+        "line": 484,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineCategoryTask.js#L484"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/RefineMetadataTask.js",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L1",
+    "functions": [
+      {
+        "name": "getName",
+        "line": 5,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L5"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 9,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L9"
+      },
+      {
+        "name": "init",
+        "line": 13,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L13"
+      },
+      {
+        "name": "finish",
+        "line": 16,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L16"
+      },
+      {
+        "name": "parseISO6709",
+        "line": 19,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L19"
+      },
+      {
+        "name": "process",
+        "line": 35,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L35"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "metadata.add(\"common:geo:locations\", geoInfo.latitude + \";\" + geoInfo.longitude);",
+        "line": 55,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L55"
+      },
+      {
+        "expression": "metadata.set(\"modToInternalTimeDiff\", minDiff);",
+        "line": 97,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/RefineMetadataTask.js#L97"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/SearchHardwareWallets.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L1",
+    "functions": [
+      {
+        "name": "isEnabled",
+        "line": 28,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L28"
+      },
+      {
+        "name": "getConfigurables",
+        "line": 32,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L32"
+      },
+      {
+        "name": "init",
+        "line": 40,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L40"
+      },
+      {
+        "name": "finish",
+        "line": 52,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L52"
+      },
+      {
+        "name": "process",
+        "line": 84,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L84"
+      },
+      {
+        "name": "newSubItem",
+        "line": 120,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L120"
+      }
+    ],
+    "data_calls": [
+      {
+        "expression": "newItem.getMetadata().set(hwFound, 'true')",
+        "line": 130,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L130"
+      },
+      {
+        "expression": "newItem.getMetadata().set('Hardware-Wallet-VendorID', str(info.get('VendorID')))",
+        "line": 131,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L131"
+      },
+      {
+        "expression": "newItem.getMetadata().set('Hardware-Wallet-ProductID', str(info.get('ProductID')))",
+        "line": 132,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L132"
+      },
+      {
+        "expression": "newItem.getMetadata().set('Hardware-Wallet-VendorName', str(info.get('VendorName')))",
+        "line": 133,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L133"
+      },
+      {
+        "expression": "newItem.getMetadata().set('Hardware-Wallet-DeviceName', str(info.get('DeviceName')))",
+        "line": 134,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/SearchHardwareWallets.py#L134"
+      }
+    ]
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/Wav2Vec2Process.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/Wav2Vec2Process.py#L1",
+    "functions": [
+      {
+        "name": "main",
+        "line": 10,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/Wav2Vec2Process.py#L10"
+      }
+    ],
+    "data_calls": []
+  },
+  {
+    "path": "iped-app/resources/scripts/tasks/WhisperProcess.py",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/WhisperProcess.py#L1",
+    "functions": [
+      {
+        "name": "main",
+        "line": 13,
+        "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/resources/scripts/tasks/WhisperProcess.py#L13"
+      }
+    ],
+    "data_calls": []
+  }
+]

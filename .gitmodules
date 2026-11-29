@@ -1,0 +1,3 @@
+[submodule "sources/IPED-arch/IPED"]
+	path = sources/IPED-arch/IPED
+	url = https://github.com/sepinf-inc/IPED.git

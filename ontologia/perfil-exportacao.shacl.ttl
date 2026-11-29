@@ -1,0 +1,79 @@
+@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix shape: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/perfil-exportacao.shacl.ttl#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Perfil parcial para futuras exportações. As formas restringem o documento RDF
+# recebido e não alteram o significado dos termos OWL.
+shape:Message a sh:NodeShape ;
+    sh:targetClass iped:Message ;
+    sh:property [ sh:path iped:sentBy ; sh:class iped:Participant ] ;
+    sh:property [ sh:path iped:inConversation ; sh:class iped:Conversation ] ;
+    sh:property [ sh:path iped:messageTimestamp ; sh:datatype xsd:dateTime ] ;
+    sh:property [ sh:path iped:externalRecordId ; sh:datatype xsd:string ] .
+
+shape:AttachmentReference a sh:NodeShape ;
+    sh:targetClass iped:AttachmentReference ;
+    sh:targetObjectsOf iped:referencesAttachment ;
+    sh:class iped:AttachmentReference ;
+    sh:property [ sh:path iped:resolvedToItem ; sh:class iped:FileItem ] ;
+    sh:property [ sh:path iped:hasResolutionAttempt ; sh:class iped:AttachmentResolutionAttempt ] .
+
+shape:AttachmentResolutionAttempt a sh:NodeShape ;
+    sh:targetClass iped:AttachmentResolutionAttempt ;
+    sh:property [
+        sh:path [ sh:inversePath iped:hasResolutionAttempt ] ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:class iped:AttachmentReference ;
+    ] ;
+    sh:property [ sh:path iped:attemptLocatedItem ; sh:class iped:FileItem ] .
+
+shape:SuccessfulAttachmentResolution a sh:NodeShape ;
+    sh:targetClass iped:SuccessfulAttachmentResolution ;
+    sh:not [ sh:class iped:UnsuccessfulAttachmentResolution ] ;
+    sh:property [ sh:path iped:attemptLocatedItem ; sh:minCount 1 ] .
+
+shape:UnsuccessfulAttachmentResolution a sh:NodeShape ;
+    sh:targetClass iped:UnsuccessfulAttachmentResolution ;
+    sh:property [ sh:path iped:attemptLocatedItem ; sh:maxCount 0 ] .
+
+# A conta local é opcional, inclusive em registros de WhatsApp incompletos.
+shape:WhatsAppAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInWhatsAppAccountContext ;
+    sh:class iped:WhatsAppMessage ;
+    sh:property [ sh:path iped:observedInWhatsAppAccountContext ; sh:class iped:WhatsAppAccount ] .
+
+shape:WhatsAppAccountMessages a sh:NodeShape ;
+    sh:targetSubjectsOf iped:hasObservedWhatsAppMessage ;
+    sh:class iped:WhatsAppAccount ;
+    sh:property [ sh:path iped:hasObservedWhatsAppMessage ; sh:class iped:WhatsAppMessage ] .
+
+shape:AppAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInAccountContext ;
+    sh:class iped:Message ;
+    sh:property [ sh:path iped:observedInAccountContext ; sh:class iped:Account ] .
+
+shape:TelegramAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInTelegramAccountContext ;
+    sh:class iped:TelegramMessage ;
+    sh:property [ sh:path iped:observedInTelegramAccountContext ; sh:class iped:TelegramAccount ] .
+
+shape:SkypeAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInSkypeAccountContext ;
+    sh:class iped:SkypeMessage ;
+    sh:property [ sh:path iped:observedInSkypeAccountContext ; sh:class iped:SkypeAccount ] .
+
+shape:ThreemaAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInThreemaAccountContext ;
+    sh:class iped:ThreemaMessage ;
+    sh:property [ sh:path iped:observedInThreemaAccountContext ; sh:class iped:ThreemaAccount ] .
+
+shape:DiscordAccountContext a sh:NodeShape ;
+    sh:targetSubjectsOf iped:observedInDiscordAccountContext ;
+    sh:class iped:DiscordMessage ;
+    sh:property [ sh:path iped:observedInDiscordAccountContext ; sh:class iped:DiscordAccount ] .
+
+shape:UfedConversationAccount a sh:NodeShape ;
+    sh:targetSubjectsOf iped:ufedConversationReferencedAccount, iped:ufedConversationReportedAccount ;
+    sh:class iped:Conversation ;
+    sh:property [ sh:path iped:ufedConversationReferencedAccount ; sh:class iped:Account ] ;
+    sh:property [ sh:path iped:ufedConversationReportedAccount ; sh:datatype xsd:string ] .

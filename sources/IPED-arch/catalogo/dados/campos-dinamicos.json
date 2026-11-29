@@ -1,0 +1,1638 @@
+[
+  {
+    "kind": "call",
+    "path": "iped-app/src/main/java/iped/app/ui/columns/ColumnsManager.java",
+    "line": 263,
+    "owner": "iped.app.ui.columns.ColumnsManager",
+    "method": "getUsedCols",
+    "select": "doc.getField",
+    "name": "getField",
+    "arguments": [
+      "field"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/src/main/java/iped/app/ui/columns/ColumnsManager.java#L263",
+    "scope": "main",
+    "family": "iped-app",
+    "key_expression": "field",
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java",
+    "line": 155,
+    "owner": "iped.engine.datasource.ufed.UfedModelHandler",
+    "method": "endElement",
+    "select": "modelStack.peek().addFieldValue",
+    "name": "addFieldValue",
+    "arguments": [
+      "fieldNameStack.peek()",
+      "parsedValue"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java#L155",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": "fieldNameStack.peek()",
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java",
+    "line": 158,
+    "owner": "iped.engine.datasource.ufed.UfedModelHandler",
+    "method": "endElement",
+    "select": "modelStack.peek().setField",
+    "name": "setField",
+    "arguments": [
+      "fieldNameStack.peek()",
+      "parsedValue"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java#L158",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": "fieldNameStack.peek()",
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java",
+    "line": 166,
+    "owner": "iped.engine.datasource.ufed.UfedModelHandler",
+    "method": "endElement",
+    "select": "photo.setField",
+    "name": "setField",
+    "arguments": [
+      "\"PhotoNodeId\"",
+      "elementValueBuilder.toString().trim()"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/datasource/ufed/UfedModelHandler.java#L166",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": "\"PhotoNodeId\"",
+    "resolved_key": "PhotoNodeId"
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 142,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "getQueryStrings",
+    "select": "mtq.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L142",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 146,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "getQueryStrings",
+    "select": "mtq.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L146",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 280,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "pq.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L280",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 284,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "pq.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L284",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 288,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L288",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 293,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L293",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 297,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L297",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 301,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L301",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 302,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L302",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/search/QueryBuilder.java",
+    "line": 306,
+    "owner": "iped.engine.search.QueryBuilder",
+    "method": "rewriteQuery",
+    "select": "q.getField",
+    "name": "getField",
+    "arguments": [],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/search/QueryBuilder.java#L306",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": null,
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-engine/src/main/java/iped/engine/task/index/IndexItem.java",
+    "line": 659,
+    "owner": "iped.engine.task.index.IndexItem",
+    "method": "addExtraAttributeToDoc",
+    "select": "doc.getField",
+    "name": "getField",
+    "arguments": [
+      "knnKey"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/task/index/IndexItem.java#L659",
+    "scope": "main",
+    "family": "iped-engine",
+    "key_expression": "knnKey",
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/database/XBaseParser.java",
+    "line": 65,
+    "owner": "iped.parsers.database.XBaseParser",
+    "method": "parse",
+    "select": "reader.getField",
+    "name": "getField",
+    "arguments": [
+      "i"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/database/XBaseParser.java#L65",
+    "scope": "main",
+    "family": "parsers-database",
+    "key_expression": "i",
+    "resolved_key": null
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java",
+    "line": 328,
+    "owner": "iped.parsers.ufed.handler.InstantMessageHandler",
+    "method": "loadFileReferenceInSourceModels",
+    "select": "attachment.setField",
+    "name": "setField",
+    "arguments": [
+      "\"comment\"",
+      "\"Added by IPED from source models\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java#L328",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"comment\"",
+    "resolved_key": "comment"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java",
+    "line": 329,
+    "owner": "iped.parsers.ufed.handler.InstantMessageHandler",
+    "method": "loadFileReferenceInSourceModels",
+    "select": "attachment.setField",
+    "name": "setField",
+    "arguments": [
+      "\"sourceModelReferenceId\"",
+      "referenceId"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java#L329",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"sourceModelReferenceId\"",
+    "resolved_key": "sourceModelReferenceId"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java",
+    "line": 330,
+    "owner": "iped.parsers.ufed.handler.InstantMessageHandler",
+    "method": "loadFileReferenceInSourceModels",
+    "select": "attachment.setField",
+    "name": "setField",
+    "arguments": [
+      "\"ContentType\"",
+      "result.getMediaType().toString()"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java#L330",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ContentType\"",
+    "resolved_key": "ContentType"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java",
+    "line": 331,
+    "owner": "iped.parsers.ufed.handler.InstantMessageHandler",
+    "method": "loadFileReferenceInSourceModels",
+    "select": "attachment.setField",
+    "name": "setField",
+    "arguments": [
+      "\"Filename\"",
+      "result.getName()"
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/InstantMessageHandler.java#L331",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Filename\"",
+    "resolved_key": "Filename"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java",
+    "line": 27,
+    "owner": "iped.parsers.ufed.model.Accountable",
+    "method": "getName",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Name\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java#L27",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Name\"",
+    "resolved_key": "Name"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java",
+    "line": 28,
+    "owner": "iped.parsers.ufed.model.Accountable",
+    "method": "getSource",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Source\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java#L28",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Source\"",
+    "resolved_key": "Source"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java",
+    "line": 29,
+    "owner": "iped.parsers.ufed.model.Accountable",
+    "method": "getAccount",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Account\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Accountable.java#L29",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Account\"",
+    "resolved_key": "Account"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 27,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getFilename",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Filename\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L27",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Filename\"",
+    "resolved_key": "Filename"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 28,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getContentType",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"ContentType\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L28",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ContentType\"",
+    "resolved_key": "ContentType"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 29,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getURL",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"URL\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L29",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"URL\"",
+    "resolved_key": "URL"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 30,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getTitle",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Title\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L30",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Title\"",
+    "resolved_key": "Title"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 31,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getTranscript",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Transcript\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L31",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Transcript\"",
+    "resolved_key": "Transcript"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java",
+    "line": 32,
+    "owner": "iped.parsers.ufed.model.Attachment",
+    "method": "getAttachmentExtractedPath",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"attachment_extracted_path\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Attachment.java#L32",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"attachment_extracted_path\"",
+    "resolved_key": "attachment_extracted_path"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 48,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getSource",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Source\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L48",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Source\"",
+    "resolved_key": "Source"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 49,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getServiceIdentifier",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"ServiceIdentifier\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L49",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ServiceIdentifier\"",
+    "resolved_key": "ServiceIdentifier"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 50,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getName",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Name\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L50",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Name\"",
+    "resolved_key": "Name"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 51,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getFieldId",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Id\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L51",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Id\"",
+    "resolved_key": "Id"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 52,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getStartTime",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"StartTime\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L52",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"StartTime\"",
+    "resolved_key": "StartTime"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 53,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getLastActivity",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"LastActivity\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L53",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"LastActivity\"",
+    "resolved_key": "LastActivity"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 54,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getAccount",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Account\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L54",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Account\"",
+    "resolved_key": "Account"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java",
+    "line": 55,
+    "owner": "iped.parsers.ufed.model.Chat",
+    "method": "getChatType",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"ChatType\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Chat.java#L55",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ChatType\"",
+    "resolved_key": "ChatType"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java",
+    "line": 19,
+    "owner": "iped.parsers.ufed.model.ChatActivity",
+    "method": "getAction",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Action\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java#L19",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Action\"",
+    "resolved_key": "Action"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java",
+    "line": 20,
+    "owner": "iped.parsers.ufed.model.ChatActivity",
+    "method": "getSystemMessageId",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"SystemMessageId\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java#L20",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"SystemMessageId\"",
+    "resolved_key": "SystemMessageId"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java",
+    "line": 21,
+    "owner": "iped.parsers.ufed.model.ChatActivity",
+    "method": "getSystemMessageTimeStamp",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"SystemMessageTimeStamp\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java#L21",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"SystemMessageTimeStamp\"",
+    "resolved_key": "SystemMessageTimeStamp"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java",
+    "line": 22,
+    "owner": "iped.parsers.ufed.model.ChatActivity",
+    "method": "getSystemMessageBody",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"SystemMessageBody\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ChatActivity.java#L22",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"SystemMessageBody\"",
+    "resolved_key": "SystemMessageBody"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java",
+    "line": 25,
+    "owner": "iped.parsers.ufed.model.Contact",
+    "method": "getType",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Type\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java#L25",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Type\"",
+    "resolved_key": "Type"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java",
+    "line": 26,
+    "owner": "iped.parsers.ufed.model.Contact",
+    "method": "getGroup",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Group\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java#L26",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Group\"",
+    "resolved_key": "Group"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java",
+    "line": 27,
+    "owner": "iped.parsers.ufed.model.Contact",
+    "method": "getInteractionStatuses",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"InteractionStatuses\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Contact.java#L27",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"InteractionStatuses\"",
+    "resolved_key": "InteractionStatuses"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.ContactEntry",
+    "method": "getCategory",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Category\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Category\"",
+    "resolved_key": "Category"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java",
+    "line": 17,
+    "owner": "iped.parsers.ufed.model.ContactEntry",
+    "method": "getValue",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Value\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java#L17",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Value\"",
+    "resolved_key": "Value"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java",
+    "line": 18,
+    "owner": "iped.parsers.ufed.model.ContactEntry",
+    "method": "getDomain",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Domain\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactEntry.java#L18",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Domain\"",
+    "resolved_key": "Domain"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java",
+    "line": 23,
+    "owner": "iped.parsers.ufed.model.ContactPhoto",
+    "method": "getName",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Name\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java#L23",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Name\"",
+    "resolved_key": "Name"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java",
+    "line": 24,
+    "owner": "iped.parsers.ufed.model.ContactPhoto",
+    "method": "getPhotoNodeId",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"PhotoNodeId\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java#L24",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"PhotoNodeId\"",
+    "resolved_key": "PhotoNodeId"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java",
+    "line": 25,
+    "owner": "iped.parsers.ufed.model.ContactPhoto",
+    "method": "getUrl",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Url\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ContactPhoto.java#L25",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Url\"",
+    "resolved_key": "Url"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Coordinate.java",
+    "line": 21,
+    "owner": "iped.parsers.ufed.model.Coordinate",
+    "method": "getLongitude",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Longitude\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Coordinate.java#L21",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Longitude\"",
+    "resolved_key": "Longitude"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Coordinate.java",
+    "line": 22,
+    "owner": "iped.parsers.ufed.model.Coordinate",
+    "method": "getLatitude",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Latitude\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Coordinate.java#L22",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Latitude\"",
+    "resolved_key": "Latitude"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 24,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getFolder",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Folder\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L24",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Folder\"",
+    "resolved_key": "Folder"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 25,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getSubject",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Subject\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L25",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Subject\"",
+    "resolved_key": "Subject"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 26,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getBody",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Body\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L26",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Body\"",
+    "resolved_key": "Body"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 27,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getSnippet",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Snippet\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L27",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Snippet\"",
+    "resolved_key": "Snippet"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 28,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getTimeStamp",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"TimeStamp\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L28",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"TimeStamp\"",
+    "resolved_key": "TimeStamp"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 29,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getEmailHeader",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"EmailHeader\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L29",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"EmailHeader\"",
+    "resolved_key": "EmailHeader"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 30,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getAccount",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Account\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L30",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Account\"",
+    "resolved_key": "Account"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 31,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getStatus",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Status\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L31",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Status\"",
+    "resolved_key": "Status"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 32,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getSource",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Source\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L32",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Source\"",
+    "resolved_key": "Source"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java",
+    "line": 35,
+    "owner": "iped.parsers.ufed.model.Email",
+    "method": "getLabels",
+    "select": "getFieldAsList",
+    "name": "getFieldAsList",
+    "arguments": [
+      "\"Labels\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Email.java#L35",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Labels\"",
+    "resolved_key": "Labels"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ForwardedMessageData.java",
+    "line": 18,
+    "owner": "iped.parsers.ufed.model.ForwardedMessageData",
+    "method": "getLabel",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Label\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ForwardedMessageData.java#L18",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Label\"",
+    "resolved_key": "Label"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ForwardedMessageData.java",
+    "line": 19,
+    "owner": "iped.parsers.ufed.model.ForwardedMessageData",
+    "method": "getTimeCreated",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"TimeCreated\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ForwardedMessageData.java#L19",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"TimeCreated\"",
+    "resolved_key": "TimeCreated"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 65,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getBody",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Body\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L65",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Body\"",
+    "resolved_key": "Body"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 66,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getType",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Type\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L66",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Type\"",
+    "resolved_key": "Type"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 67,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getPlatform",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Platform\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L67",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Platform\"",
+    "resolved_key": "Platform"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 68,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getIdentifier",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Identifier\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L68",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Identifier\"",
+    "resolved_key": "Identifier"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 69,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getTimeStamp",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"TimeStamp\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L69",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"TimeStamp\"",
+    "resolved_key": "TimeStamp"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 70,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getSource",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Source\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L70",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Source\"",
+    "resolved_key": "Source"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 71,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getLabel",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Label\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L71",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Label\"",
+    "resolved_key": "Label"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 72,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getSourceApplication",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"SourceApplication\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L72",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"SourceApplication\"",
+    "resolved_key": "SourceApplication"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 73,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "isLocationSharing",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"IsLocationSharing\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L73",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"IsLocationSharing\"",
+    "resolved_key": "IsLocationSharing"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 74,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getSubject",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Subject\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L74",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Subject\"",
+    "resolved_key": "Subject"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 77,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getStatus",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Status\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L77",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Status\"",
+    "resolved_key": "Status"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 224,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getLabels",
+    "select": "getFieldAsList",
+    "name": "getFieldAsList",
+    "arguments": [
+      "\"Labels\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L224",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Labels\"",
+    "resolved_key": "Labels"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 236,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "getOwnLabels",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"Labels\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L236",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Labels\"",
+    "resolved_key": "Labels"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java",
+    "line": 261,
+    "owner": "iped.parsers.ufed.model.InstantMessage",
+    "method": "hasLabel",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"Labels\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/InstantMessage.java#L261",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Labels\"",
+    "resolved_key": "Labels"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/KeyValueModel.java",
+    "line": 15,
+    "owner": "iped.parsers.ufed.model.KeyValueModel",
+    "method": "getKey",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Key\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/KeyValueModel.java#L15",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Key\"",
+    "resolved_key": "Key"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/KeyValueModel.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.KeyValueModel",
+    "method": "getValue",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Value\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/KeyValueModel.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Value\"",
+    "resolved_key": "Value"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/MessageLabel.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.MessageLabel",
+    "method": "getLabel",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Label\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/MessageLabel.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Label\"",
+    "resolved_key": "Label"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 28,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "getIdentifier",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Identifier\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L28",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Identifier\"",
+    "resolved_key": "Identifier"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 29,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "getName",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Name\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L29",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Name\"",
+    "resolved_key": "Name"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 30,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "getDateDelivered",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"DateDelivered\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L30",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"DateDelivered\"",
+    "resolved_key": "DateDelivered"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 31,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "getDateRead",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"DateRead\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L31",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"DateRead\"",
+    "resolved_key": "DateRead"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 32,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "getDatePlayed",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"DatePlayed\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L32",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"DatePlayed\"",
+    "resolved_key": "DatePlayed"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 35,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "isPhoneOwner",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"IsPhoneOwner\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L35",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"IsPhoneOwner\"",
+    "resolved_key": "IsPhoneOwner"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java",
+    "line": 40,
+    "owner": "iped.parsers.ufed.model.Party",
+    "method": "isGroupAdmin",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"IsGroupAdmin\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/Party.java#L40",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"IsGroupAdmin\"",
+    "resolved_key": "IsGroupAdmin"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java",
+    "line": 15,
+    "owner": "iped.parsers.ufed.model.QuotedMessageData",
+    "method": "getOriginalMessageID",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"OriginalMessageID\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java#L15",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"OriginalMessageID\"",
+    "resolved_key": "OriginalMessageID"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.QuotedMessageData",
+    "method": "getReferenceId",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"ReferenceId\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ReferenceId\"",
+    "resolved_key": "ReferenceId"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java",
+    "line": 17,
+    "owner": "iped.parsers.ufed.model.QuotedMessageData",
+    "method": "getLabel",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Label\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/QuotedMessageData.java#L17",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Label\"",
+    "resolved_key": "Label"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ReplyMessageData.java",
+    "line": 15,
+    "owner": "iped.parsers.ufed.model.ReplyMessageData",
+    "method": "getLabel",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Label\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ReplyMessageData.java#L15",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Label\"",
+    "resolved_key": "Label"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ReplyMessageData.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.ReplyMessageData",
+    "method": "getOriginalMessageID",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"OriginalMessageID\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/ReplyMessageData.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"OriginalMessageID\"",
+    "resolved_key": "OriginalMessageID"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java",
+    "line": 16,
+    "owner": "iped.parsers.ufed.model.UserAccount",
+    "method": "getUsername",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Username\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java#L16",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Username\"",
+    "resolved_key": "Username"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java",
+    "line": 17,
+    "owner": "iped.parsers.ufed.model.UserAccount",
+    "method": "getPassword",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"Password\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java#L17",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"Password\"",
+    "resolved_key": "Password"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java",
+    "line": 18,
+    "owner": "iped.parsers.ufed.model.UserAccount",
+    "method": "getServerAddress",
+    "select": "getFieldAsString",
+    "name": "getFieldAsString",
+    "arguments": [
+      "\"ServerAddress\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java#L18",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"ServerAddress\"",
+    "resolved_key": "ServerAddress"
+  },
+  {
+    "kind": "call",
+    "path": "iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java",
+    "line": 19,
+    "owner": "iped.parsers.ufed.model.UserAccount",
+    "method": "getTimeCreated",
+    "select": "getField",
+    "name": "getField",
+    "arguments": [
+      "\"TimeCreated\""
+    ],
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/UserAccount.java#L19",
+    "scope": "main",
+    "family": "parsers-ufed",
+    "key_expression": "\"TimeCreated\"",
+    "resolved_key": "TimeCreated"
+  }
+]

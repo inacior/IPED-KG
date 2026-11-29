@@ -1,0 +1,13 @@
+PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?estado ?propriedade ?quantificador ?alcance WHERE {
+  VALUES ?estado { iped:SuccessfulAttachmentResolution iped:UnsuccessfulAttachmentResolution }
+  VALUES ?quantificador { owl:someValuesFrom owl:allValuesFrom }
+  ?estado rdfs:subClassOf iped:AttachmentResolutionAttempt, ?axioma .
+  ?axioma a owl:Restriction ;
+          owl:onProperty ?propriedade ;
+          ?quantificador ?alcance .
+}
+ORDER BY ?estado

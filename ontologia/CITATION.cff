@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Para citar esta versão, use as informações de autoria e versão abaixo."
+type: dataset
+title: "IPED-KG: Ontologia de artefatos do IPED"
+authors:
+  - family-names: "Inácio"
+    given-names: "Renan"
+    affiliation: "Universidade Federal de Santa Catarina"
+version: "1.4.1"
+date-released: 2026-11-28
+license: CC-BY-4.0
+url: "https://inacior.github.io/iped-kg/"
+repository-code: "https://github.com/inacior/IPED-KG"
+abstract: "Esquema de conhecimento baseado no código do IPED, com termos de artefatos e proveniência rastreáveis às declarações de origem."

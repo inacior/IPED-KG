@@ -1,0 +1,31 @@
+# Revisão do IPED KG com o livro da disciplina
+
+Revisão dos 11 capítulos e do apêndice A da edição HTML de [Hogan et al., *Knowledge Graphs*](https://kgbook.org/), DOI [10.2200/S01125ED1V01Y202109DSK022](https://doi.org/10.2200/S01125ED1V01Y202109DSK022). As notas abaixo registram as decisões desta versão, os testes correspondentes e o que depende de uma população futura.
+
+## Parte 1 — Representação e semântica
+
+1. [Introdução](https://kgbook.org/#chap-intro). Explicitamos o objeto da entrega nos metadados. A ontologia define o vocabulário e as relações que uma futura exportação do IPED poderá usar. O catálogo Java é fonte de evidência para os termos e o arquivo distribuído tem zero indivíduos de domínio.
+2. [Grafos de dados](https://kgbook.org/#chap-graph). RDF/XML continua como fonte do vocabulário e Turtle é gerado para inspeção e intercâmbio. A isomorfia verifica que os formatos exprimem o mesmo grafo. SPARQL testa caminhos pela hierarquia e vínculos com as declarações do IPED. Nenhuma equivalência de comportamento foi presumida entre esse RDF e o grafo operacional do IPED.
+3. [Esquema, identidade e contexto](https://kgbook.org/#chap-knowledge). Separamos a semântica em OWL das exigências de uma futura exportação, em SHACL. Um ID Java, um ID externo e um hash continuam sem valor de identidade global. A referência de anexo permanece independente de sua resolução. Cada tentativa nova pode registrar seu próprio resultado, sem transportar um estado antigo para outra execução.
+4. [Conhecimento dedutivo](https://kgbook.org/#chap-deductive). A versão conserva a inversa de composição da conversa e declara a incompatibilidade entre sucesso e falha para a mesma tentativa concluída. A existência de um item no modelo lógico não obriga uma tripla explícita no RDF. Testamos esse caso com HermiT e SHACL. Evitamos deduzir identidade civil a partir de contexto, conta ou nome.
+
+## Parte 2 — Construção, avaliação e correção
+
+5. [Conhecimento indutivo](https://kgbook.org/#chap-inductive). O uso de LLM continua restrito à leitura assistida do código para o projeto. Predição de links, embeddings e aprendizado de regras requerem grafos de dados e uma avaliação própria. Inferências do raciocinador em nossos testes decorrem dos axiomas declarados.
+6. [Criação e enriquecimento](https://kgbook.org/#chap-create). Mantemos o caminho declaração Java → uso no parser → projeção → termo. A segunda região de evidência, em especial saída HTML ou planilha, pode descrever uma apresentação e não uma entidade independente. As anotações de origem são preservadas em ambas as serializações do esquema.
+7. [Avaliação de qualidade](https://kgbook.org/#chap-quality). Separamos precisão sintática, plausibilidade semântica, cobertura, coerência e clareza. A validade formal e a rastreabilidade são verificáveis no release. Números de termos ou referências indicam cobertura do vocabulário documentado, não representatividade de casos nem precisão das extrações. O snapshot permanece fixado para permitir comparação entre versões.
+8. [Refinamento](https://kgbook.org/#chap-refine). Priorizamos o conflito que surgiria ao transportar um estado de anexo entre execuções. A solução guarda o resultado na atividade específica e mantém as propriedades anteriores para compatibilidade. Em QA, testamos um caso com duas tentativas distintas, um sucesso com resultado ausente no RDF e uma falha contraditória com arquivo associado. As lacunas de cobertura continuam explícitas no [inventário por família](cobertura-iped.md).
+
+## Parte 3 — Publicação, limites e continuidade
+
+9. [Publicação](https://kgbook.org/#chap-publish). Mantivemos as IRIs dos termos, definimos uma IRI de versão com caminho estático viável e empacotamos RDF/XML, Turtle, perfil SHACL e documentação HTML. Conferimos integridade e isomorfia. O pacote está preparado para hospedagem estática. O GitHub Pages do repositório está desativado e o repositório é privado. O release não altera essa visibilidade. A licença da ontologia ainda precisa ser definida pelo titular, por isso a distribuição não declara licença aberta.
+10. [Grafos de conhecimento na prática](https://kgbook.org/#chap-kgs). Separamos o que pode ser publicado (esquema, descrições e referências ao código) do que seria processado localmente (registros de casos). CASE/UCO é candidato a interoperabilidade, em particular para artefatos e proveniência. A diferença entre nosso registro de parser e as facetas de um objeto observável em CASE impede uma equivalência automática. [Introdução de CASE](https://caseontology.org/ontology/intro.html)
+11. [Síntese e conclusão](https://kgbook.org/#chap-conclude). A próxima etapa de pesquisa é avaliar uma pequena exportação controlada, com perguntas de competência sobre os dados e critérios separados para cobertura de aplicativos, fidelidade dos vínculos e interpretação dos resultados. O release atual é um contrato de esquema que já pode ser consultado e inspecionado.
+12. [Apêndice A — Histórico](https://kgbook.org/#chap-defs). O vocabulário combina taxonomia, axiomas e uma representação em grafo. No artigo, convém identificar a contribuição como engenharia de esquema e documentar o papel do catálogo e das tecnologias escolhidas. A [cronologia dos parsers](cobertura-iped.md#histórico-documentado-no-próprio-iped) é uma fonte do projeto, separada do histórico de grafos tratado pelo livro.
+
+## Evidências para o artigo
+
+- **Estrutura e cobertura.** Os 298 termos de domínio da v1.1.0 foram preservados. A v1.2.0 acrescenta três classes e duas propriedades de objeto para o contexto de resolução de anexos.
+- **Verificação automática.** OWL 2 DL, HermiT, consultas SPARQL, referências de código, perfil SHACL de documentação e perfil parcial de exportação. Os exemplos sintéticos do QA não são parte da distribuição.
+- **Revisão semântica dirigida.** Foram inspecionados os pontos de emissão e resolução de anexo no WhatsApp e no UFED, a associação de identificadores locais a itens e a distinção entre uma conversa de aplicativo e a rota que a extraiu. Os testes de forma validaram o conjunto do vocabulário. A revisão semântica dirigida não equivale a uma auditoria humana independente de cada conceito.
+- **Licença e acesso.** Ver [procedimento de publicação](publicacao.md) para separar release versionado, URL pública resolvível e condições de reutilização.

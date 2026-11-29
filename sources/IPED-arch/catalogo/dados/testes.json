@@ -1,0 +1,1962 @@
+[
+  {
+    "path": "iped-engine/src/test/java/iped/engine/config/HashTaskConfigTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/config/HashTaskConfigTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 3254
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/config/OCRConfigConflictTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/config/OCRConfigConflictTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 10103
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/config/OCRConfigPrecedenceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/config/OCRConfigPrecedenceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 7044
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/config/OCRTestFixtures.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/config/OCRTestFixtures.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1633
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/config/RegexTaskConfigTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/config/RegexTaskConfigTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 2870
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/datasource/ufed/UfedChatRenderingIntegrationTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/datasource/ufed/UfedChatRenderingIntegrationTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 12465
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerChatTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerChatTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 8345
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerLabelsTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerLabelsTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 4811
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerUserAccountTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/datasource/ufed/UfedModelHandlerUserAccountTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 5918
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/DuplicateTaskTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/DuplicateTaskTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 12764
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/HashTaskTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/HashTaskTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 11473
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/OCRExecutionFlagTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/OCRExecutionFlagTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 4455
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/jumplist/AppIDCalculatorTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/jumplist/AppIDCalculatorTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1195
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/jumplist/AppIDsConfigTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/jumplist/AppIDsConfigTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 4715
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/jumplist/JumpListTaskTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/jumplist/JumpListTaskTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 2469
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/jumplist/PathToGuidConverterTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/jumplist/PathToGuidConverterTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 7197
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/BoletoRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/BoletoRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 920
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/CNHValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/CNHValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 528
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/CNPJValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/CNPJValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 943
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/CPFRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/CPFRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 2030
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/CreditCardRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/CreditCardRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 616
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/FacebookContactValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/FacebookContactValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 607
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/IPLRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/IPLRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 701
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/PhoneRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/PhoneRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1163
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/PisPasepRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/PisPasepRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 980
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/PlacaRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/PlacaRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 566
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/RENAVAMRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/RENAVAMRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 3020
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/RIFRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/RIFRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 554
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/ScriptValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/ScriptValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1500
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/TituloEleitorRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/TituloEleitorRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 635
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/BCHAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/BCHAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 2393
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/BitcoinAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/BitcoinAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1531
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/DashAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/DashAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1532
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/DogeCoinAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/DogeCoinAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1621
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/EthereumAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/EthereumAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 781
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/LiteCoinAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/LiteCoinAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1581
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/RippleAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/RippleAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1708
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/TronAddressValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/crypto/TronAddressValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1280
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/swift/SwiftCodeRegexValidatorServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/swift/SwiftCodeRegexValidatorServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 572
+  },
+  {
+    "path": "iped-engine/src/test/java/iped/engine/task/regex/validator/swift/SwiftCodeServiceTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/java/iped/engine/task/regex/validator/swift/SwiftCodeServiceTest.java#L1",
+    "family": "iped-engine",
+    "kind": "test-source",
+    "size_bytes": 1305
+  },
+  {
+    "path": "iped-engine/src/test/resources/TestValidator.js",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/resources/TestValidator.js",
+    "family": "iped-engine",
+    "kind": "fixture",
+    "size_bytes": 768
+  },
+  {
+    "path": "iped-engine/src/test/resources/ufed-model-chat-pa1010-labels.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/resources/ufed-model-chat-pa1010-labels.xml",
+    "family": "iped-engine",
+    "kind": "fixture",
+    "size_bytes": 3821
+  },
+  {
+    "path": "iped-engine/src/test/resources/ufed-model-chat.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/resources/ufed-model-chat.xml",
+    "family": "iped-engine",
+    "kind": "fixture",
+    "size_bytes": 76667
+  },
+  {
+    "path": "iped-engine/src/test/resources/ufed-model-useraccount.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/test/resources/ufed-model-useraccount.xml",
+    "family": "iped-engine",
+    "kind": "fixture",
+    "size_bytes": 7500
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ares/AresParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ares/AresParserTest.java#L1",
+    "family": "parsers-ares",
+    "kind": "test-source",
+    "size_bytes": 3844
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/BitTorrentResumeDatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/BitTorrentResumeDatParserTest.java#L1",
+    "family": "parsers-bittorrent",
+    "kind": "test-source",
+    "size_bytes": 1707
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/TorrentFileParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/TorrentFileParserTest.java#L1",
+    "family": "parsers-bittorrent",
+    "kind": "test-source",
+    "size_bytes": 2223
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/TorrentTestCase.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/bittorrent/TorrentTestCase.java#L1",
+    "family": "parsers-bittorrent",
+    "kind": "test-source",
+    "size_bytes": 1079
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/AbstractPkgTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 9682
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/chrome/ChromeSqliteParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/chrome/ChromeSqliteParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 3081
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/edge/EdgeWebCacheParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/edge/EdgeWebCacheParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 5105
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/firefox/FirefoxSavedSessionParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/firefox/FirefoxSavedSessionParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 1791
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/firefox/FirefoxSqliteParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/firefox/FirefoxSqliteParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 3620
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/ie/IndexDatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/ie/IndexDatParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 3017
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/safari/SafariPlistParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/browsers/safari/SafariPlistParserTest.java#L1",
+    "family": "parsers-browsers",
+    "kind": "test-source",
+    "size_bytes": 8393
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/PackageParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/PackageParserTest.java#L1",
+    "family": "parsers-compress",
+    "kind": "test-source",
+    "size_bytes": 33011
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/RARParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/RARParserTest.java#L1",
+    "family": "parsers-compress",
+    "kind": "test-source",
+    "size_bytes": 10568
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/SevenZipParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/compress/SevenZipParserTest.java#L1",
+    "family": "parsers-compress",
+    "kind": "test-source",
+    "size_bytes": 11160
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/EDBParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/EDBParserTest.java#L1",
+    "family": "parsers-database",
+    "kind": "test-source",
+    "size_bytes": 2885
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/MSAccessParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/MSAccessParserTest.java#L1",
+    "family": "parsers-database",
+    "kind": "test-source",
+    "size_bytes": 4250
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/XBaseParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/database/XBaseParserTest.java#L1",
+    "family": "parsers-database",
+    "kind": "test-source",
+    "size_bytes": 2499
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/KnownMetParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/KnownMetParserTest.java#L1",
+    "family": "parsers-emule",
+    "kind": "test-source",
+    "size_bytes": 1913
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/PartMetParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/PartMetParserTest.java#L1",
+    "family": "parsers-emule",
+    "kind": "test-source",
+    "size_bytes": 2591
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/PreferencesDatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/emule/PreferencesDatParserTest.java#L1",
+    "family": "parsers-emule",
+    "kind": "test-source",
+    "size_bytes": 1292
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/eventtranscript/EventTranscriptParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/eventtranscript/EventTranscriptParserTest.java#L1",
+    "family": "parsers-eventtranscript",
+    "kind": "test-source",
+    "size_bytes": 11377
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/evtx/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/evtx/AbstractPkgTest.java#L1",
+    "family": "parsers-evtx",
+    "kind": "test-source",
+    "size_bytes": 1954
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/evtx/EvtxParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/evtx/EvtxParserTest.java#L1",
+    "family": "parsers-evtx",
+    "kind": "test-source",
+    "size_bytes": 7120
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/external/ExternalParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/external/ExternalParserTest.java#L1",
+    "family": "parsers-external",
+    "kind": "test-source",
+    "size_bytes": 15106
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveCloudGraphParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveCloudGraphParserTest.java#L1",
+    "family": "parsers-gdrive",
+    "kind": "test-source",
+    "size_bytes": 1606
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveMainParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveMainParserTest.java#L1",
+    "family": "parsers-gdrive",
+    "kind": "test-source",
+    "size_bytes": 5092
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveSnapshotParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/gdrive/GDriveSnapshotParserTest.java#L1",
+    "family": "parsers-gdrive",
+    "kind": "test-source",
+    "size_bytes": 1661
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/image/ImageParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/image/ImageParserTest.java#L1",
+    "family": "parsers-image",
+    "kind": "test-source",
+    "size_bytes": 4658
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/image/TiffPageParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/image/TiffPageParserTest.java#L1",
+    "family": "parsers-image",
+    "kind": "test-source",
+    "size_bytes": 1457
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKReferenceBehaviorTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKReferenceBehaviorTest.java#L1",
+    "family": "parsers-lnk",
+    "kind": "test-source",
+    "size_bytes": 13547
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKReferenceStreamingTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKReferenceStreamingTest.java#L1",
+    "family": "parsers-lnk",
+    "kind": "test-source",
+    "size_bytes": 3774
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKShortcutParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/LNKShortcutParserTest.java#L1",
+    "family": "parsers-lnk",
+    "kind": "test-source",
+    "size_bytes": 2544
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/ReferenceFixtures.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/lnk/ReferenceFixtures.java#L1",
+    "family": "parsers-lnk",
+    "kind": "test-source",
+    "size_bytes": 13387
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/IncrediMailParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/IncrediMailParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 3069
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/LibpffPSTParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/LibpffPSTParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 6747
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/MBoxParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/MBoxParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 5694
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/MSGParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/MSGParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 3936
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/OutlookDBXParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/OutlookDBXParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 3779
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/OutlookPSTParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/OutlookPSTParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 14995
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/RFC822ParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/mail/RFC822ParserTest.java#L1",
+    "family": "parsers-mail",
+    "kind": "test-source",
+    "size_bytes": 9439
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/GenericOLEParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/GenericOLEParserTest.java#L1",
+    "family": "parsers-misc",
+    "kind": "test-source",
+    "size_bytes": 3670
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/MultipleParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/MultipleParserTest.java#L1",
+    "family": "parsers-misc",
+    "kind": "test-source",
+    "size_bytes": 2633
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/PDFTextParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/PDFTextParserTest.java#L1",
+    "family": "parsers-misc",
+    "kind": "test-source",
+    "size_bytes": 9703
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/XMLParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/misc/XMLParserTest.java#L1",
+    "family": "parsers-misc",
+    "kind": "test-source",
+    "size_bytes": 2830
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ocr/OCRParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ocr/OCRParserTest.java#L1",
+    "family": "parsers-ocr",
+    "kind": "test-source",
+    "size_bytes": 16059
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/python/PythonParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/python/PythonParserTest.java#L1",
+    "family": "parsers-python",
+    "kind": "test-source",
+    "size_bytes": 2987
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/registry/RegRipperParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/registry/RegRipperParserTest.java#L1",
+    "family": "parsers-registry",
+    "kind": "test-source",
+    "size_bytes": 5074
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/registry/RegistryParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/registry/RegistryParserTest.java#L1",
+    "family": "parsers-registry",
+    "kind": "test-source",
+    "size_bytes": 8373
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/CertificateParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/CertificateParserTest.java#L1",
+    "family": "parsers-security",
+    "kind": "test-source",
+    "size_bytes": 11215
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/CryptoAPIBlobParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/CryptoAPIBlobParserTest.java#L1",
+    "family": "parsers-security",
+    "kind": "test-source",
+    "size_bytes": 1554
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/KeyStoreParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/security/KeyStoreParserTest.java#L1",
+    "family": "parsers-security",
+    "kind": "test-source",
+    "size_bytes": 2387
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaDownloadParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaDownloadParserTest.java#L1",
+    "family": "parsers-shareaza",
+    "kind": "test-source",
+    "size_bytes": 2723
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaLibraryDatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaLibraryDatParserTest.java#L1",
+    "family": "parsers-shareaza",
+    "kind": "test-source",
+    "size_bytes": 4100
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaSearchesDatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/shareaza/ShareazaSearchesDatParserTest.java#L1",
+    "family": "parsers-shareaza",
+    "kind": "test-source",
+    "size_bytes": 1805
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/skype/SkypeParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/skype/SkypeParserTest.java#L1",
+    "family": "parsers-skype",
+    "kind": "test-source",
+    "size_bytes": 4966
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/sqlite/SQLite3ParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/sqlite/SQLite3ParserTest.java#L1",
+    "family": "parsers-sqlite",
+    "kind": "test-source",
+    "size_bytes": 2870
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/sqlite/detector/SQLiteContainerDetectorTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/sqlite/detector/SQLiteContainerDetectorTest.java#L1",
+    "family": "parsers-sqlite",
+    "kind": "test-source",
+    "size_bytes": 5299
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/standard/RawStringParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/standard/RawStringParserTest.java#L1",
+    "family": "parsers-standard",
+    "kind": "test-source",
+    "size_bytes": 7646
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/standard/StandardParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/standard/StandardParserTest.java#L1",
+    "family": "parsers-standard",
+    "kind": "test-source",
+    "size_bytes": 18562
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/telegram/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/telegram/AbstractPkgTest.java#L1",
+    "family": "parsers-telegram",
+    "kind": "test-source",
+    "size_bytes": 6582
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/telegram/TelegramParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/telegram/TelegramParserTest.java#L1",
+    "family": "parsers-telegram",
+    "kind": "test-source",
+    "size_bytes": 6084
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/tor/TorParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/tor/TorParserTest.java#L1",
+    "family": "parsers-tor",
+    "kind": "test-source",
+    "size_bytes": 2916
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/ReportGeneratorTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/ReportGeneratorTest.java#L1",
+    "family": "parsers-ufed",
+    "kind": "test-source",
+    "size_bytes": 4871
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/UfedChatFixtures.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/UfedChatFixtures.java#L1",
+    "family": "parsers-ufed",
+    "kind": "test-source",
+    "size_bytes": 5358
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/UfedChatParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/UfedChatParserTest.java#L1",
+    "family": "parsers-ufed",
+    "kind": "test-source",
+    "size_bytes": 9312
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/model/InstantMessageAttachmentsTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/ufed/model/InstantMessageAttachmentsTest.java#L1",
+    "family": "parsers-ufed",
+    "kind": "test-source",
+    "size_bytes": 3946
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/usnjrnl/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/usnjrnl/AbstractPkgTest.java#L1",
+    "family": "parsers-usnjrnl",
+    "kind": "test-source",
+    "size_bytes": 2345
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/usnjrnl/UsnJrnlParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/usnjrnl/UsnJrnlParserTest.java#L1",
+    "family": "parsers-usnjrnl",
+    "kind": "test-source",
+    "size_bytes": 7390
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/AbstractPkgTest.java#L1",
+    "family": "parsers-util",
+    "kind": "test-source",
+    "size_bytes": 3379
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/BaseItemSearchContext.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/BaseItemSearchContext.java#L1",
+    "family": "parsers-util",
+    "kind": "test-source",
+    "size_bytes": 19492
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/ExternalParserConfigGenerator.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/ExternalParserConfigGenerator.java#L1",
+    "family": "parsers-util",
+    "kind": "test-source",
+    "size_bytes": 5575
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/RepoToolDownloader.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/util/RepoToolDownloader.java#L1",
+    "family": "parsers-util",
+    "kind": "test-source",
+    "size_bytes": 2369
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/vcard/VCardParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/vcard/VCardParserTest.java#L1",
+    "family": "parsers-vcard",
+    "kind": "test-source",
+    "size_bytes": 9357
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/video/EmptyVideoParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/video/EmptyVideoParserTest.java#L1",
+    "family": "parsers-video",
+    "kind": "test-source",
+    "size_bytes": 1437
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/video/FLVParserWrapperTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/video/FLVParserWrapperTest.java#L1",
+    "family": "parsers-video",
+    "kind": "test-source",
+    "size_bytes": 3004
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/vlc/VLCIniParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/vlc/VLCIniParserTest.java#L1",
+    "family": "parsers-vlc",
+    "kind": "test-source",
+    "size_bytes": 1837
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/whatsapp/AbstractPkgTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/whatsapp/AbstractPkgTest.java#L1",
+    "family": "parsers-whatsapp",
+    "kind": "test-source",
+    "size_bytes": 3724
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/whatsapp/WhatsAppParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/whatsapp/WhatsAppParserTest.java#L1",
+    "family": "parsers-whatsapp",
+    "kind": "test-source",
+    "size_bytes": 12285
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/winx/WinXTimelineParserTest.java",
+    "line": 1,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/java/iped/parsers/winx/WinXTimelineParserTest.java#L1",
+    "family": "parsers-winx",
+    "kind": "test-source",
+    "size_bytes": 1872
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/python-parsers-test/PythonParserExample.py",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/python-parsers-test/PythonParserExample.py",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 3008
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/testFile",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/testFile",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 0
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/testTor1",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/testTor1",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 487
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/testTor2",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/testTor2",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 485
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_EntClientDb.edb",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_EntClientDb.edb",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 3145728
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_EventTranscript.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_EventTranscript.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 20262912
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.pdf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.pdf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1404252
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.png",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.png",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 451623
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.psd",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.psd",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1427800
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.svg",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.svg",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 63823
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.tiff",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OCR.tiff",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 891596
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OutlookDBX.dbx",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_OutlookDBX.dbx",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 535252
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_UsnJrnl.bin",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_UsnJrnl.bin",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 445184
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_WebCacheV01.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_WebCacheV01.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 33619968
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_activitiesCache.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_activitiesCache.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 6451200
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_arj310.exe",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_arj310.exe",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 225396
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_bookmarks.plist",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_bookmarks.plist",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 4188
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_certificate.p7b",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_certificate.p7b",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 4190
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cloudGraph.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cloudGraph.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 393216
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contacts.vcf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contacts.vcf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 105
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteInfo.vcf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteInfo.vcf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1448
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteWithoutThumb.vcf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteWithoutThumb.vcf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 945
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteWithoutThumbHTMLToString.vcf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsCompleteWithoutThumbHTMLToString.vcf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 945
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsMultiple.vcf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_contactsMultiple.vcf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 408
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cpio.cpio",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cpio.cpio",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 112128
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cryptoDoc.docx",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_cryptoDoc.docx",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 18432
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_dbf.dbf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_dbf.dbf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 18236
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_downloads.plist",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_downloads.plist",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1234
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_evtxLog.evtx",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_evtxLog.evtx",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1052672
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_fileEncrypted.txt",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_fileEncrypted.txt",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 45
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_global.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_global.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 20480
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_history.plist",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_history.plist",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2366
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_historyChrome",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_historyChrome",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 327680
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_historyEdge",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_historyEdge",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 126976
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_horseGif.gif",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_horseGif.gif",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 704766
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_inBox.imm",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_inBox.imm",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 29637025
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_index.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_index.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 32768
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_iso8859-1",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_iso8859-1",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 157
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_jar.jar",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_jar.jar",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1474
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_known.met",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_known.met",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 382
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaBmp.bmp",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaBmp.bmp",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 786570
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaJp2.jp2",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaJp2.jp2",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 445304
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaJpeg.jpg",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaJpeg.jpg",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 58247
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaPng.png",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaPng.png",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 473831
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaTiff.tiff",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lenaTiff.tiff",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 546856
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lnk.lnk",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lnk.lnk",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1032
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lnkLinkTracker.lnk",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_lnkLinkTracker.lnk",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2034
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mbox.mbox",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mbox.mbox",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 3336828
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mdb.mdb",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mdb.mdb",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 327680
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mock7z_2.7z",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mock7z_2.7z",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 153387
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockArc.ar",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockArc.ar",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 56268
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockArc.arj",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockArc.arj",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 56268
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockDoc1.doc",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockDoc1.doc",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 45568
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockDoc1.docx",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockDoc1.docx",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 14748
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockRar4.rar",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockRar4.rar",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 130928
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockRar5.rar",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockRar5.rar",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 131692
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockTar.tar",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockTar.tar",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 87552
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockZip.zip",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_mockZip.zip",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 58951
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_msgSample.msg",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_msgSample.msg",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 31744
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_msgSampleAttach.msg",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_msgSampleAttach.msg",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 45568
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_ntuser.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_ntuser.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 786432
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_partMet.part.met",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_partMet.part.met",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 208
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_partMetInvalid.part.met",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_partMetInvalid.part.met",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 382
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfImages.pdf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfImages.pdf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 3958645
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfProtected.pdf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfProtected.pdf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 506064
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfResumes.pdf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_pdfResumes.pdf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1191021
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_places.sqlite",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_places.sqlite",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 5242880
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_preferences.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_preferences.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 61
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_prefetch.pf",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_prefetch.pf",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 83589
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_recyclebin.png",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_recyclebin.png",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 158
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_recyclebinINFO2",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_recyclebinINFO2",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 12820
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_resume.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_resume.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 17872
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2375
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Base64",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Base64",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 287
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822I18NHeaders",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822I18NHeaders",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 329
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822LimitedHeaders",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822LimitedHeaders",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 97
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Multipart",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Multipart",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 6210
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822OddFrom",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822OddFrom",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 75415
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Quoted",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_rfc822Quoted",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 470
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sam",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sam",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 131072
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.ost",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.ost",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 16818176
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.plist",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.plist",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2000
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.pst",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sample.pst",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 779264
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_security",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_security",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 65536
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_server.pfx",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_server.pfx",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 0
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverCert.der",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverCert.der",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1551
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverMyRelease.keystore",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverMyRelease.keystore",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2559
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverPEM.pem",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverPEM.pem",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2155
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverPKCS7.p7b",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_serverPKCS7.p7b",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2212
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sessionstore.jsonlz4",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_sessionstore.jsonlz4",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 21093
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareH.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareH.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 80
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareL.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareL.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 707
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaDownload.sd",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaDownload.sd",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 4032
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaLibrary1.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaLibrary1.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 43924
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaLibrary2.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaLibrary2.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 42164
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaSearches.dat",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_shareazaSearches.dat",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 44480
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_skypeMain.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_skypeMain.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 159744
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_skypeS4lStreeguil1.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_skypeS4lStreeguil1.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 495616
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_snapshot.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_snapshot.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 913408
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_software",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_software",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 35389440
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_superfetchAgGlFgAppHistory.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_superfetchAgGlFgAppHistory.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1346949
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_syncConfig.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_syncConfig.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 32768
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_system",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_system",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 12058624
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_telegramCache4.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_telegramCache4.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 5664768
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_telegramUserConfing.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_telegramUserConfing.xml",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 4170
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_torrentMultiple.torrent",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_torrentMultiple.torrent",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 21857
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_torrentSimple.torrent",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_torrentSimple.torrent",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 62416
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_unknownFile",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_unknownFile",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 229376
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_unknownFileLua",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_unknownFileLua",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 13476
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 318
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16iso88591",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16iso88591",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 477
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16iso88591utf8",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf16iso88591utf8",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 634
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 155
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8iso88591",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8iso88591",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 312
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8utf16",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_utf8utf16",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 475
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_videoFlv.flv",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_videoFlv.flv",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 2317483
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_videoMp4.mp4",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_videoMp4.mp4",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1178556
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_vlcParser.ini",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_vlcParser.ini",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1451
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsApp.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsApp.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 212992
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsAppMsgStore.db",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsAppMsgStore.db",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1060864
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsAppPreferences.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_whatsAppPreferences.xml",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 8696
+  },
+  {
+    "path": "iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_xml.xml",
+    "line": null,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/test/resources/test-files/test_xml.xml",
+    "family": "iped-parsers",
+    "kind": "fixture",
+    "size_bytes": 1572
+  }
+]

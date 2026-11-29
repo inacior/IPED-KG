@@ -1,0 +1,1682 @@
+[
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-core",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-api/pom.xml",
+    "line": 16,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-api/pom.xml#L16"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-core",
+    "version_expression": "${tika.core.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-api/pom.xml",
+    "line": 21,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-api/pom.xml#L21"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-engine",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 21,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L21"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-geo",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 26,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L26"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-bfac",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 31,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L31"
+  },
+  {
+    "group_id": "com.beust",
+    "artifact_id": "jcommander",
+    "version_expression": "1.72",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 36,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L36"
+  },
+  {
+    "group_id": "org.dockingframes",
+    "artifact_id": "docking-frames-common",
+    "version_expression": "${dockingframes.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 41,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L41"
+  },
+  {
+    "group_id": "com.github.filipesimoes",
+    "artifact_id": "kharon",
+    "version_expression": "0.1.6",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 46,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L46"
+  },
+  {
+    "group_id": "com.toedter",
+    "artifact_id": "jcalendar",
+    "version_expression": "1.4",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 52,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L52"
+  },
+  {
+    "group_id": "com.github.sepinf-inc",
+    "artifact_id": "jfreechartextensions",
+    "version_expression": "5d6b903557dac49a925a7a62d5c6592bd07482c5",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-app/pom.xml",
+    "line": 57,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-app/pom.xml#L57"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 22,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L22"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-utils",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 27,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L27"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-engine",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 32,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L32"
+  },
+  {
+    "group_id": "org.apache.httpcomponents.client5",
+    "artifact_id": "httpclient5",
+    "version_expression": "5.2.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 39,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L39"
+  },
+  {
+    "group_id": "com.google.code.gson",
+    "artifact_id": "gson",
+    "version_expression": "2.10.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 46,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L46"
+  },
+  {
+    "group_id": "junit",
+    "artifact_id": "junit",
+    "version_expression": "${junit.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-bfac/pom.xml",
+    "line": 53,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-bfac/pom.xml#L53"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-utils",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-api/pom.xml",
+    "line": 18,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-api/pom.xml#L18"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "provided",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-api/pom.xml",
+    "line": 23,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-api/pom.xml#L23"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-core",
+    "version_expression": "${tika.core.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-api/pom.xml",
+    "line": 29,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-api/pom.xml#L29"
+  },
+  {
+    "group_id": "com.dampcake",
+    "artifact_id": "bencode",
+    "version_expression": "${bencode.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-api/pom.xml",
+    "line": 34,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-api/pom.xml#L34"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-ahocorasick",
+    "version_expression": "1.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-api/pom.xml",
+    "line": 39,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-api/pom.xml#L39"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-carvers-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-impl/pom.xml",
+    "line": 20,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-impl/pom.xml#L20"
+  },
+  {
+    "group_id": "junit",
+    "artifact_id": "junit",
+    "version_expression": null,
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/iped-carvers-impl/pom.xml",
+    "line": 25,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/iped-carvers-impl/pom.xml#L25"
+  },
+  {
+    "group_id": "junit",
+    "artifact_id": "junit",
+    "version_expression": "${junit.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-carvers/pom.xml",
+    "line": 27,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/pom.xml#L27"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-carvers/pom.xml",
+    "line": 33,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-carvers/pom.xml#L33"
+  },
+  {
+    "group_id": "org.apache.httpcomponents",
+    "artifact_id": "httpmime",
+    "version_expression": "4.5.13",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 34,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L34"
+  },
+  {
+    "group_id": "com.github.oshi",
+    "artifact_id": "oshi-core-java11",
+    "version_expression": "6.2.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 39,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L39"
+  },
+  {
+    "group_id": "com.google.zxing",
+    "artifact_id": "core",
+    "version_expression": "3.5.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 44,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L44"
+  },
+  {
+    "group_id": "com.google.zxing",
+    "artifact_id": "javase",
+    "version_expression": "3.5.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 49,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L49"
+  },
+  {
+    "group_id": "com.alphacephei",
+    "artifact_id": "vosk",
+    "version_expression": "0.3.32",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 54,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L54"
+  },
+  {
+    "group_id": "com.microsoft.cognitiveservices.speech",
+    "artifact_id": "client-sdk",
+    "version_expression": "1.19.0",
+    "scope": "provided",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 59,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L59"
+  },
+  {
+    "group_id": "com.google.cloud",
+    "artifact_id": "google-cloud-speech",
+    "version_expression": "1.22.5",
+    "scope": "provided",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 65,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L65"
+  },
+  {
+    "group_id": "br.dpf",
+    "artifact_id": "photodna-api",
+    "version_expression": "1.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 71,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L71"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-ahocorasick",
+    "version_expression": "1.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 76,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L76"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-parsers-impl",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 81,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L81"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-carvers-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 86,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L86"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-carvers-impl",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 91,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L91"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-viewers-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 96,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L96"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-viewers-impl",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 101,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L101"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-utils",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 106,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L106"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 111,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L111"
+  },
+  {
+    "group_id": "dk.brics.automaton",
+    "artifact_id": "automaton",
+    "version_expression": "1.11-8",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 116,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L116"
+  },
+  {
+    "group_id": "org.sleuthkit",
+    "artifact_id": "sleuthkit",
+    "version_expression": "${sleuthkit.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 121,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L121"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-core",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 127,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L127"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-analysis-common",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 133,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L133"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-backward-codecs",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 139,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L139"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-highlighter",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 145,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L145"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-queryparser",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 151,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L151"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-misc",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 157,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L157"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-join",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 163,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L163"
+  },
+  {
+    "group_id": "org.opensearch.client",
+    "artifact_id": "opensearch-rest-high-level-client",
+    "version_expression": "2.1.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 169,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L169"
+  },
+  {
+    "group_id": "io.minio",
+    "artifact_id": "minio",
+    "version_expression": "8.3.8",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 180,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L180"
+  },
+  {
+    "group_id": "postgresql",
+    "artifact_id": "postgresql",
+    "version_expression": "9.1-901-1.jdbc4",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 185,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L185"
+  },
+  {
+    "group_id": "org.xerial",
+    "artifact_id": "sqlite-jdbc",
+    "version_expression": "${xerial.sqlite.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 191,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L191"
+  },
+  {
+    "group_id": "com.github.luben",
+    "artifact_id": "zstd-jni",
+    "version_expression": "1.3.3-3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 197,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L197"
+  },
+  {
+    "group_id": "com.mchange",
+    "artifact_id": "mchange-commons-java",
+    "version_expression": "0.4.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 202,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L202"
+  },
+  {
+    "group_id": "com.mchange",
+    "artifact_id": "c3p0",
+    "version_expression": "0.12.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 207,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L207"
+  },
+  {
+    "group_id": "org.apache.pdfbox",
+    "artifact_id": "pdfbox",
+    "version_expression": "${pdfbox.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 212,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L212"
+  },
+  {
+    "group_id": "org.apache.pdfbox",
+    "artifact_id": "pdfbox-tools",
+    "version_expression": "${pdfbox.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 223,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L223"
+  },
+  {
+    "group_id": "org.apache.pdfbox",
+    "artifact_id": "xmpbox",
+    "version_expression": "${pdfbox.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 228,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L228"
+  },
+  {
+    "group_id": "org.apache.pdfbox",
+    "artifact_id": "jbig2-imageio",
+    "version_expression": "3.0.4",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 239,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L239"
+  },
+  {
+    "group_id": "com.zaxxer",
+    "artifact_id": "SparseBitSet",
+    "version_expression": "1.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 244,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L244"
+  },
+  {
+    "group_id": "org.glassfish.jersey.containers",
+    "artifact_id": "jersey-container-grizzly2-servlet",
+    "version_expression": "2.30.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 249,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L249"
+  },
+  {
+    "group_id": "org.glassfish.jersey.inject",
+    "artifact_id": "jersey-hk2",
+    "version_expression": "2.30.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 254,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L254"
+  },
+  {
+    "group_id": "io.swagger",
+    "artifact_id": "swagger-jersey2-jaxrs",
+    "version_expression": "1.6.10",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 259,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L259"
+  },
+  {
+    "group_id": "org.glassfish.jersey.media",
+    "artifact_id": "jersey-media-json-jackson",
+    "version_expression": "2.28",
+    "scope": "runtime",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 264,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L264"
+  },
+  {
+    "group_id": "com.googlecode.libphonenumber",
+    "artifact_id": "libphonenumber",
+    "version_expression": "8.9.14",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 270,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L270"
+  },
+  {
+    "group_id": "org.neo4j",
+    "artifact_id": "neo4j",
+    "version_expression": "4.4.4",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 275,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L275"
+  },
+  {
+    "group_id": "org.bouncycastle",
+    "artifact_id": "bcpkix-jdk15on",
+    "version_expression": "1.70",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 294,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L294"
+  },
+  {
+    "group_id": "de.ruedigermoeller",
+    "artifact_id": "fst",
+    "version_expression": "2.57",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 299,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L299"
+  },
+  {
+    "group_id": "org.apache.commons",
+    "artifact_id": "commons-compress",
+    "version_expression": "1.27.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 310,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L310"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-langdetect-optimaize",
+    "version_expression": "${tika.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 316,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L316"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-parser-nlp-module",
+    "version_expression": "${tika.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 321,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L321"
+  },
+  {
+    "group_id": "org.openjdk.nashorn",
+    "artifact_id": "nashorn-core",
+    "version_expression": "15.4",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 332,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L332"
+  },
+  {
+    "group_id": "com.h2database",
+    "artifact_id": "h2",
+    "version_expression": "2.3.232",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 337,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L337"
+  },
+  {
+    "group_id": "com.zaxxer",
+    "artifact_id": "HikariCP",
+    "version_expression": "7.0.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 342,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L342"
+  },
+  {
+    "group_id": "org.bytedeco",
+    "artifact_id": "ffmpeg",
+    "version_expression": "${javacpp.ffmpeg.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 348,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L348"
+  },
+  {
+    "group_id": "org.bytedeco",
+    "artifact_id": "ffmpeg",
+    "version_expression": "${javacpp.ffmpeg.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 348,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L348"
+  },
+  {
+    "group_id": "org.bytedeco",
+    "artifact_id": "ffmpeg",
+    "version_expression": "${javacpp.ffmpeg.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-engine/pom.xml",
+    "line": 348,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/pom.xml#L348"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 31,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L31"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-utils",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 36,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L36"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-engine",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 41,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L41"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-viewers-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 46,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L46"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-parsers-impl",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 51,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L51"
+  },
+  {
+    "group_id": "junit",
+    "artifact_id": "junit",
+    "version_expression": "${junit.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 56,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L56"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 62,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L62"
+  },
+  {
+    "group_id": "org.dockingframes",
+    "artifact_id": "docking-frames-common",
+    "version_expression": "${dockingframes.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 67,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L67"
+  },
+  {
+    "group_id": "org.geotools",
+    "artifact_id": "gt-main",
+    "version_expression": "19.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 73,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L73"
+  },
+  {
+    "group_id": "org.geotools",
+    "artifact_id": "gt-opengis",
+    "version_expression": "19.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 78,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L78"
+  },
+  {
+    "group_id": "org.geotools",
+    "artifact_id": "gt-geojson",
+    "version_expression": "19.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 83,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L83"
+  },
+  {
+    "group_id": "org.roaringbitmap",
+    "artifact_id": "RoaringBitmap",
+    "version_expression": "0.9.45",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-geo/pom.xml",
+    "line": 89,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-geo/pom.xml#L89"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 15,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L15"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-core",
+    "version_expression": "${tika.core.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 21,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L21"
+  },
+  {
+    "group_id": "org.mockito",
+    "artifact_id": "mockito-core",
+    "version_expression": "3.8.0",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 27,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L27"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-parsers-standard-package",
+    "version_expression": "2.4.0-p1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 33,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L33"
+  },
+  {
+    "group_id": "com.googlecode.plist",
+    "artifact_id": "dd-plist",
+    "version_expression": "1.26",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 62,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L62"
+  },
+  {
+    "group_id": "com.google.guava",
+    "artifact_id": "guava",
+    "version_expression": "32.0.1-jre",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 67,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L67"
+  },
+  {
+    "group_id": "org.apache.tika",
+    "artifact_id": "tika-parser-sqlite3-module",
+    "version_expression": "${tika.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 72,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L72"
+  },
+  {
+    "group_id": "net.java.dev.jna",
+    "artifact_id": "jna",
+    "version_expression": "5.7.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 77,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L77"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-core",
+    "version_expression": "2.18.6",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 82,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L82"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-databind",
+    "version_expression": "2.13.4.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 87,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L87"
+  },
+  {
+    "group_id": "com.googlecode.json-simple",
+    "artifact_id": "json-simple",
+    "version_expression": "1.1.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 92,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L92"
+  },
+  {
+    "group_id": "com.github.openjson",
+    "artifact_id": "openjson",
+    "version_expression": "1.0.12",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 97,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L97"
+  },
+  {
+    "group_id": "org.tallison",
+    "artifact_id": "isoparser",
+    "version_expression": "1.9.41.6",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 102,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L102"
+  },
+  {
+    "group_id": "org.xerial",
+    "artifact_id": "sqlite-jdbc",
+    "version_expression": "${xerial.sqlite.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 107,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L107"
+  },
+  {
+    "group_id": "com.github.pcorless.icepdf",
+    "artifact_id": "icepdf-core",
+    "version_expression": "${icepdf.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 113,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L113"
+  },
+  {
+    "group_id": "com.drewnoakes",
+    "artifact_id": "metadata-extractor",
+    "version_expression": "2.20.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 39,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L39"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "java-dbf",
+    "version_expression": "1.0-patched",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 138,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L138"
+  },
+  {
+    "group_id": "com.pff",
+    "artifact_id": "java-libpst",
+    "version_expression": "0.9.5-20210209-p1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 43,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L43"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-utils",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 150,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L150"
+  },
+  {
+    "group_id": "net.sf.sevenzipjbinding",
+    "artifact_id": "sevenzipjbinding",
+    "version_expression": "16.02-2.01",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 155,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L155"
+  },
+  {
+    "group_id": "net.sf.sevenzipjbinding",
+    "artifact_id": "sevenzipjbinding-all-platforms",
+    "version_expression": "16.02-2.01",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 160,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L160"
+  },
+  {
+    "group_id": "com.googlecode.ez-vcard",
+    "artifact_id": "ez-vcard",
+    "version_expression": "0.10.6",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 165,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L165"
+  },
+  {
+    "group_id": "com.dampcake",
+    "artifact_id": "bencode",
+    "version_expression": "${bencode.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 182,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L182"
+  },
+  {
+    "group_id": "org.apache.commons",
+    "artifact_id": "commons-text",
+    "version_expression": "1.10.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 187,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L187"
+  },
+  {
+    "group_id": "com.github.sepinf-inc.telegram-decoder",
+    "artifact_id": "telegram-decoder-api",
+    "version_expression": "${telegram.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 192,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L192"
+  },
+  {
+    "group_id": "com.github.sepinf-inc.telegram-decoder",
+    "artifact_id": "telegram-decoder-impl",
+    "version_expression": "${telegram.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 197,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L197"
+  },
+  {
+    "group_id": "black.ninia",
+    "artifact_id": "jep",
+    "version_expression": "4.0.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 203,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L203"
+  },
+  {
+    "group_id": "net.sf",
+    "artifact_id": "java-dbx",
+    "version_expression": "${java.dbx.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 208,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L208"
+  },
+  {
+    "group_id": "github.sepinf",
+    "artifact_id": "png-reader",
+    "version_expression": "jdk11+28-p1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 214,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L214"
+  },
+  {
+    "group_id": "io.github.fmpfeifer",
+    "artifact_id": "libfqlite",
+    "version_expression": "1.57.05",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 219,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L219"
+  },
+  {
+    "group_id": "org.springframework",
+    "artifact_id": "spring-expression",
+    "version_expression": "5.3.39",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 225,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L225"
+  },
+  {
+    "group_id": "commons-lang",
+    "artifact_id": "commons-lang",
+    "version_expression": "2.6",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 236,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L236"
+  },
+  {
+    "group_id": "com.github.horrorho",
+    "artifact_id": "RagingMoose",
+    "version_expression": "c92dba11561cb1423dd81e3bb9dea8ae92a392d3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 241,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L241"
+  },
+  {
+    "group_id": "net.dongliu",
+    "artifact_id": "apk-parser",
+    "version_expression": "2.6.10",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 246,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L246"
+  },
+  {
+    "group_id": "com.webcohesion.ofx4j",
+    "artifact_id": "ofx4j",
+    "version_expression": "1.36",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 251,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L251"
+  },
+  {
+    "group_id": "org.reflections",
+    "artifact_id": "reflections",
+    "version_expression": "0.10.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 256,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L256"
+  },
+  {
+    "group_id": "com.j2html",
+    "artifact_id": "j2html",
+    "version_expression": "1.6.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 261,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L261"
+  },
+  {
+    "group_id": "com.google.code.gson",
+    "artifact_id": "gson",
+    "version_expression": "2.13.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 266,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L266"
+  },
+  {
+    "group_id": "commons-validator",
+    "artifact_id": "commons-validator",
+    "version_expression": "1.10.0",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-parsers/iped-parsers-impl/pom.xml",
+    "line": 271,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/pom.xml#L271"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-utils/pom.xml",
+    "line": 15,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-utils/pom.xml#L15"
+  },
+  {
+    "group_id": "net.jpountz.lz4",
+    "artifact_id": "lz4",
+    "version_expression": "1.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-utils/pom.xml",
+    "line": 21,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-utils/pom.xml#L21"
+  },
+  {
+    "group_id": "commons-codec",
+    "artifact_id": "commons-codec",
+    "version_expression": "1.15",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-utils/pom.xml",
+    "line": 26,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-utils/pom.xml#L26"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-utils/pom.xml",
+    "line": 31,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-utils/pom.xml#L31"
+  },
+  {
+    "group_id": "com.github.ben-manes.caffeine",
+    "artifact_id": "caffeine",
+    "version_expression": "3.2.2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-utils/pom.xml",
+    "line": 36,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-utils/pom.xml#L36"
+  },
+  {
+    "group_id": "org.dockingframes",
+    "artifact_id": "docking-frames-common",
+    "version_expression": "${dockingframes.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-api/pom.xml",
+    "line": 14,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-api/pom.xml#L14"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-api/pom.xml",
+    "line": 19,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-api/pom.xml#L19"
+  },
+  {
+    "group_id": "org.roaringbitmap",
+    "artifact_id": "RoaringBitmap",
+    "version_expression": "0.9.39",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-api/pom.xml",
+    "line": 24,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-api/pom.xml#L24"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-viewers-api",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 15,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L15"
+  },
+  {
+    "group_id": "iped",
+    "artifact_id": "iped-parsers-impl",
+    "version_expression": "${project.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 20,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L20"
+  },
+  {
+    "group_id": "org.exbin.deltahex",
+    "artifact_id": "deltahex-core",
+    "version_expression": "0.1.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 26,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L26"
+  },
+  {
+    "group_id": "org.exbin.deltahex",
+    "artifact_id": "deltahex-delta",
+    "version_expression": "0.1.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 31,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L31"
+  },
+  {
+    "group_id": "org.exbin.deltahex",
+    "artifact_id": "deltahex-swing",
+    "version_expression": "0.1.3-p3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 36,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L36"
+  },
+  {
+    "group_id": "org.exbin.deltahex",
+    "artifact_id": "deltahex-highlight-swing",
+    "version_expression": "0.1.3-p2",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 41,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L41"
+  },
+  {
+    "group_id": "org.exbin.utils",
+    "artifact_id": "exbin-binary_data",
+    "version_expression": "0.1.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 46,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L46"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-core",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 51,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L51"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-highlighter",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 57,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L57"
+  },
+  {
+    "group_id": "org.apache.lucene",
+    "artifact_id": "lucene-analysis-common",
+    "version_expression": "${lucene.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 63,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L63"
+  },
+  {
+    "group_id": "org.libreoffice",
+    "artifact_id": "libreoffice",
+    "version_expression": "${libreoffice.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 69,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L69"
+  },
+  {
+    "group_id": "org.libreoffice",
+    "artifact_id": "officebean",
+    "version_expression": "${libreoffice.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 74,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L74"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 79,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L79"
+  },
+  {
+    "group_id": "libre-office",
+    "artifact_id": "noa-libre",
+    "version_expression": "3.0-20190212",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 85,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L85"
+  },
+  {
+    "group_id": "org.eclipse",
+    "artifact_id": "swt",
+    "version_expression": "4.527",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 90,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L90"
+  },
+  {
+    "group_id": "com.ice",
+    "artifact_id": "registry",
+    "version_expression": "3.1.3",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 95,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L95"
+  },
+  {
+    "group_id": "com.github.pcorless.icepdf",
+    "artifact_id": "icepdf-viewer",
+    "version_expression": "${icepdf.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 101,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L101"
+  },
+  {
+    "group_id": "com.github.bbottema",
+    "artifact_id": "rtf-to-html",
+    "version_expression": "1.0.1",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 107,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L107"
+  },
+  {
+    "group_id": "com.twelvemonkeys.imageio",
+    "artifact_id": "imageio-psd",
+    "version_expression": "${twelvemonkeys.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 112,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L112"
+  },
+  {
+    "group_id": "com.twelvemonkeys.imageio",
+    "artifact_id": "imageio-webp",
+    "version_expression": "${twelvemonkeys.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 117,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L117"
+  },
+  {
+    "group_id": "com.twelvemonkeys.imageio",
+    "artifact_id": "imageio-bmp",
+    "version_expression": "${twelvemonkeys.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 122,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L122"
+  },
+  {
+    "group_id": "com.twelvemonkeys.imageio",
+    "artifact_id": "imageio-tiff",
+    "version_expression": "${twelvemonkeys.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "iped-viewers/iped-viewers-impl/pom.xml",
+    "line": 128,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-viewers/iped-viewers-impl/pom.xml#L128"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-api",
+    "version_expression": "${log4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 79,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L79"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core",
+    "version_expression": "${log4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 84,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L84"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-web",
+    "version_expression": "${log4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 89,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L89"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-slf4j-impl",
+    "version_expression": "${log4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 94,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L94"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 99,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L99"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "jul-to-slf4j",
+    "version_expression": "${slf4j.version}",
+    "scope": "compile",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 104,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L104"
+  },
+  {
+    "group_id": "junit",
+    "artifact_id": "junit",
+    "version_expression": "${junit.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 109,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L109"
+  },
+  {
+    "group_id": "org.hamcrest",
+    "artifact_id": "hamcrest",
+    "version_expression": "${hamcrest.version}",
+    "scope": "test",
+    "optional": null,
+    "path": "pom.xml",
+    "line": 121,
+    "source_url": "https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/pom.xml#L121"
+  }
+]

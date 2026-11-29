@@ -1,0 +1,33 @@
+@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix ex: <https://example.org/iped-kg/artigo/> .
+
+ex:msgTelegram a iped:TelegramMessage ;
+    iped:sentBy ex:participanteTelegram ;
+    iped:observedInTelegramAccountContext ex:localTelegram .
+ex:participanteTelegram a iped:Participant ;
+    iped:referencesAccount ex:remetenteTelegram .
+ex:remetenteTelegram a iped:TelegramAccount .
+ex:localTelegram a iped:TelegramAccount .
+
+ex:msgDiscord a iped:DiscordMessage ;
+    iped:sentBy ex:participanteDiscord .
+ex:participanteDiscord a iped:Participant ;
+    iped:referencesAccount ex:remetenteDiscord .
+ex:remetenteDiscord a iped:DiscordAccount .
+
+ex:msgWhatsApp a iped:WhatsAppMessage ;
+    iped:referencesAttachment ex:referencia .
+ex:referencia a iped:AttachmentReference ;
+    iped:hasResolutionAttempt ex:buscaInicial, ex:buscaSeguinte .
+ex:buscaInicial a iped:UnsuccessfulAttachmentResolution .
+ex:buscaSeguinte a iped:SuccessfulAttachmentResolution ;
+    iped:attemptLocatedItem ex:arquivoPdf .
+ex:arquivoPdf a iped:FileItem .
+
+ex:bancoPerfil a iped:SQLiteDatabaseItem ;
+    iped:databaseHasTable ex:tabelaHistorico ;
+    iped:fromEvidenceSource ex:imagemDisco .
+ex:tabelaHistorico a iped:DatabaseTableRecord ;
+    iped:tableHasRow ex:linha42 .
+ex:linha42 a iped:DatabaseRowRecord .
+ex:imagemDisco a iped:EvidenceSource .

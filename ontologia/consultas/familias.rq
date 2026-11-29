@@ -1,0 +1,11 @@
+PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT ?familia ?tipo (COUNT(DISTINCT ?termo) AS ?quantidade) WHERE {
+  VALUES ?tipo { owl:Class owl:ObjectProperty owl:DatatypeProperty }
+  ?termo a ?tipo .
+  OPTIONAL { ?termo iped:artifactFamily ?grupo }
+  BIND(COALESCE(?grupo, "nucleo-v1") AS ?familia)
+}
+GROUP BY ?familia ?tipo
+ORDER BY ?familia ?tipo
