@@ -1,4 +1,4 @@
-@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix iped: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#> .
 @prefix qa: <urn:iped:qa:> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .

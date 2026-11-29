@@ -5,14 +5,13 @@ from html import escape
 from pathlib import Path
 import re
 from shutil import copyfile
-from urllib.parse import urlsplit
 
 from rdflib import Graph, Namespace, URIRef
 from rdflib.compare import isomorphic
 from rdflib.namespace import DCTERMS, OWL, RDF, RDFS
 
 HERE = Path(__file__).resolve().parent
-BASE = URIRef("https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl")
+BASE = URIRef("https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl")
 IPED = Namespace(str(BASE) + "#")
 KINDS = [(OWL.Class, "Classes"), (OWL.ObjectProperty, "Relações"), (OWL.DatatypeProperty, "Atributos")]
 
@@ -158,7 +157,7 @@ def build(output, previous_owl=(), *, front_only=False):
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise SystemExit("owl:versionInfo incompatível com o nome da distribuição.")
     version_iri = str(graph.value(BASE, OWL.versionIRI))
-    expected = f"{str(BASE).rsplit('/',1)[0]}/versions/{version}/iped.owl"
+    expected = f"https://raw.githubusercontent.com/inacior/IPED-KG/kg-v{version}/ontologia/iped.owl"
     if version_iri != expected:
         raise SystemExit(f"IRI de versão esperada: {expected}")
     if not graph.value(BASE, DCTERMS.creator):
@@ -173,18 +172,19 @@ def build(output, previous_owl=(), *, front_only=False):
         )
         return
 
-    route = Path(urlsplit(str(BASE)).path.lstrip("/")).parts
-    site = output.joinpath(*route[1:-1])
+    site = output / "ontologia"
     immutable = site / "versions" / version
     immutable.mkdir(parents=True)
     copyfile(HERE / "iped.owl", site / "iped.owl")
     copyfile(HERE / "iped.owl", immutable / "iped.owl")
     for previous in previous_owl:
         archived = Graph().parse(previous, format="xml")
-        prior = str(archived.value(BASE, OWL.versionInfo))
+        archived_ontology = archived.value(predicate=RDF.type, object=OWL.Ontology, any=False)
+        prior = str(archived.value(archived_ontology, OWL.versionInfo))
+        archived_iri = archived.value(archived_ontology, OWL.versionIRI)
         if (not re.fullmatch(r"\d+\.\d+\.\d+", prior)
                 or tuple(map(int, prior.split("."))) >= tuple(map(int, version.split(".")))
-                or str(archived.value(BASE, OWL.versionIRI)) != f"{str(BASE).rsplit('/', 1)[0]}/versions/{prior}/iped.owl"):
+                or not isinstance(archived_iri, URIRef)):
             raise SystemExit(f"Versão histórica inválida: {previous}")
         destination = site / "versions" / prior / "iped.owl"
         destination.parent.mkdir()

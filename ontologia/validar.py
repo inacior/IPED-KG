@@ -10,7 +10,7 @@ from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 IPED = HERE.parent / "sources" / "IPED-arch" / "IPED"
-PREFIX = "https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#"
+PREFIX = "https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#"
 RDF = "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 OWL = "http://www.w3.org/2002/07/owl#"
 KINDS = ("Class", "ObjectProperty", "DatatypeProperty")

@@ -1,6 +1,6 @@
 # Exemplos de consulta e visualizações
 
-O [cenário sintético](cenario-sintetico.ttl) usa o vocabulário do IPED-KG 1.4.1. As duas consultas obtêm [remetentes de mensagens](mensagens.rq) e [proveniência de linhas de banco](banco.rq). Para executá-las com RDFLib, rode na raiz do repositório:
+O [cenário sintético](cenario-sintetico.ttl) usa o vocabulário do IPED-KG 2.0.0. As duas consultas obtêm [remetentes de mensagens](mensagens.rq) e [proveniência de linhas de banco](banco.rq). Para executá-las com RDFLib, rode na raiz do repositório:
 
     python - <<'PY'
     from pathlib import Path

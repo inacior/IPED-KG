@@ -1,4 +1,4 @@
-PREFIX iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+PREFIX iped: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # Consulte os dados de casos junto com o vocabulário. O aplicativo é

@@ -10,7 +10,7 @@ from rdflib.compare import isomorphic
 from rdflib.namespace import OWL, RDF, SH
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://inacior.github.io/knowledge-graph-ufsc/ontologia/"
+BASE = "https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/"
 IPED = Namespace(BASE + "iped.owl#")
 PRELUDE = (
     f"@prefix iped: <{IPED}> . "

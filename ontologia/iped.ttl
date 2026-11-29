@@ -1,5 +1,5 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix iped: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -19,23 +19,23 @@ dcterms:source a owl:AnnotationProperty .
 
 dcterms:title a owl:AnnotationProperty .
 
-<https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl> a owl:Ontology ;
-    rdfs:label "IPED artifact ontology"@en,
-        "Ontologia de artefatos do IPED"@pt ;
-    dcterms:bibliographicCitation "Inácio, Renan (2026). Ontologia de artefatos do IPED, v1.4.1. UFSC, INE410160." ;
+<https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl> a owl:Ontology ;
+    rdfs:label "IPED-KG: IPED artifact ontology"@en,
+        "IPED-KG: Ontologia de artefatos do IPED"@pt ;
+    dcterms:bibliographicCitation "Inácio, Renan (2026). IPED-KG: Ontologia de artefatos do IPED, v2.0.0. UFSC, INE410160." ;
     dcterms:creator "Renan Inácio" ;
     dcterms:description "OWL vocabulary for records, items, representations and activities documented in IPED source code."@en,
         "Vocabulário OWL para estruturar registros, itens, representações e atividades documentados no código do IPED."@pt ;
-    dcterms:issued "2026-11-28"^^xsd:date ;
+    dcterms:issued "2026-11-29"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:source <https://github.com/sepinf-inc/IPED/tree/3bf1af4743ef6e8fda76894c6be5116219af3ae5> ;
-    dcterms:title "IPED Artifact Ontology"@en,
-        "Ontologia de artefatos do IPED"@pt ;
+    dcterms:title "IPED-KG: IPED Artifact Ontology"@en,
+        "IPED-KG: Ontologia de artefatos do IPED"@pt ;
     rdfs:comment "Esquema de artefatos do IPED com especializações por aplicativo e famílias de registros. Contém somente o vocabulário e referências ao código."@pt ;
-    rdfs:seeAlso <https://inacior.github.io/knowledge-graph-ufsc/ontologia/> ;
-    owl:priorVersion <https://inacior.github.io/knowledge-graph-ufsc/ontologia/versions/1.4.0/iped.owl> ;
-    owl:versionIRI <https://inacior.github.io/knowledge-graph-ufsc/ontologia/versions/1.4.1/iped.owl> ;
-    owl:versionInfo "1.4.1" ;
+    rdfs:seeAlso <https://inacior.github.io/iped-kg/> ;
+    owl:priorVersion <https://raw.githubusercontent.com/inacior/IPED-KG/kg-v1.4.1/ontologia/iped.owl> ;
+    owl:versionIRI <https://raw.githubusercontent.com/inacior/IPED-KG/kg-v2.0.0/ontologia/iped.owl> ;
+    owl:versionInfo "2.0.0" ;
     iped:sourceRevision "3bf1af4743ef6e8fda76894c6be5116219af3ae5" .
 
 iped:AccessDatabaseItem a owl:Class ;
@@ -1596,8 +1596,8 @@ iped:hasLocatedAttachmentItem a owl:ObjectProperty ;
     rdfs:comment "Arquivo associado a um descritor de anexo ou localizado em uma tentativa desse descritor. Quando há tentativas, examine a tentativa para identificar o resultado de uma execução."@pt ;
     rdfs:domain iped:Message ;
     rdfs:range iped:FileItem ;
-    owl:propertyChainAxiom ( iped:referencesAttachment iped:hasResolutionAttempt iped:attemptLocatedItem ),
-        ( iped:referencesAttachment iped:resolvedToItem ) ;
+    owl:propertyChainAxiom ( iped:referencesAttachment iped:resolvedToItem ),
+        ( iped:referencesAttachment iped:hasResolutionAttempt iped:attemptLocatedItem ) ;
     iped:artifactFamily "comunicacoes" ;
     iped:sourceCode <https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/handler/AttachmentHandler.java#L28-L98>,
         <https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/whatsapp/WhatsAppParser.java#L313-L387> ;
@@ -3916,4 +3916,3 @@ iped:ArtifactRecord a owl:Class ;
     iped:sourceCode <https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/ufed/model/BaseModel.java#L21-L28>,
         <https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-parsers/iped-parsers-impl/src/main/java/iped/parsers/whatsapp/Message.java#L26-L85> ;
     iped:sourceSymbol "BaseModel; whatsapp.Message" .
-

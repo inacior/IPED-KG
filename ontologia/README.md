@@ -2,7 +2,7 @@
 
 [Catálogo público](https://inacior.github.io/iped-kg/) · [Arquivo OWL em RDF/XML](iped.owl) · [Revisão pelo livro da disciplina](revisao-kgbook.md) · [Revisão das relações](revisao-relacoes.md) · [Publicação](publicacao.md) · [Método da primeira versão](metodologia.md) · [Cobertura e histórico por aplicativo](cobertura-iped.md) · [Consultas SPARQL](consultas/)
 
-A versão 1.4.1 publica sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) o esquema de **Grafos de conhecimento na perícia digital** para a INE410160 (UFSC). O núcleo inclui mensagens, conversas, contas, contatos, participantes e anexos, com especializações por aplicativo. A expansão também cobre navegação, Windows, sincronização, bancos de dados, P2P, documentos, mídia, geodados, segurança, detecções e registros financeiros.
+A versão 2.0.0 publica sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) o esquema de **Grafos de conhecimento na perícia digital** para a INE410160 (UFSC). O núcleo inclui mensagens, conversas, contas, contatos, participantes e anexos, com especializações por aplicativo. A expansão também cobre navegação, Windows, sincronização, bancos de dados, P2P, documentos, mídia, geodados, segurança, detecções e registros financeiros.
 
 A distribuição tem 203 classes, 99 propriedades de objeto, 58 propriedades de dados e seis anotações próprias. Os 360 termos de domínio têm rótulos em português e inglês, definição e 696 pares termo–referência no total, fixadas no código do IPED. As classes específicas distinguem a origem do artefato e a modalidade de suporte. O único arquivo necessário para abrir a ontologia é `iped.owl`. Ela contém zero instâncias e não importa outras ontologias.
 
@@ -24,4 +24,6 @@ A verificação abre o RDF/XML, testa o perfil OWL 2 DL, executa o HermiT e roda
 
 ## Identificadores
 
-A IRI escolhida é `https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl`, com termos no espaço de nomes que termina em `#`. Os identificadores RDF foram preservados para manter a compatibilidade das consultas e dos dados. A [interface pública](https://inacior.github.io/iped-kg/) apresenta a documentação dos termos. O [RDF/XML](iped.owl) e a cópia [Turtle](iped.ttl) são distribuídos por este repositório.
+A IRI escolhida é `https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl`, com termos no espaço de nomes que termina em `#`. Os identificadores RDF foram preservados para manter a compatibilidade das consultas e dos dados. A [interface pública](https://inacior.github.io/iped-kg/) apresenta a documentação dos termos. Os arquivos [RDF/XML](https://raw.githubusercontent.com/inacior/IPED-KG/kg-v2.0.0/ontologia/iped.owl) e [Turtle](https://raw.githubusercontent.com/inacior/IPED-KG/kg-v2.0.0/ontologia/iped.ttl) são distribuídos pela versão pública do IPED-KG.
+
+A versão 2.0.0 muda os identificadores dos termos. Os nomes locais e os axiomas de domínio foram preservados. Veja [como migrar consultas e dados](publicacao.md#migração-para-200).

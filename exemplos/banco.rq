@@ -1,5 +1,5 @@
 PREFIX iped:
-  <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#>
+  <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#>
 
 SELECT ?linha ?tabela ?banco ?fonte WHERE {
   ?banco a iped:SQLiteDatabaseItem ;

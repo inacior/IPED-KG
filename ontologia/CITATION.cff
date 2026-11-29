@@ -6,8 +6,8 @@ authors:
   - family-names: "Inácio"
     given-names: "Renan"
     affiliation: "Universidade Federal de Santa Catarina"
-version: "1.4.1"
-date-released: 2026-11-28
+version: "2.0.0"
+date-released: 2026-11-29
 license: CC-BY-4.0
 url: "https://inacior.github.io/iped-kg/"
 repository-code: "https://github.com/inacior/IPED-KG"

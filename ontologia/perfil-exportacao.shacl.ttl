@@ -1,5 +1,5 @@
-@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
-@prefix shape: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/perfil-exportacao.shacl.ttl#> .
+@prefix iped: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#> .
+@prefix shape: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/perfil-exportacao.shacl.ttl#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

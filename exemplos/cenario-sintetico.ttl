@@ -1,4 +1,4 @@
-@prefix iped: <https://inacior.github.io/knowledge-graph-ufsc/ontologia/iped.owl#> .
+@prefix iped: <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#> .
 @prefix ex: <https://example.org/iped-kg/artigo/> .
 
 ex:msgTelegram a iped:TelegramMessage ;
