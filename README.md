@@ -12,14 +12,13 @@ O IPED-KG é um grafo de conhecimento pericial no nível de esquema, derivado do
 
 ### Como referenciar
 
-Inácio, R. (2026). *IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED*. Trabalho da disciplina INE410160, Universidade Federal de Santa Catarina. [Versão do artigo](https://github.com/inacior/IPED-KG/blob/340daad58a33db9bd00c97e58905310acd6d2ceb/artigo/artigo-final.pdf).
+Inácio, R. (2026). *IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED*. [Versão do artigo](https://github.com/inacior/IPED-KG/blob/340daad58a33db9bd00c97e58905310acd6d2ceb/artigo/artigo-final.pdf).
 
 ```bibtex
 @misc{inacio2026ipedkg,
   author = {In{\'a}cio, Renan},
   title = {{IPED-KG}: Uma ontologia de artefatos para per{\'i}cia digital baseada no c{\'o}digo do {IPED}},
   year = {2026},
-  howpublished = {Trabalho da disciplina INE410160, Universidade Federal de Santa Catarina},
   url = {https://github.com/inacior/IPED-KG/blob/340daad58a33db9bd00c97e58905310acd6d2ceb/artigo/artigo-final.pdf}
 }
 ```
