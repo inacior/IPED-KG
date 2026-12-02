@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="165" viewBox="0 0 760 165" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Subgrafo de registros de contato</title>
+  <desc id="descricao">As cinco especializações de ContactRecord. Participantes podem referenciar registros de contato, que podem ser associados a contas.</desc>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#294d68"/>
+    </marker>
+    <marker id="especializa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9Z" fill="white" stroke="#4a5d6b" stroke-width="1.3"/>
+    </marker>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; fill: #162e3e; }
+      .classe { fill: #d0e4f5; stroke: #527c9d; stroke-width: 1.3; }
+      .atributos { fill: #f6f9fc; stroke: #91a8b8; }
+      .nome { font-size: 16px; font-weight: bold; text-anchor: middle; }
+      .rotulo { font-size: 14px; text-anchor: middle; }
+      .campo { font-size: 14px; }
+      .objeto { fill: none; stroke: #294d68; stroke-width: 1.7; marker-end:url(#seta); }
+      .subclasse { fill: none; stroke: #4a5d6b; stroke-width: 1.5; stroke-dasharray: 5 4; marker-end:url(#especializa); }
+      .dados { stroke: #5e7f94; stroke-width: 1.5; stroke-dasharray: 1.4 3.4; fill: none; }
+      .predicado { font-size: 13px; text-anchor: middle; }
+    </style>
+  </defs>
+  <path d="M206 17 H301 Q314 17 320 72 H331" class="subclasse" data-from="WhatsAppContactRecord" data-to="ContactRecord"/>
+  <text x="254" y="13" class="predicado">rdfs:subClassOf</text>
+  <path d="M206 50 H301 Q314 50 320 77 H331" class="subclasse" data-from="TelegramContactRecord" data-to="ContactRecord"/>
+  <text x="254" y="46" class="predicado">rdfs:subClassOf</text>
+  <path d="M206 83 H301 Q314 83 320 82 H331" class="subclasse" data-from="SkypeContactRecord" data-to="ContactRecord"/>
+  <text x="254" y="79" class="predicado">rdfs:subClassOf</text>
+  <path d="M206 116 H301 Q314 116 320 87 H331" class="subclasse" data-from="ThreemaContactRecord" data-to="ContactRecord"/>
+  <text x="254" y="112" class="predicado">rdfs:subClassOf</text>
+  <path d="M206 149 H301 Q314 149 320 92 H331" class="subclasse" data-from="VCardContactRecord" data-to="ContactRecord"/>
+  <text x="254" y="145" class="predicado">rdfs:subClassOf</text>
+  <path d="M635 43H540Q512 43 512 60V69Q512 76 495 76H463" class="objeto" data-from="Participant" data-to="ContactRecord" data-property="referencesContact"/>
+  <path d="M463 90H495Q512 90 512 107V110Q512 122 540 122H635" class="objeto" data-from="ContactRecord" data-to="Account" data-property="contactOfAccount"/>
+  <rect x="10" y="3" width="196" height="28" rx="12" class="classe" data-class="WhatsAppContactRecord"/>
+  <text x="108" y="22" class="nome">WhatsAppContactRecord</text>
+  <rect x="10" y="36" width="196" height="28" rx="12" class="classe" data-class="TelegramContactRecord"/>
+  <text x="108" y="55" class="nome">TelegramContactRecord</text>
+  <rect x="10" y="69" width="196" height="28" rx="12" class="classe" data-class="SkypeContactRecord"/>
+  <text x="108" y="88" class="nome">SkypeContactRecord</text>
+  <rect x="10" y="102" width="196" height="28" rx="12" class="classe" data-class="ThreemaContactRecord"/>
+  <text x="108" y="121" class="nome">ThreemaContactRecord</text>
+  <rect x="10" y="135" width="196" height="28" rx="12" class="classe" data-class="VCardContactRecord"/>
+  <text x="108" y="154" class="nome">VCardContactRecord</text>
+  <rect x="331" y="69" width="132" height="28" rx="12" class="classe" data-class="ContactRecord"/>
+  <text x="397" y="88" class="nome">ContactRecord</text>
+  <rect x="635" y="29" width="115" height="28" rx="12" class="classe" data-class="Participant"/>
+  <text x="692.5" y="48" class="nome">Participant</text>
+  <rect x="635" y="108" width="115" height="28" rx="12" class="classe" data-class="Account"/>
+  <text x="692.5" y="127" class="nome">Account</text>
+
+  <text x="572" y="34" class="rotulo">referencesContact</text>
+  <text x="569" y="113" class="rotulo">contactOfAccount</text>
+  <path d="M397 97V115" class="dados"/>
+  <g data-domain="ContactRecord">
+    <rect x="331" y="115" width="155" height="43" rx="7" class="atributos"/>
+    <text x="339" y="132" class="campo" data-property="contactType" data-type="string">contactType (string)</text>
+    <text x="339" y="150" class="campo" data-property="contactGroup" data-type="string">contactGroup (string)</text>
+  </g>
+</svg>

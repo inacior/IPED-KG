@@ -1,0 +1,186 @@
+\documentclass[12pt,a4paper,onecolumn]{article}
+
+\usepackage{sbc-template}
+\usepackage[T1]{fontenc}
+\usepackage[english,brazil]{babel}
+\usepackage{booktabs,tabularx,graphicx,verbatim}
+\usepackage[hidelinks]{hyperref}
+
+\sloppy
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\termo}[1]{\texttt{#1}}
+\newcommand{\figuraemlinha}[4][\linewidth]{%
+  \par\noindent
+  \begin{minipage}{\linewidth}
+    \centering
+    \includegraphics[width=#1]{#2}
+    \captionof{figure}{#3}
+    \label{#4}
+  \end{minipage}\par
+}
+
+\title{IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED}
+\author{Renan Inácio\inst{1}}
+\address{Universidade Federal de Santa Catarina (UFSC)\\
+  Florianópolis, SC, Brasil}
+\hypersetup{pdftitle={IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED},
+  pdfauthor={Renan Inácio}}
+
+\begin{document}
+\maketitle
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+IPED-KG is a schema-level digital forensic knowledge graph derived from IPED, open-source software developed at the Brazilian Federal Police to process and analyze digital evidence. Its development spans about 14 years, starting in 2012. We inventoried 1,336 Java source files and compared model declarations with parser outputs. The published OWL graph contains 203 classes, 99 object properties, and 58 data properties, with 696 links to source code excerpts. The vocabulary provides a basis for a future exporter that could integrate artifacts from different parsers in a local graph and link them to their source items.
+\end{abstract}
+\end{otherlanguage}
+
+\begin{resumo}
+O IPED-KG é um grafo de conhecimento pericial no nível de esquema, derivado do IPED, software de código aberto para processamento e análise de evidências digitais. Iniciado na Polícia Federal em 2012, o IPED reúne cerca de 14 anos de desenvolvimento. Inventariamos 1.336 arquivos Java e comparamos os modelos com as saídas dos parsers. O grafo publicado em OWL contém 203 classes, 99 propriedades de objeto e 58 propriedades de dados, com 696 vínculos a trechos de código. O vocabulário serve de base para um futuro exportador que poderá reunir artefatos de diferentes parsers em um grafo local e ligá-los aos itens de origem.
+\end{resumo}
+
+\section{Introdução}
+Uma mensagem diz \emph{enviei o arquivo} e menciona um PDF. O texto pode vir de uma base de conversas, a referência ao anexo de um campo do aplicativo e o PDF de outro item examinado pelo sistema pericial. Para investigar o envio, o perito precisa saber quais desses registros foram recuperados, como se relacionam e onde conferir a origem de cada informação.
+
+O Indexador e Processador de Evidências Digitais (IPED) nasceu na Polícia Federal em 2012 para apoiar o processamento e o exame de evidências digitais. Seu código foi publicado oficialmente em 2019~\cite{iped}. A versão 3.18-beta, de 2020, documenta a análise de vínculos entre comunicações e a emissão de mensagens de WhatsApp e Skype como itens do caso. Em 2023, a versão 4.1.0 acrescentou a leitura do cache do Discord e a emissão de registros de histórico de compartilhamento P2P como itens. Em 2024, a versão 4.2.0 incluiu o parser de Threema e ampliou o suporte a relatórios UFDR~\cite{ipedreleases}.
+
+Os modelos Java e os parsers registram como a ferramenta interpreta artefatos de diferentes gerações. Investigamos como traduzi-los em uma ontologia que reúna conceitos comuns, preserve as diferenças entre extrações e permita rastrear cada termo até o código.
+
+O IPED-KG é um grafo de conhecimento no nível de esquema, concebido para integrar registros de diferentes parsers e ligá-los aos itens que os documentam. A especificação \emph{Cyber-investigation Analysis Standard Expression} (CASE) fundamenta o uso de um modelo comum para correlacionar e trocar registros periciais~\cite{casey2017}. Chikul et al. demonstram essa abordagem ao consultar artefatos de Internet das Coisas com SPARQL~\cite{chikul2024}.
+
+Publicamos o IPED-KG como uma ontologia OWL 2 com 360 termos de domínio e 696 pares termo--referência. O escopo inclui comunicações, navegação, artefatos de Windows, bancos de dados, sincronização e compartilhamento. Demonstramos o uso do esquema com consultas sobre dados sintéticos.
+
+\section{Fundamentos}
+
+A perícia digital envolve coleta, exame, análise e relato de registros de dispositivos e serviços~\cite{kent2006}. Usamos \emph{item} para uma unidade de processamento do IPED e \emph{artefato} para um registro interpretado de interesse, como uma mensagem ou uma visita registrada no navegador. Um relatório HTML pode ser tratado como item pelo IPED e representar várias mensagens. A distinção permite perguntar tanto o que foi recuperado quanto onde o examinador pode conferir a informação.
+
+No \emph{Resource Description Framework} (RDF), as afirmações são triplas de sujeito, predicado e objeto. A \emph{Web Ontology Language} (OWL) permite definir classes, propriedades e axiomas que dão significado a essas afirmações~\cite{hogan2021,owl2012}. SPARQL permite consultar o vocabulário e, quando houver instâncias, os registros representados~\cite{sparql2013}. Neste trabalho, usamos também a linguagem SHACL para verificar se conjuntos de triplas atendem às condições definidas para uma futura exportação~\cite{shacl2017}. A ausência de uma tripla em OWL deixa a relação em aberto. O estado de referência sem arquivo localizado, por exemplo, exige informação explícita sobre a resolução.
+
+\section{Trabalhos relacionados}
+
+A Tabela~\ref{tab:literatura} resume uma busca exploratória na web e referências da apresentação. Incluímos estudos que representam, consultam ou analisam artefatos com grafos ou modelos de linguagem de grande porte (LLMs). Consultamos fontes primárias e, para a ontologia do Autopsy, o resumo institucional. NR indica uso não confirmado no material consultado.
+
+\begin{table}[!ht]
+\centering
+\caption{Tecnologias e evidência de consulta nos estudos selecionados.}
+\label{tab:literatura}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.25\textwidth}YYl>{\raggedright\arraybackslash}p{.17\textwidth}@{}}
+\toprule
+Estudo & Tarefa & Grafo ou modelo & LLM & SPARQL \\
+\midrule
+\cite{chabot2015} & Linhas do tempo & Ontologia ORD2I & Não & NR \\
+\cite{alzaabi2015} & Análise de smartphone & Ontologia F-DOS & Não & Exemplo de consulta \\
+\cite{xu2022} & Exposição de evidências & Grafo DFKG & Não & NR \\
+\cite{chikul2024} & Eventos de IoT & RDF com CASE/UCO & Não & Consultas executadas \\
+\cite{pozzi2025} & Mensagens e áudios & Neo4j e Cypher & NR & NR \\
+\cite{lee2025} & Consultas a mensagens & Grafo e GraphRAG & GPT-4o & NR \\
+\cite{sharma2025} & Assistência pericial & Sem grafo & Llama 3.1 & Não \\
+\cite{korol2025} & Artefatos do Autopsy & FEAR, RDF & Não & Interface descrita \\
+\cite{sikos2026} & Vocabulário do Autopsy & OWL para RDF & NR & NR \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Chabot et al. representam eventos e suas fontes para reconstruir linhas do tempo~\cite{chabot2015}. Xu e Xu usam um grafo para relacionar contexto do caso, eventos e evidências em uma apresentação pericial~\cite{xu2022}. Alzaabi et al. mostram uma consulta SPARQL ilustrativa sobre dados de celular, enquanto Chikul et al. apresentam consultas executadas sobre um cenário de Internet das Coisas~\cite{alzaabi2015,chikul2024}.
+
+Na análise de comunicações, Pozzi et al. combinam processamento de linguagem, transcrição de áudio e um grafo Neo4j consultado com Cypher~\cite{pozzi2025}. O DF-graph recupera subgrafos de conversas para que o GPT-4o produza respostas a perguntas investigativas~\cite{lee2025}. Sharma et al. comparam o ForensicLLM, um modelo especializado para execução local, com uma variante que usa recuperação textual~\cite{sharma2025}.
+
+FEAR e a ontologia do Autopsy são os trabalhos mais próximos do nosso recorte. O primeiro mapeia artefatos do Autopsy para RDF e descreve suporte a SPARQL. O segundo formaliza em OWL a terminologia usada pela ferramenta~\cite{korol2025,sikos2026}. A contribuição deste trabalho é o mapeamento do domínio a partir das estruturas do IPED. As anotações indicam o campo, o parser ou o ponto de emissão que sustenta cada termo.
+
+\section{Método}
+
+\subsection{O IPED como fonte de domínio}
+
+O estudo usa a revisão \termo{3bf1af4} do IPED, de outubro de 2026~\cite{iped}. Leitores introduzem itens, e tarefas acionam parsers que emitem metadados, relatórios ou subitens conforme a rota e suas opções. A indexação torna parte dessas saídas pesquisável.
+
+Com \termo{JavacTask.parse}, inventariamos tipos, hierarquias, campos, constantes e assinaturas com arquivo e linha. Das 1.336 fontes Java, 1.217 são de produção e 119 de teste. Nas fontes de produção, encontramos 1.550 tipos nomeados e 9.172 declarações de campos e constantes~\cite{catalogo}. A extração estática dispensa executar o IPED e resolver suas dependências.
+
+\subsection{Tradução dos modelos Java para OWL}
+
+Para cada termo candidato, comparamos a declaração, o uso do valor durante o processamento e, quando disponível, o ponto em que o valor aparece na saída. Usamos o GPT-6.1 Sol para localizar trechos de código e organizar as notas. Os vínculos publicados apontam para o código versionado. O método permite incluir registros implementados como linhas de banco ou chaves de metadados e deixar de fora classes auxiliares de interface ou indexação.
+
+O mapeamento parte da função que a estrutura Java desempenha na extração. Um tipo que representa uma categoria de artefato pode fundamentar uma classe OWL. Um campo literal pode fundamentar uma propriedade de dados, e um vínculo entre registros, uma propriedade de objeto. Quando parsers de aplicativos diferentes representam o mesmo conceito, definimos um termo comum e mantemos especializações quando a origem ou o formato faz diferença para a consulta. O domínio e o alcance tipam os sujeitos e objetos de uma relação. Impusemos restrições onde o significado do termo as sustentava. A ausência de texto ou de remetente, por exemplo, é compatível com um registro incompleto.
+
+Cada termo tem rótulos em português e inglês, definição e referências \termo{sourceCode} a trechos de código com revisão e linhas fixadas. Num grafo de caso, \termo{documentedInItem} indica o item que documenta o registro. O modelo UFED de e-mail, por exemplo, distingue cópia e cópia oculta, embora na revisão examinada o parser consulte a lista de cópia oculta ao preencher a cópia. O esquema preserva os dois papéis e o catálogo registra a divergência~\cite{catalogo}.
+
+\section{Modelo e cobertura}
+
+O IPED-KG organiza texto, horário, remetentes, destinatários e referências a anexos sob \termo{Message}. Mensagens de diferentes aplicativos especializam \termo{InstantMessage} e conversas especializam \termo{Conversation} (Figura~\ref{fig:comunicacoes}). Uma conversa registra participantes e pode ser o destino coletivo de uma mensagem. Os vínculos com cada destinatário são registrados separadamente. A Figura~\ref{fig:protege-mensagem} mostra a hierarquia e os axiomas de \termo{Message} no Protégé.
+
+O modelo liga arquivos KML e GPX a feições com geometria GeoJSON e coordenadas (Figura~\ref{fig:geodados}). Também liga participantes a registros de contato de aplicativos ou vCard e, quando documentado, a contas (Figura~\ref{fig:contatos}). Na hierarquia de arquivos, PDF, XML e listas de propriedades da Apple especializam documentos, enquanto imagens, áudio e vídeo especializam mídias (Figura~\ref{fig:formatos}). Para torrents, o modelo liga o descritor às entradas enumeradas e aos arquivos encontrados (Figura~\ref{fig:torrent}).
+
+\section{Avaliação e resultados}
+
+O IPED-KG é a ontologia OWL resultante do mapeamento dos parsers do IPED. Ela reúne os tipos de artefato de diferentes parsers e explicita os vínculos entre os registros que eles produzem. São 203 classes, 99 propriedades de objeto e 58 propriedades de dados. Os 696 pares termo--referência permitem consultar o código que fundamenta o vocabulário. A distribuição pública oferece o grafo em RDF/XML e Turtle sob CC BY 4.0~\cite{ontologiaiped}.
+
+\subsection{Subgrafos da ontologia}
+
+Na Figura~\ref{fig:comunicacoes}, as classes de onze aplicativos convergem para uma estrutura comum de conversas e mensagens. O caminho de mensagem a participante e conta permite consultar remetentes de diferentes aplicativos com a mesma expressão SPARQL. As subclasses permitem restringir a consulta a um aplicativo.
+
+\begin{figure}[!p]
+\centering
+\includegraphics[width=\linewidth,height=.90\textheight,keepaspectratio]{exemplos/comunicacao.pdf}
+\caption{Subgrafo de comunicações do IPED-KG. Setas tracejadas indicam rdfs:subClassOf. Setas contínuas mostram propriedades de objeto. Linhas pontilhadas ligam atributos tipados às suas classes.}
+\label{fig:comunicacoes}
+\end{figure}
+\clearpage
+
+\figuraemlinha[.85\linewidth]{exemplos/protege-mensagem.png}{Hierarquia e usos da classe Message do IPED-KG no Protégé.}{fig:protege-mensagem}
+
+A feição liga a coordenada ao arquivo geoespacial (Figura~\ref{fig:geodados}). Um registro de contato liga o participante à conta, quando identificada (Figura~\ref{fig:contatos}).
+
+\figuraemlinha{exemplos/geodados.pdf}{Subgrafo de geodados com arquivos KML e GPX.}{fig:geodados}
+
+\figuraemlinha{exemplos/contatos.pdf}{Subgrafo de contatos com cinco especializações de ContactRecord.}{fig:contatos}
+
+A hierarquia permite consultar documentos e mídias em conjunto ou restringir a busca por formato (Figura~\ref{fig:formatos}). No recorte de torrents, uma cadeia OWL liga o descritor ao arquivo quando a entrada e a correspondência estão registradas (Figura~\ref{fig:torrent}).
+
+\figuraemlinha{exemplos/formatos.pdf}{Subgrafo de tipos de arquivo. Cada seta aponta para a superclasse.}{fig:formatos}
+
+\figuraemlinha{exemplos/torrent.pdf}{Subgrafo de torrents. A seta inferior indica a relação inferida entre o descritor e o arquivo.}{fig:torrent}
+
+\subsection{Consultas demonstrativas}
+
+No \href{https://github.com/inacior/IPED-KG/tree/kg-v2.0.0/exemplos}{cenário sintético}, a Consulta~1 retorna \termo{remetenteTelegram} e a conta de contexto \termo{localTelegram}. Para Discord, retorna \termo{remetenteDiscord} com contexto vazio. Nos dois casos, a consulta recupera a conta do remetente pelo participante, sem materializar as cadeias OWL.
+
+\begin{table}[!ht]
+\caption{Consulta SPARQL 1. Remetente e contexto em dois aplicativos.}
+{\scriptsize\verbatiminput{exemplos/mensagens.rq}}
+\end{table}
+
+A Consulta~2 segue o caminho da linha até a fonte de evidência. O resultado liga \termo{linha42} à tabela \termo{tabelaHistorico}, ao banco \termo{bancoPerfil} e à fonte \termo{imagemDisco}.
+
+\begin{table}[!ht]
+\caption{Consulta SPARQL 2. Da linha de banco à fonte de evidência.}
+{\scriptsize\verbatiminput{exemplos/banco.rq}}
+\end{table}
+
+Em outro exemplo, uma mensagem referencia um PDF. O grafo registra duas tentativas de localização do mesmo anexo. A primeira fica sem item localizado e a segunda aponta para \termo{arquivoPdf}.
+
+\section{Limitações e integração futura}
+
+\subsection{Escopo da avaliação}
+
+A avaliação de uma ontologia pericial depende de conjuntos com os artefatos esperados e seus vínculos documentados. O CFReDS oferece evidências simuladas com conteúdo conhecido~\cite{cfreds}. Para testar um exportador, seria preciso selecionar ou preparar cenários que registrem, por exemplo, quais mensagens devem aparecer, com quais anexos e em quais itens de origem. A disponibilidade e o custo de construção desses conjuntos limitam a variedade de aplicativos e versões que podem ser avaliados~\cite{grajeda2017,horsman2021}. Em casos reais, restrições de acesso e a necessidade de anonimização dificultam compartilhar o material e reproduzir a análise~\cite{kim2025}.
+
+O inventário descreve uma revisão do IPED. Configurações, versões de aplicativos e dependências podem alterar os valores emitidos. Uma limitação concreta está na legenda de mídia do WhatsApp. O modelo Java dispõe de \termo{mediaCaption}, e o parser pode juntar seu valor ao metadado de corpo. O IPED-KG representa o corpo com \termo{messageBody}. Consultar a legenda separadamente exigiria uma propriedade específica. Campos dinâmicos exigem análise complementar da emissão. A cobertura semântica foi examinada em exemplos selecionados.
+
+A cobertura observada nos exemplos se limita aos registros sintéticos representados. Um teste com casos de referência permitiria comparar as triplas de um futuro exportador com as saídas do IPED, inclusive quando parte dos registros está indisponível.
+
+\subsection{Uso do grafo no exame pericial}
+
+Uma integração futura pode exportar os registros produzidos pelos parsers para um grafo local, junto com os vínculos para os itens e atividades que os documentam. A tarefa \href{https://github.com/sepinf-inc/IPED/blob/3bf1af4743ef6e8fda76894c6be5116219af3ae5/iped-engine/src/main/java/iped/engine/graph/GraphTask.java\#L62}{GraphTask} do IPED gera um grafo Neo4j a partir de itens e metadados~\cite{iped}. A integração proposta acrescentaria uma representação definida pelos termos e axiomas da ontologia, adequada a consultas RDF sobre os registros interpretados.
+
+Uma tarefa de exame seria recuperar mensagens que referenciam um arquivo e listar, junto de cada resultado, a conversa, a tentativa de localização e o item que documenta a associação. O intercâmbio com outras ferramentas exigiria avaliar mapeamentos para CASE e para a \emph{Unified Cyber Ontology} (UCO)~\cite{casey2017}. Uma avaliação pode comparar o fluxo atual do IPED com o fluxo mediado pelo grafo, medindo a recuperação dos vínculos esperados e a capacidade de localizar o item de origem de cada resultado.
+
+\section{Conclusão}
+O IPED-KG traduz estruturas Java do IPED em um vocabulário OWL multidomínio com vínculos rastreáveis ao código. Os exemplos mostram como consultar remetentes de diferentes aplicativos e rastrear uma linha de banco até a fonte de evidência.
+
+A próxima etapa é integrar o esquema ao IPED e avaliar se as consultas ajudam o perito a recuperar e conferir vínculos em casos de referência.
+\paragraph{Uso de ferramentas de IA} Usamos modelos de linguagem na navegação do código, na redação e na revisão do manuscrito. Os resultados quantitativos sobre o vocabulário provêm do inventário e dos scripts de verificação.
+
+\bibliographystyle{sbc}
+\bibliography{referencias-finais}
+\end{document}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="144" viewBox="0 0 760 144" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Subgrafo de tipos de arquivos</title>
+  <desc id="descricao">Hierarquia de FileItem com os grupos DocumentItem e MediaItem e seis especializações selecionadas.</desc>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#294d68"/>
+    </marker>
+    <marker id="especializa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9Z" fill="white" stroke="#4a5d6b" stroke-width="1.3"/>
+    </marker>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; fill: #162e3e; }
+      .classe { fill: #d0e4f5; stroke: #527c9d; stroke-width: 1.3; }
+      .atributos { fill: #f6f9fc; stroke: #91a8b8; }
+      .nome { font-size: 16px; font-weight: bold; text-anchor: middle; }
+      .rotulo { font-size: 14px; text-anchor: middle; }
+      .campo { font-size: 14px; }
+      .objeto { fill: none; stroke: #294d68; stroke-width: 1.7; marker-end:url(#seta); }
+      .subclasse { fill: none; stroke: #4a5d6b; stroke-width: 1.5; stroke-dasharray: 5 4; marker-end:url(#especializa); }
+      .dados { stroke: #5e7f94; stroke-width: 1.5; stroke-dasharray: 1.4 3.4; fill: none; }
+      .predicado { font-size: 12px; text-anchor: middle; }
+    </style>
+  </defs>
+  <path d="M215 45V19H330" class="subclasse" data-from="DocumentItem" data-to="FileItem"/>
+  <path d="M550 45V19H430" class="subclasse" data-from="MediaItem" data-to="FileItem"/>
+  <path d="M78 111V80H189V74" class="subclasse" data-from="PDFDocumentItem" data-to="DocumentItem"/>
+  <path d="M232 111V74" class="subclasse" data-from="XMLDocumentItem" data-to="DocumentItem"/>
+  <path d="M379 111V80H257V74" class="subclasse" data-from="PropertyListItem" data-to="DocumentItem"/>
+  <path d="M501 111V80H516V74" class="subclasse" data-from="ImageItem" data-to="MediaItem"/>
+  <path d="M601 111V80H568V74" class="subclasse" data-from="AudioItem" data-to="MediaItem"/>
+  <path d="M704 111V80H599V74" class="subclasse" data-from="VideoItem" data-to="MediaItem"/>
+  <text x="270" y="13" class="predicado">rdfs:subClassOf</text>
+  <text x="490" y="13" class="predicado">rdfs:subClassOf</text>
+  <rect x="31" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="78" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="185" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="232" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="332" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="379" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="454" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="501" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="554" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="601" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="657" y="86" width="94" height="16" rx="3" fill="white"/>
+  <text x="704" y="98" class="predicado">rdfs:subClassOf</text>
+  <rect x="331" y="3" width="98" height="28" rx="12" class="classe" data-class="FileItem"/>
+  <text x="380" y="22" class="nome">FileItem</text>
+  <rect x="141" y="45" width="147" height="28" rx="12" class="classe" data-class="DocumentItem"/>
+  <text x="214.5" y="64" class="nome">DocumentItem</text>
+  <rect x="480" y="45" width="138" height="28" rx="12" class="classe" data-class="MediaItem"/>
+  <text x="549" y="64" class="nome">MediaItem</text>
+  <rect x="5" y="111" width="144" height="28" rx="12" class="classe" data-class="PDFDocumentItem"/>
+  <text x="77" y="130" class="nome">PDFDocumentItem</text>
+  <rect x="155" y="111" width="153" height="28" rx="12" class="classe" data-class="XMLDocumentItem"/>
+  <text x="231.5" y="130" class="nome">XMLDocumentItem</text>
+  <rect x="314" y="111" width="133" height="28" rx="12" class="classe" data-class="PropertyListItem"/>
+  <text x="380.5" y="130" class="nome">PropertyListItem</text>
+  <rect x="453" y="111" width="96" height="28" rx="12" class="classe" data-class="ImageItem"/>
+  <text x="501" y="130" class="nome">ImageItem</text>
+  <rect x="555" y="111" width="92" height="28" rx="12" class="classe" data-class="AudioItem"/>
+  <text x="601" y="130" class="nome">AudioItem</text>
+  <rect x="653" y="111" width="99" height="28" rx="12" class="classe" data-class="VideoItem"/>
+  <text x="702.5" y="130" class="nome">VideoItem</text>
+
+</svg>

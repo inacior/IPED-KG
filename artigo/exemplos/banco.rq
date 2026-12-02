@@ -1,0 +1,10 @@
+PREFIX iped:
+  <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#>
+
+SELECT ?linha ?tabela ?banco ?fonte WHERE {
+  ?banco a iped:SQLiteDatabaseItem ;
+    iped:databaseHasTable ?tabela ;
+    iped:fromEvidenceSource ?fonte .
+  ?tabela iped:tableHasRow ?linha .
+}
+ORDER BY ?linha

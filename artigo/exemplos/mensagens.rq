@@ -1,0 +1,13 @@
+PREFIX iped:
+  <https://raw.githubusercontent.com/inacior/IPED-KG/main/ontologia/iped.owl#>
+
+SELECT ?mensagem ?tipo ?remetente ?contexto WHERE {
+  VALUES ?tipo { iped:TelegramMessage iped:DiscordMessage }
+  ?mensagem a ?tipo ;
+    iped:sentBy/iped:referencesAccount ?remetente .
+  OPTIONAL {
+    ?mensagem (iped:observedInTelegramAccountContext|
+               iped:observedInDiscordAccountContext) ?contexto .
+  }
+}
+ORDER BY ?mensagem

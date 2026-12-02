@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="144" viewBox="0 0 760 144" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Subgrafo de geodados</title>
+  <desc id="descricao">KMLFileItem e GPXFileItem especializam GeospatialFileItem, ligado a uma feição com geometria GeoJSON e às coordenadas registradas com latitude e longitude.</desc>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#294d68"/>
+    </marker>
+    <marker id="especializa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9Z" fill="white" stroke="#4a5d6b" stroke-width="1.3"/>
+    </marker>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; fill: #162e3e; }
+      .classe { fill: #d0e4f5; stroke: #527c9d; stroke-width: 1.3; }
+      .atributos { fill: #f6f9fc; stroke: #91a8b8; }
+      .nome { font-size: 16px; font-weight: bold; text-anchor: middle; }
+      .propriedade { font-size: 14px; text-anchor: middle; }
+      .campo { font-size: 14px; }
+      .objeto { fill: none; stroke: #294d68; stroke-width: 1.7; marker-end:url(#seta); }
+      .subclasse { fill: none; stroke: #4a5d6b; stroke-width: 1.5; stroke-dasharray: 5 4; marker-end:url(#especializa); }
+      .dados { stroke: #5e7f94; stroke-width: 1.5; stroke-dasharray: 1.4 3.4; fill: none; }
+      .predicado { font-size: 13px; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect x="9" y="16" width="114" height="33" rx="15" class="classe"/>
+  <text x="66" y="38" class="nome">KMLFileItem</text>
+  <rect x="9" y="66" width="114" height="33" rx="15" class="classe"/>
+  <text x="66" y="88" class="nome">GPXFileItem</text>
+  <path d="M123 32H204L217 52" class="subclasse" data-from="KMLFileItem" data-to="GeospatialFileItem"/>
+  <path d="M123 83H204L217 63" class="subclasse" data-from="GPXFileItem" data-to="GeospatialFileItem"/>
+  <text x="169" y="26" class="predicado">rdfs:subClassOf</text>
+  <text x="169" y="77" class="predicado">rdfs:subClassOf</text>
+  <rect x="217" y="40" width="157" height="36" rx="17" class="classe"/>
+  <text x="295.5" y="63" class="nome">GeospatialFileItem</text>
+
+  <path d="M374 58H394" class="objeto" data-from="GeospatialFileItem" data-to="GeospatialFeatureRecord" data-property="geoFileHasFeature"/>
+  <text x="384" y="27" class="propriedade">geoFileHasFeature</text>
+  <rect x="394" y="40" width="193" height="36" rx="17" class="classe"/>
+  <text x="490.5" y="63" class="nome">GeospatialFeatureRecord</text>
+
+  <path d="M587 58H650" class="objeto" data-from="GeospatialFeatureRecord" data-to="Coordinate" data-property="geoFeatureHasCoordinate"/>
+  <text x="610" y="27" class="propriedade">geoFeatureHasCoordinate</text>
+  <rect x="650" y="40" width="101" height="36" rx="17" class="classe"/>
+  <text x="700.5" y="63" class="nome">Coordinate</text>
+
+  <path d="M490 76V95M700 76V95" class="dados"/>
+  <g data-domain="GeospatialFeatureRecord">
+    <rect x="394" y="95" width="172" height="29" rx="6" class="atributos"/>
+    <text x="405" y="115" class="campo" data-property="featureGeoJson" data-type="string">featureGeoJson (string)</text>
+  </g>
+  <g data-domain="Coordinate">
+    <rect x="576" y="95" width="175" height="42" rx="6" class="atributos"/>
+    <text x="585" y="111" class="campo" data-property="latitudeLexical" data-type="string">latitudeLexical (string)</text>
+    <text x="585" y="129" class="campo" data-property="longitudeLexical" data-type="string">longitudeLexical (string)</text>
+  </g>
+</svg>
