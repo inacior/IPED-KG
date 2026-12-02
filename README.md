@@ -4,7 +4,7 @@
 
 **Renan Inácio** · Universidade Federal de Santa Catarina (UFSC), Florianópolis, SC, Brasil
 
-[PDF do artigo](artigo/artigo-final.pdf) · [Fonte LaTeX](artigo/artigo-final.tex)
+[PDF do artigo](artigo/artigo.pdf) · [Fonte LaTeX](artigo/artigo.tex)
 
 ### Resumo
 
@@ -12,14 +12,14 @@ O IPED-KG é um grafo de conhecimento pericial no nível de esquema, derivado do
 
 ### Como referenciar
 
-Inácio, R. (2026). *IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED*. [Versão do artigo](https://github.com/inacior/IPED-KG/blob/340daad58a33db9bd00c97e58905310acd6d2ceb/artigo/artigo-final.pdf).
+Inácio, R. (2026). *IPED-KG: Uma ontologia de artefatos para perícia digital baseada no código do IPED*. [Versão do artigo](https://github.com/inacior/IPED-KG/blob/main/artigo/artigo.pdf).
 
 ```bibtex
 @misc{inacio2026ipedkg,
   author = {In{\'a}cio, Renan},
   title = {{IPED-KG}: Uma ontologia de artefatos para per{\'i}cia digital baseada no c{\'o}digo do {IPED}},
   year = {2026},
-  url = {https://github.com/inacior/IPED-KG/blob/340daad58a33db9bd00c97e58905310acd6d2ceb/artigo/artigo-final.pdf}
+  url = {https://github.com/inacior/IPED-KG/blob/main/artigo/artigo.pdf}
 }
 ```
 
